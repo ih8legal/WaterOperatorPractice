@@ -19,10 +19,21 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.Rule
+import org.junit.rules.ExternalResource
 
 /** Walks through the app like a person would, and leaves pictures of it. */
 class ScreensTest {
-    @get:Rule val app = createAndroidComposeRule<MainActivity>()
+    /** Each test starts without progress. This has to happen before the app opens. */
+    @get:Rule(order = 0)
+    val fresh =
+        object : ExternalResource() {
+            override fun before() {
+                File(InstrumentationRegistry.getInstrumentation().targetContext.filesDir, "study").deleteRecursively()
+            }
+        }
+
+    @get:Rule(order = 1)
+    val app = createAndroidComposeRule<MainActivity>()
 
     private val model get() = androidx.lifecycle.ViewModelProvider(app.activity)[StudyModel::class.java]
 
