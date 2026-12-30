@@ -6,10 +6,10 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
-import io.github.ih8legal.waterprep.data.OwnCard
 import io.github.ih8legal.waterprep.data.Saved
 import io.github.ih8legal.waterprep.data.Store
 import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.OwnCard
 import io.github.ih8legal.waterprep.study.Choice
 import io.github.ih8legal.waterprep.study.Exam
 import io.github.ih8legal.waterprep.study.ExamResult
@@ -164,7 +164,7 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     private fun grade(item: Item, grade: Grade) = change { graded(item.id, grade) }
 
     private fun Saved.graded(id: String, grade: Grade) =
-        copy(memories = memories + (id to Scheduler.review(memories[id], grade, today, testDay)))
+        copy(memories = memories + (id to Scheduler.review(memories[id], grade, id, today, testDay)))
 
     // Mock exam
 
@@ -202,11 +202,7 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     // Settings, cards and flags
 
     fun setTestDay(day: Long?) =
-        change {
-            // Reviews that were planned for after half the time that's left now come sooner.
-            val latest = day?.takeIf { it > today }?.let { today + ((it - today) / 2).coerceAtLeast(1) }
-            copy(testDay = day, memories = if (latest == null) memories else memories.mapValues { (_, m) -> m.copy(due = minOf(m.due, latest)) })
-        }
+        change { copy(testDay = day, memories = memories.mapValues { (id, memory) -> Scheduler.replan(memory, id, today, day) }) }
 
     fun saveCard(id: String?, front: String, back: String, area: Area) =
         change {

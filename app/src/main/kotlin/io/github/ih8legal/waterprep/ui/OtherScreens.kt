@@ -26,8 +26,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.StudyModel
-import io.github.ih8legal.waterprep.data.OwnCard
 import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.OwnCard
 
 private const val NEW = "new"
 
@@ -122,7 +122,13 @@ fun LinksScreen(model: StudyModel) {
         Panel {
             links.forEachIndexed { i, (title, detail, url) ->
                 if (i > 0) HorizontalDivider()
-                Line(title, detail) { runCatching { browser.openUri(url) } }
+                Line(title, detail) {
+                    try {
+                        browser.openUri(url)
+                    } catch (_: IllegalArgumentException) {
+                        // There is no browser on this phone.
+                    }
+                }
             }
         }
         Text(

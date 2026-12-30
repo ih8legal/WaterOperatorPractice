@@ -43,6 +43,13 @@ object Scheduler {
     private const val FACTOR = 19.0 / 81.0
     private const val LONGEST = 180
 
+    /** Reviews before the test fall between these parts of the time that's left. */
+    private const val EARLIEST = 0.35
+    private const val LATEST = 0.8
+
+    /** An item this many times as stable as the time left will be remembered at about 95% without another review. */
+    private const val SAFE = 2.0
+
     /** New items a day when no test date is set. */
     const val NEW_WITHOUT_DATE = 15
     private const val MOST_NEW = 60
@@ -54,11 +61,11 @@ object Scheduler {
     fun recall(memory: Memory, day: Long): Double =
         (1 + FACTOR * (day - memory.last).coerceAtLeast(0) / memory.stability).pow(DECAY)
 
-    fun review(before: Memory?, grade: Grade, today: Long, testDay: Long?): Memory {
+    fun review(before: Memory?, grade: Grade, key: String, today: Long, testDay: Long?): Memory {
         val g = grade.value
         if (before == null) {
             val stability = w[g - 1]
-            return Memory(stability, firstDifficulty(g), today, today, dueAfter(stability, grade, today, testDay), misses = missed(grade))
+            return Memory(stability, firstDifficulty(g), today, today, dueAfter(stability, grade, key, today, testDay), misses = missed(grade))
         }
         val r = recall(before, today)
         val s = before.stability
@@ -78,21 +85,34 @@ object Scheduler {
             stability = stability,
             difficulty = difficulty,
             last = today,
-            due = dueAfter(stability, grade, today, testDay),
+            due = dueAfter(stability, grade, key, today, testDay),
             reviews = before.reviews + 1,
             misses = before.misses + missed(grade),
         )
     }
 
-    /**
-     * Never past half of the time that is left, so everything comes back at least once more before the test.
-     * A missed item always comes back the next day.
-     */
-    private fun dueAfter(stability: Double, grade: Grade, today: Long, testDay: Long?): Long {
+    /** A missed item always comes back the next day. */
+    private fun dueAfter(stability: Double, grade: Grade, key: String, today: Long, testDay: Long?): Long {
         if (grade == Grade.Missed) return today + 1
-        var days = stability.roundToInt().coerceIn(1, LONGEST)
-        if (testDay != null && testDay > today) days = min(days, ((testDay - today) / 2).toInt().coerceAtLeast(1))
-        return today + days
+        return today + fit(stability.roundToInt().coerceIn(1, LONGEST), stability, key, today, testDay)
+    }
+
+    /**
+     * Brings a review that would come too late forward to before the test. What will clearly still be known on the test day
+     * is left alone. The [key] spreads the others out, so that they don't all come on the same day.
+     */
+    private fun fit(days: Int, stability: Double, key: String, today: Long, testDay: Long?): Int {
+        val left = (testDay ?: return days) - today
+        if (left <= 1 || days <= left * LATEST || stability >= left * SAFE) return days
+        val spread = Math.floorMod(key.hashCode() * 31 + today.toInt() * 17, 1000) / 1000.0
+        return (left * (EARLIEST + (LATEST - EARLIEST) * spread)).toInt().coerceAtLeast(1)
+    }
+
+    /** The same memory after the test date changed. */
+    fun replan(memory: Memory, key: String, today: Long, testDay: Long?): Memory {
+        if (memory.due <= today + 1) return memory
+        val days = (memory.last + memory.stability.roundToInt().coerceIn(1, LONGEST) - today).toInt().coerceAtLeast(1)
+        return memory.copy(due = today + fit(days, memory.stability, key, today, testDay))
     }
 
     /** Enough a day to have seen everything a few days before the test. */

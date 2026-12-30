@@ -1,9 +1,9 @@
 package io.github.ih8legal.waterprep
 
-import io.github.ih8legal.waterprep.data.OwnCard
 import io.github.ih8legal.waterprep.data.Saved
 import io.github.ih8legal.waterprep.data.Store
 import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.OwnCard
 import io.github.ih8legal.waterprep.study.Exam
 import io.github.ih8legal.waterprep.study.Grade
 import io.github.ih8legal.waterprep.study.MathProblems
@@ -50,15 +50,15 @@ class StudyTest {
     // The schedule
 
     @Test fun `gaps grow with right answers and shrink after a miss`() {
-        var memory = Scheduler.review(null, Grade.Knew, 100, null)
+        var memory = Scheduler.review(null, Grade.Knew, "a", 100, null)
         var gap = memory.due - 100
         repeat(4) {
-            val next = Scheduler.review(memory, Grade.Knew, memory.due, null)
+            val next = Scheduler.review(memory, Grade.Knew, "a", memory.due, null)
             assertTrue(next.due - memory.due > gap)
             gap = next.due - memory.due
             memory = next
         }
-        val missed = Scheduler.review(memory, Grade.Missed, memory.due, null)
+        val missed = Scheduler.review(memory, Grade.Missed, "a", memory.due, null)
         assertEquals(memory.due + 1, missed.due)
         assertTrue(missed.stability < memory.stability)
         assertEquals(1, missed.misses)
@@ -66,7 +66,7 @@ class StudyTest {
 
     @Test fun `an unsure answer comes back sooner than a known one`() {
         val memory = Memory(10.0, 5.0, first = 0, last = 90, due = 100)
-        assertTrue(Scheduler.review(memory, Grade.Unsure, 100, null).due < Scheduler.review(memory, Grade.Knew, 100, null).due)
+        assertTrue(Scheduler.review(memory, Grade.Unsure, "a", 100, null).due < Scheduler.review(memory, Grade.Knew, "a", 100, null).due)
     }
 
     @Test fun `recall is certain at once and 90 percent after the stability`() {
@@ -75,11 +75,24 @@ class StudyTest {
         assertEquals(0.9, Scheduler.recall(memory, 10), 1e-9)
     }
 
-    @Test fun `everything comes back before the test`() {
-        val strong = Memory(200.0, 3.0, 0, 0, 100)
-        assertEquals(110, Scheduler.review(strong, Grade.Knew, 100, 120).due)
-        assertEquals(101, Scheduler.review(strong, Grade.Knew, 100, 101).due)
-        assertTrue("a passed test date is ignored", Scheduler.review(strong, Grade.Knew, 100, 50).due > 150)
+    @Test fun `reviews are moved to before the test unless they aren't needed`() {
+        val memory = Memory(12.0, 5.0, 0, 88, 100)
+        val without = Scheduler.review(memory, Grade.Knew, "a", 100, null)
+        assertTrue("${without.due}", without.due > 126)
+        val due = listOf("a", "b", "c", "d", "e").map { Scheduler.review(memory, Grade.Knew, it, 100, 130).due }
+        assertTrue("$due", due.all { it in 110..124 } && due.toSet().size > 2)
+        val strong = Memory(100.0, 3.0, 0, 0, 100)
+        assertTrue("known for much longer than that", Scheduler.review(strong, Grade.Knew, "a", 100, 120).due > 150)
+        assertTrue("a passed test date is ignored", Scheduler.review(memory, Grade.Knew, "a", 100, 50).due > 126)
+    }
+
+    @Test fun `changing the test date moves reviews there and back`() {
+        val memory = Memory(30.0, 5.0, 0, 100, 130)
+        val sooner = Scheduler.replan(memory, "a", 100, 125)
+        assertTrue(sooner.due in 108..120)
+        assertEquals(memory, Scheduler.replan(sooner, "a", 100, null))
+        val missed = memory.copy(due = 101)
+        assertEquals(missed, Scheduler.replan(missed, "a", 100, 125))
     }
 
     @Test fun `following the plan shows everything before the test`() {
@@ -93,7 +106,7 @@ class StudyTest {
             most = maxOf(most, today.size)
             for (item in today.mixed(random)) {
                 val right = random.nextDouble() < if (item.id in memories) 0.85 else 0.5
-                memories[item.id] = Scheduler.review(memories[item.id], if (right) Grade.Knew else Grade.Missed, day, testDay)
+                memories[item.id] = Scheduler.review(memories[item.id], if (right) Grade.Knew else Grade.Missed, item.id, day, testDay)
             }
             assertEquals("done means done", 0, Plan.of(items, memories, day, testDay).size)
         }

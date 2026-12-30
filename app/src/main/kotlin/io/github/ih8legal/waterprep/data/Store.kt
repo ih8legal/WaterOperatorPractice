@@ -1,19 +1,12 @@
 package io.github.ih8legal.waterprep.data
 
-import io.github.ih8legal.waterprep.study.Area
 import io.github.ih8legal.waterprep.study.Exam
 import io.github.ih8legal.waterprep.study.ExamResult
-import io.github.ih8legal.waterprep.study.Item
 import io.github.ih8legal.waterprep.study.Memory
+import io.github.ih8legal.waterprep.study.OwnCard
 import java.io.File
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
-
-/** A card that the user wrote. */
-@Serializable
-data class OwnCard(override val id: String, val front: String, val back: String, override val area: Area) : Item {
-    override val topic get() = "My cards"
-}
 
 /** Everything that the app saves. New fields need a default, so older files can still be read. */
 @Serializable

@@ -9,8 +9,8 @@ are not copied from other practice sites. They can contain mistakes: flag anythi
 ## How it teaches
 
 - **Recall first.** You answer in your head before you see the choices.
-- **Spaced repetition.** The open FSRS-5 formulas decide when each item comes back. No gap is longer than half of the
-  time that's left before the test.
+- **Spaced repetition.** The open FSRS-5 formulas decide when each item comes back. Reviews that would come too late
+  are moved to before the test, except for what you'd clearly still know by then.
 - **Mixed topics.** Neighboring questions come from different topics.
 - **Math** has new numbers each time, worked solutions, and names the slip when it recognizes one.
 - **Mock exam** with 100 questions: 35 components, 30 equipment, 15 water quality, 20 safety and admin.

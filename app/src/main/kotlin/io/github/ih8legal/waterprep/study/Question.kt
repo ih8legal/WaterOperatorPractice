@@ -1,5 +1,7 @@
 package io.github.ih8legal.waterprep.study
 
+import kotlinx.serialization.Serializable
+
 /** The four parts of WPI's Water Distribution Class I outline, with how many of the 100 questions each one gets. */
 enum class Area(val title: String, val file: String, val onExam: Int, val mathOnExam: Int) {
     Components("System components", "components", 35, 6),
@@ -27,6 +29,12 @@ data class Question(
     val source: String,
 ) : Item {
     val answer: Choice get() = choices.first { it.right }
+}
+
+/** A card that the user wrote. */
+@Serializable
+data class OwnCard(override val id: String, val front: String, val back: String, override val area: Area) : Item {
+    override val topic get() = "My cards"
 }
 
 /** Reads the question files in assets/questions. Their format is described in the README. */
