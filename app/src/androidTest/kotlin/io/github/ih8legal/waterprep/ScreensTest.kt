@@ -7,6 +7,7 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -40,6 +41,34 @@ class ScreensTest {
     private fun shell(command: String) {
         val output = InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(command)
         ParcelFileDescriptor.AutoCloseInputStream(output).use { it.readBytes() }
+    }
+
+    /** Sets a reminder for the next minute or two and waits for the real alarm. */
+    @Test fun reminder() {
+        app.runOnUiThread { model.setReminder(null) }
+        val context = InstrumentationRegistry.getInstrumentation().targetContext
+        shell("pm grant ${context.packageName} android.permission.POST_NOTIFICATIONS")
+        val notifications = context.getSystemService(android.app.NotificationManager::class.java)
+        notifications.cancelAll()
+        app.onNodeWithContentDescription("Daily reminder").performClick()
+        shoot("h-time")
+        tap("Save time")
+        app.onNodeWithText("Every day at 7:00 PM").assertIsDisplayed()
+        shoot("i-reminder")
+        val soon = java.time.LocalTime.now().plusSeconds(70)
+        app.runOnUiThread { model.setReminder(soon.hour * 60 + soon.minute) }
+        val end = System.currentTimeMillis() + 90_000
+        while (notifications.activeNotifications.isEmpty() && System.currentTimeMillis() < end) Thread.sleep(500)
+        val shown = notifications.activeNotifications.single()
+        assertEquals(Reminders.NOTIFICATION, shown.id)
+        assertEquals("${model.plan.size} questions are waiting for today", shown.notification.extras.getString("android.text"))
+        assertEquals(soon.minute, java.time.LocalTime.now().minute)
+        shell("cmd statusbar expand-notifications")
+        Thread.sleep(1500)
+        shoot("j-notification")
+        shell("cmd statusbar collapse")
+        app.runOnUiThread { model.setReminder(null) }
+        shell("cmd uimode night no")
     }
 
     @Test fun walkThrough() {

@@ -41,6 +41,7 @@ fun HomeScreen(model: StudyModel) {
     Page("Distribution Class I", onBack = null) {
         TestDate(model) { picking = true }
         Today(model)
+        ReminderPanel(model)
 
         Text("What you'd remember today", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
         Panel {

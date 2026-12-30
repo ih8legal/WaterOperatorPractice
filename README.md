@@ -15,6 +15,8 @@ are not copied from other practice sites. They can contain mistakes: flag anythi
 - **Math** has new numbers each time, worked solutions, and names the slip when it recognizes one.
 - **Mock exam** with 100 questions: 35 components, 30 equipment, 15 water quality, 20 safety and admin.
 
+- **Daily reminder** at a time you pick. It stays quiet on days when you're already done.
+
 ## Changing the questions
 
 They are plain text in `app/src/main/assets/questions`, with a blank line between questions:

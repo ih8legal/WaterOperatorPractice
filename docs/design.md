@@ -11,4 +11,4 @@ OpenExamPrep was ruled out, as they are those sites' own work; the app links to 
 - `StudyModel.kt`: holds the state and saves after each answer.
 - `ui/`: Material 3 screens.
 
-**Not included:** treatment or higher classes, accounts, sync, reminders.
+**Not included:** treatment or higher classes, accounts, sync.

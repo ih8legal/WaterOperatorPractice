@@ -6,8 +6,8 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
+import io.github.ih8legal.waterprep.data.Library
 import io.github.ih8legal.waterprep.data.Saved
-import io.github.ih8legal.waterprep.data.Store
 import io.github.ih8legal.waterprep.study.Area
 import io.github.ih8legal.waterprep.study.OwnCard
 import io.github.ih8legal.waterprep.study.Choice
@@ -20,10 +20,8 @@ import io.github.ih8legal.waterprep.study.MathProblems
 import io.github.ih8legal.waterprep.study.Plan
 import io.github.ih8legal.waterprep.study.Problem
 import io.github.ih8legal.waterprep.study.Question
-import io.github.ih8legal.waterprep.study.QuestionFile
 import io.github.ih8legal.waterprep.study.Scheduler
 import io.github.ih8legal.waterprep.study.Session
-import java.io.File
 import java.time.LocalDate
 import java.util.UUID
 
@@ -44,11 +42,8 @@ sealed interface Showing {
 }
 
 class StudyModel(app: Application) : AndroidViewModel(app) {
-    val questions: List<Question> =
-        Area.entries.flatMap { area ->
-            QuestionFile.parse(area, app.assets.open("questions/${area.file}.txt").bufferedReader().use { it.readText() })
-        }
-    private val store = Store(File(app.filesDir, "study"))
+    val questions: List<Question> = Library.questions(app)
+    private val store = Library.store(app)
 
     var saved by mutableStateOf(store.load())
         private set
@@ -67,9 +62,20 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     val items: List<Item> get() = questions + MathProblems.all + saved.cards
     val plan: Plan get() = Plan.of(items, saved.memories, today, saved.testDay)
 
-    /** The app may stay open past midnight. */
-    fun lookAtDate() {
+    var remindersAllowed by mutableStateOf(true)
+        private set
+
+    /** The app may stay open past midnight, and reminders can be blocked in the phone's settings meanwhile. */
+    fun refresh() {
         today = LocalDate.now().toEpochDay()
+        remindersAllowed = Reminders.allowed(getApplication())
+        // Also after a backup was restored or the app was force stopped, when there's no alarm.
+        Reminders.set(getApplication(), saved.reminder)
+    }
+
+    fun setReminder(minute: Int?) {
+        change { copy(reminder = minute) }
+        refresh()
     }
 
     fun open(screen: Screen) {

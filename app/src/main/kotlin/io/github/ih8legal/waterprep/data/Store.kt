@@ -17,6 +17,8 @@ data class Saved(
     val flagged: Set<String> = emptySet(),
     val exam: Exam? = null,
     val results: List<ExamResult> = emptyList(),
+    /** Minutes after midnight, or null without a daily reminder. */
+    val reminder: Int? = null,
 )
 
 /** Keeps [Saved] in one JSON file, with the previous version beside it in case the newest can't be read. */

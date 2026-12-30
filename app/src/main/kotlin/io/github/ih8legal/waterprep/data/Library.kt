@@ -1,0 +1,21 @@
+package io.github.ih8legal.waterprep.data
+
+import android.content.Context
+import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.Item
+import io.github.ih8legal.waterprep.study.MathProblems
+import io.github.ih8legal.waterprep.study.Question
+import io.github.ih8legal.waterprep.study.QuestionFile
+import java.io.File
+
+/** Where the app's questions and progress are, for its screens and for the reminder. */
+object Library {
+    fun questions(context: Context): List<Question> =
+        Area.entries.flatMap { area ->
+            QuestionFile.parse(area, context.assets.open("questions/${area.file}.txt").bufferedReader().use { it.readText() })
+        }
+
+    fun items(context: Context, saved: Saved): List<Item> = questions(context) + MathProblems.all + saved.cards
+
+    fun store(context: Context) = Store(File(context.filesDir, "study"))
+}
