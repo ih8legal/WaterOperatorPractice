@@ -5,6 +5,7 @@ import kotlin.math.exp
 import kotlin.math.min
 import kotlin.math.pow
 import kotlin.math.roundToInt
+import kotlin.random.Random
 import kotlinx.serialization.Serializable
 
 enum class Grade(val value: Int) {
@@ -104,7 +105,7 @@ object Scheduler {
     private fun fit(days: Int, stability: Double, key: String, today: Long, testDay: Long?): Int {
         val left = (testDay ?: return days) - today
         if (left <= 1 || days <= left * LATEST || stability >= left * SAFE) return days
-        val spread = Math.floorMod(key.hashCode() * 31 + today.toInt() * 17, 1000) / 1000.0
+        val spread = Random(key.hashCode() * 31L + today).nextDouble()
         return (left * (EARLIEST + (LATEST - EARLIEST) * spread)).toInt().coerceAtLeast(1)
     }
 
