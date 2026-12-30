@@ -19,6 +19,8 @@ data class Saved(
     val results: List<ExamResult> = emptyList(),
     /** Minutes after midnight, or null without a daily reminder. */
     val reminder: Int? = null,
+    /** Shows the choices right away, for math too. */
+    val choicesOnly: Boolean = false,
 )
 
 /** Keeps [Saved] in one JSON file, with the previous version beside it in case the newest can't be read. */

@@ -94,7 +94,7 @@ private fun Source(source: String) {
 @Composable
 private fun Work(model: StudyModel, now: Showing.Work) {
     var typed by rememberSaveable(now.problem.text, now.item.id) { mutableStateOf("") }
-    val solved = now.typed != null
+    val solved = now.solved
     val ready = Problem.read(typed) != null
     Page(
         title(model),
@@ -104,7 +104,7 @@ private fun Work(model: StudyModel, now: Showing.Work) {
             if (solved) {
                 BigButton("Next", model::next)
             } else {
-                BigButton("Check", { model.solve(typed) }, enabled = ready)
+                if (now.choices == null) BigButton("Check", { model.solve(typed) }, enabled = ready)
                 TextButton({ model.solve(null) }) { Text("Show me how") }
             }
         },
@@ -112,7 +112,8 @@ private fun Work(model: StudyModel, now: Showing.Work) {
         val problem = now.problem
         Progress(model, now.item.title)
         Text(problem.text, style = MaterialTheme.typography.headlineSmall)
-        if (!solved) {
+        now.choices?.forEachIndexed { i, choice -> ChoiceCard(choice, now.picked == i, solved) { model.pickSolution(i) } }
+        if (!solved && now.choices == null) {
             OutlinedTextField(
                 typed,
                 { typed = it },
@@ -123,7 +124,8 @@ private fun Work(model: StudyModel, now: Showing.Work) {
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal, imeAction = ImeAction.Done),
                 keyboardActions = KeyboardActions(onDone = { if (ready) model.solve(typed) }),
             )
-        } else {
+        }
+        if (solved) {
             val value = now.value
             if (value != null) {
                 if (now.right) {

@@ -9,6 +9,7 @@ are not copied from other practice sites. They can contain mistakes: flag anythi
 ## How it teaches
 
 - **Recall first.** You answer in your head before you see the choices.
+  "Multiple choice only" on the home screen skips that step.
 - **Spaced repetition.** The open FSRS-5 formulas decide when each item comes back. Reviews that would come too late
   are moved to before the test, except for what you'd clearly still know by then.
 - **Mixed topics.** Neighboring questions come from different topics.

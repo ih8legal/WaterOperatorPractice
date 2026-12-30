@@ -33,9 +33,17 @@ sealed interface Showing {
 
     data class Ask(override val item: Question, val choices: List<Choice>, val knew: Boolean? = null, val picked: Int? = null) : Showing
 
-    data class Work(override val item: MathItem, val problem: Problem, val typed: String? = null) : Showing {
+    /** With [choices], one is [picked]. Without them, the answer is [typed]. */
+    data class Work(
+        override val item: MathItem,
+        val problem: Problem,
+        val choices: List<Choice>? = null,
+        val typed: String? = null,
+        val picked: Int? = null,
+    ) : Showing {
+        val solved get() = typed != null || picked != null
         val value get() = typed?.let(Problem::read)
-        val right get() = value?.let(problem::accepts) == true
+        val right get() = if (picked != null) choices?.get(picked)?.right == true else value?.let(problem::accepts) == true
     }
 
     data class Card(override val item: OwnCard, val turned: Boolean = false) : Showing
@@ -72,6 +80,8 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
         // Also after a backup was restored or the app was force stopped, when there's no alarm.
         Reminders.set(getApplication(), saved.reminder)
     }
+
+    fun setChoicesOnly(on: Boolean) = change { copy(choicesOnly = on) }
 
     fun setReminder(minute: Int?) {
         change { copy(reminder = minute) }
@@ -114,8 +124,11 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
         showing =
             when (val item = session.current) {
                 null -> null
-                is Question -> Showing.Ask(item, item.choices.shuffled())
-                is MathItem -> Showing.Work(item, item.problem())
+                is Question -> Showing.Ask(item, item.choices.shuffled(), knew = if (saved.choicesOnly) true else null)
+                is MathItem -> {
+                    val problem = item.problem()
+                    Showing.Work(item, problem, if (saved.choicesOnly) problem.asChoices().shuffled() else null)
+                }
                 is OwnCard -> Showing.Card(item)
             }
     }
@@ -136,10 +149,18 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     /** With null, the user asked to see how it's done. */
     fun solve(typed: String?) {
         val now = showing as? Showing.Work ?: return
-        if (now.typed != null) return
-        val solved = now.copy(typed = typed ?: "")
+        if (now.solved) return
+        finish(now.copy(typed = typed ?: ""))
+    }
+
+    fun pickSolution(choice: Int) {
+        val now = showing as? Showing.Work ?: return
+        if (!now.solved) finish(now.copy(picked = choice))
+    }
+
+    private fun finish(solved: Showing.Work) {
         showing = solved
-        grade(now.item, if (solved.right) Grade.Knew else Grade.Missed)
+        grade(solved.item, if (solved.right) Grade.Knew else Grade.Missed)
     }
 
     fun turnCard() {
@@ -157,7 +178,7 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     fun next() {
         when (val now = showing) {
             is Showing.Ask -> next(now.choices[now.picked ?: return].right)
-            is Showing.Work -> if (now.typed != null) next(now.right)
+            is Showing.Work -> if (now.solved) next(now.right)
             else -> Unit
         }
     }

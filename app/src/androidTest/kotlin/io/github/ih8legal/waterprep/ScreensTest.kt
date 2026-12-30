@@ -82,6 +82,41 @@ class ScreensTest {
         shell("cmd uimode night no")
     }
 
+    @Test fun choicesOnly() {
+        app.onNodeWithText("Multiple choice only").performScrollTo().performClick()
+        assertTrue(model.saved.choicesOnly)
+        shoot("k-choices-only")
+        app.runOnUiThread { model.startArea(io.github.ih8legal.waterprep.study.Area.Safety) }
+        app.waitForIdle()
+        while (model.showing !is Showing.Ask) {
+            app.runOnUiThread {
+                model.solve(null)
+                model.next()
+            }
+            app.waitForIdle()
+        }
+        app.onNodeWithText("I have an answer").assertDoesNotExist()
+        val ask = model.showing as Showing.Ask
+        app.onNodeWithText(ask.choices.first { it.right }.text).performScrollTo().performClick()
+        app.waitForIdle()
+        tap("Next")
+        app.runOnUiThread {
+            model.back()
+            model.startMath()
+        }
+        app.waitForIdle()
+        val work = model.showing as Showing.Work
+        shoot("l-math-choices")
+        app.onNodeWithText(work.choices!!.first { !it.right }.text).performScrollTo().performClick()
+        shoot("m-math-picked")
+        assertEquals(1, model.saved.memories.getValue(work.item.id).misses)
+        app.runOnUiThread { model.next() }
+        app.waitForIdle()
+        val second = model.showing as Showing.Work
+        app.onNodeWithText(second.choices!!.first { it.right }.text).performScrollTo().performClick()
+        assertEquals(0, model.saved.memories.getValue(second.item.id).misses)
+    }
+
     @Test fun walkThrough() {
         shoot("1-home")
         tap("Set date")
