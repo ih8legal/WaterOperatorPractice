@@ -1,0 +1,454 @@
+? Trench safety | WISHA
+In Washington, at what depth must a trench normally have cave-in protection?
+= 4 feet ~ Washington is stricter than the federal 5-foot rule; only stable rock is exempt.
+- 2 feet ~ This is the distance to keep spoil back from the edge.
+- 8 feet ~ Cave-ins kill at much shallower depths.
+- 20 feet ~ Beyond this, a registered engineer must design the protection.
+
+? Trench safety | OSHA-P
+Under federal OSHA, at what depth must a trench normally have cave-in protection?
+= 5 feet ~ This is likely the national exam answer; Washington's own rule is 4 feet.
+- 3 feet ~ Shallower than the federal rule.
+- 10 feet ~ Too deep; many deaths happen in shallower trenches.
+- 20 feet ~ That is where an engineer's design is needed.
+
+? Trench safety | OSHA-P
+How far back from the edge of a trench must spoil be kept?
+= At least 2 feet ~ Weight near the edge can bring the wall down.
+- At least 6 inches ~ Too close; soil can roll in.
+- At least 25 feet ~ That is the greatest travel distance to a ladder.
+- No distance is set ~ Federal and state rules set one.
+
+? Trench safety | OSHA-P
+In a trench 4 feet deep or more, how close must a ladder or other exit be to each worker?
+= Within 25 feet ~ This is measured as sideways travel.
+- Within 100 feet ~ Too far to escape.
+- Within 50 feet ~ Too far to meet the rule.
+- One per trench at any distance ~ Distance is what matters.
+
+? Trench safety | OSHA-P
+Who must inspect a trench each day before work starts?
+= A competent person ~ Someone trained to spot hazards and with authority to stop work.
+- Any new employee ~ Training and authority are required.
+- The customer ~ Customers have no role.
+- The equipment salesperson ~ This isn't a qualification.
+
+? Trench safety | OSHA-P
+When should a trench be inspected again during the day?
+= After rain or anything else that could change conditions ~ Water weakens soil quickly.
+- Only at the end of the week, when the job is written up ~ Daily inspection is the minimum.
+- Only if it collapses ~ This is too late.
+- Never, if it passed once ~ Conditions change.
+
+? Trench safety | OSHA-P
+Which soil type is the least stable?
+= Type C ~ Granular, wet or submerged soil falls here.
+- Type A ~ This is the most stable soil.
+- Type B ~ This is in between.
+- Stable rock ~ This needs no protection.
+
+? Trench safety | OSHA-P
+What does a trench box do?
+= Protects workers inside if the walls cave in ~ Workers must stay within it.
+- Keeps the trench walls from ever moving at all ~ Shoring supports walls; a box shields people.
+- Holds tools and parts ~ This isn't its purpose.
+- Pumps out water ~ That takes a dewatering pump.
+
+? Trench safety | OSHA-P
+What should you do if a coworker is buried in a trench collapse?
+= Call 911 and keep others out ~ A second collapse often kills rescuers.
+- Jump in and dig ~ You could be buried too.
+- Dig fast with the backhoe ~ The bucket can kill the person.
+- Go to the shop for help ~ Call at once.
+
+? Confined space | OSHA-146
+What makes a space a confined space?
+= Big enough to enter, hard to get in or out of, and not meant for steady occupancy ~ All three apply.
+- Any room without windows ~ Windows aren't in the definition.
+- Any space below ground ~ Depth isn't in the definition.
+- Any room or vault with a low ceiling, whatever its size or use, that people sometimes enter ~ Height alone doesn't decide it.
+
+? Confined space | OSHA-146
+What makes a confined space "permit-required"?
+= A serious hazard, such as bad air or engulfment ~ A written permit must then control entry.
+- A floor area larger than about 100 square feet ~ Size isn't the test.
+- Being owned by a city ~ Ownership doesn't matter.
+- Being entered once a year ~ Frequency isn't the test.
+
+? Confined space | OSHA-146
+In what order should confined space air be tested?
+= Oxygen, then flammable gas, then toxic gas ~ Combustible meters need enough oxygen to read properly.
+- Toxic gas, then oxygen, then flammable gas ~ Oxygen comes first.
+- Flammable gas, then toxic gas, then oxygen ~ Without oxygen data, that reading can be wrong.
+- The order doesn't matter ~ The order affects accuracy and safety.
+
+? Confined space | OSHA-146
+What is the acceptable range of oxygen in a confined space?
+= 19.5 to 23.5 percent ~ Below is too little to breathe safely; above is a fire hazard.
+- 10 to 15 percent ~ This can make you collapse.
+- 16 to 18 percent ~ This is still oxygen-deficient.
+- 25 to 30 percent ~ This makes materials burn fiercely.
+
+? Confined space | OSHA-146
+What flammable gas reading makes a confined space hazardous?
+= More than 10 percent of the lower explosive limit ~ This leaves a wide safety margin.
+- More than 50 percent of the lower explosive limit ~ You should be out long before this.
+- More than 90 percent of the lower explosive limit ~ This is close to exploding.
+- Only 100 percent of the lower explosive limit ~ This can explode.
+
+? Confined space | OSHA-146
+What is the attendant's job during a permit-required entry?
+= Stay outside, watch the entrants and call for rescue ~ The attendant never goes in to rescue.
+- Go in and pull people out if someone gets into trouble ~ Many victims are would-be rescuers.
+- Leave to get supplies ~ The attendant must stay at the entry.
+- Do the work inside ~ That is the entrant's role.
+
+? Confined space | WSO
+Which gas is heavier than air, smells of rotten eggs and can deaden your sense of smell?
+= Hydrogen sulfide ~ You can't rely on your nose to warn you.
+- Methane ~ It is lighter than air and has no smell by itself.
+- Carbon monoxide ~ It has no smell.
+- Oxygen ~ It has no smell and is needed to breathe.
+
+? Confined space | WSO
+Which gas from engine exhaust is odorless and can kill in a vault or trench?
+= Carbon monoxide ~ Keep engines away and test the air.
+- Hydrogen sulfide ~ This has a rotten-egg smell and comes from decay.
+- Chlorine ~ This has a strong smell.
+- Ozone ~ This has a sharp smell.
+
+? Lockout/tagout | OSHA-147
+What is lockout/tagout for?
+= Keeping equipment from starting or releasing energy during work ~ It covers electric, hydraulic, pressure and stored energy.
+- Keeping customers from using water while a main is shut off ~ That is shutting off a service.
+- Marking buried pipe ~ That is utility locating.
+- Tracking tools in the shop ~ That is inventory.
+
+? Lockout/tagout | OSHA-147
+Who may remove a lockout lock?
+= The person who put it on ~ Each worker's lock protects that worker.
+- Any supervisor walking by ~ Only a strict written procedure allows any exception.
+- The next shift's operator ~ They must use their own lock.
+- Anyone with bolt cutters ~ This could kill someone.
+
+? Lockout/tagout | OSHA-147
+After locking out a pump, what must you do before working on it?
+= Try to start it to prove that it's dead ~ Then return the switch to off.
+- Start work right away to save time in the outage ~ The wrong breaker may be locked.
+- Remove the tag ~ The tag must stay on.
+- Wait 24 hours ~ Time doesn't prove anything.
+
+? Chemical safety | OSHA-HAZ
+What does a Safety Data Sheet tell you?
+= A chemical's hazards, protection, first aid and spill steps ~ It has 16 standard sections.
+- The price and supplier only ~ It is a safety document.
+- The daily chemical use ~ That is in the operating log.
+- The quality of the water delivered to customers last year ~ That is in the consumer report.
+
+? Chemical safety | WSO
+Where does leaking chlorine gas collect?
+= Near the floor ~ It is about 2.5 times heavier than air.
+- Near the ceiling ~ That would be a lighter gas such as ammonia.
+- Evenly through the room ~ It settles low first.
+- Only inside the cylinder ~ A leak spreads.
+
+? Chemical safety | WSO
+What is used to find a small chlorine gas leak?
+= Ammonia vapor from a swab or squeeze bottle ~ It makes white smoke at the leak.
+- A lit match ~ Never use flame around chemicals.
+- Soapy water sprayed on the cylinder valve ~ Water plus chlorine makes acid that worsens the leak.
+- Your nose up close ~ Chlorine harms the lungs at low levels.
+
+? Chemical safety | WSO
+What breathing protection is needed to enter a room with a chlorine gas leak?
+= Self-contained breathing apparatus ~ It supplies its own clean air.
+- A dust mask ~ It doesn't stop gas.
+- A wet cloth ~ It gives no real protection.
+- An air-purifying cartridge respirator ~ It isn't safe for unknown or high levels.
+
+? Chemical safety | WSO
+What can happen if chlorine bleach is mixed with acid?
+= Toxic chlorine gas is released ~ Store and feed them apart.
+- Nothing ~ It is a dangerous reaction.
+- The bleach gets safer ~ It gets far more dangerous.
+- Oxygen is used up ~ Gas release is the hazard.
+
+? Chemical safety | WSO
+Why must calcium hypochlorite be kept away from oil, grease and organic material?
+= It can cause a fire ~ It is a strong oxidizer.
+- It turns to stone ~ This isn't the hazard.
+- It loses its color ~ This isn't the hazard.
+- It freezes ~ This isn't the hazard.
+
+? Chemical safety | WSO
+When diluting a strong acid, what is the safe order?
+= Add acid to water ~ The water absorbs the heat.
+- Add water to acid ~ It can boil and splash acid.
+- Pour both in together ~ Heat can't be controlled.
+- The order doesn't matter ~ It matters a great deal.
+
+? Chemical safety | WSO
+What should you do first if a chemical splashes in your eyes?
+= Rinse at an eyewash for at least 15 minutes ~ Then get medical help.
+- Rub them ~ This adds injury.
+- Put in eye drops ~ Drops can't flush out chemical.
+- Drive to the hospital before doing anything else ~ Damage happens in seconds, so rinse first.
+
+? Traffic safety | MUTCD
+What is the purpose of a taper of cones in a work zone?
+= Guiding traffic smoothly out of a closed lane ~ Its length goes up with speed.
+- Marking where to park ~ This isn't its use.
+- Showing where to dig ~ White paint does that.
+- Storing the cones neatly between two jobs ~ This isn't its use.
+
+? Traffic safety | MUTCD
+What national manual sets standards for work zone signs and cones?
+= Manual on Uniform Traffic Control Devices ~ It is known as the MUTCD.
+- National Electrical Code ~ That covers wiring.
+- Safe Drinking Water Act ~ That covers water quality.
+- AWWA C651 ~ That covers main disinfection.
+
+? Traffic safety | MUTCD
+What must every worker near traffic wear?
+= High-visibility safety vest or clothing ~ Drivers need to see you, day and night.
+- Dark coveralls ~ They hide you.
+- A life jacket ~ This is for work over water.
+- A back brace ~ This doesn't help visibility.
+
+? Traffic safety | MUTCD
+Which parts of a work zone come in this order: advance warning, transition, activity, and what last?
+= Termination area ~ Traffic returns to its normal path there.
+- Buffer space ~ This is part of the activity area.
+- Taper area ~ This is in the transition area.
+- Detour area ~ This isn't one of the four parts.
+
+? General safety | WSO
+Which fire extinguisher is right for an electrical fire?
+= Class C rated ~ Its agent does not conduct electricity.
+- Class A only ~ This is for wood and paper, often with water.
+- Class D ~ This is for burning metals.
+- Class K ~ This is for cooking oils.
+
+? General safety | OSHA
+At what average noise level over 8 hours must an employer start a hearing program?
+= 85 decibels ~ Protection becomes mandatory at higher levels.
+- 40 decibels ~ That is a quiet room.
+- 60 decibels ~ That is normal talking.
+- 140 decibels ~ That is a pain-level noise.
+
+? General safety | WSO
+What is the right way to lift a heavy object?
+= Bend the knees, keep it close and use your legs ~ Get help or a hoist for very heavy items.
+- Bend at the waist and twist as you lift the load ~ This injures the back.
+- Hold it at arm's length ~ This multiplies the load on the back.
+- Jerk it up quickly ~ This strains muscles.
+
+? General safety | OSHA
+At what angle should an extension ladder be set?
+= 1 foot out for each 4 feet up ~ This is the 4-to-1 rule.
+- 4 feet out for each 1 foot up ~ This would slide out.
+- Straight up and down ~ This would tip backward.
+- 1 foot out for each foot up ~ This is too flat.
+
+? Security | WSO
+You find a cut lock and an open hatch on a storage tank. What should you do first?
+= Call police and your supervisor, and don't disturb the scene ~ Isolate the tank if it can be done safely.
+- Replace the lock and leave ~ The water may be contaminated.
+- Climb in to look ~ This is unsafe and spoils evidence.
+- Drain the tank to the street, then refill it from the main ~ Evidence is lost and it may be hazardous.
+
+? Security | WSO
+What is a vulnerability assessment?
+= A review of where a system could be harmed and how to lower the risk ~ It covers physical, cyber and natural threats.
+- A test of each operator's health and ability to do heavy work alone ~ This is about the system.
+- A list of unpaid bills ~ This is a finance matter.
+- A measure of water hardness ~ This is water quality.
+
+? Security | AWIA
+Which federal law requires larger water systems to do risk assessments and emergency plans?
+= America's Water Infrastructure Act of 2018 ~ It applies to community systems serving more than 3,300 people.
+- Clean Air Act ~ This is about air pollution.
+- National Electrical Code ~ This is a wiring code.
+- Fair Labor Standards Act ~ This is about pay and hours.
+
+? Security | WSO
+Which step best protects a SCADA system from hackers?
+= Strong unique passwords and limited remote access ~ Extra sign-in steps and updates help too.
+- One password shared by everyone ~ It can't be controlled or traced.
+- Leaving default passwords in place ~ Attackers know these.
+- Posting login details in the control room for all ~ Anyone could use them.
+
+? Emergency planning | WSO
+What is an emergency response plan?
+= Written steps, roles and contacts for emergencies ~ It must be practiced and kept current.
+- The yearly budget ~ This is a finance document.
+- A list of new customers and their account numbers ~ This isn't an emergency tool.
+- A map for meter readers ~ This is for routine work.
+
+? Emergency planning | WSO
+What should customers do under a boil water advisory?
+= Bring water to a rolling boil for 1 minute before drinking ~ At high altitude, boil for 3 minutes.
+- Heat water until it is warm ~ This doesn't kill germs.
+- Run the water through a clean coffee filter before drinking ~ This doesn't remove germs.
+- Let it stand overnight ~ This doesn't kill germs.
+
+? Emergency planning | WSO
+When is a "do not use" notice better than a boil notice?
+= When chemical contamination is suspected ~ Boiling can concentrate chemicals or put them in the air.
+- When coliform bacteria are found ~ Boiling works for these.
+- When pressure falls slightly ~ This alone doesn't call for it.
+- When a tank is being painted outside ~ This doesn't affect the water.
+
+? Regulations | SDWA
+Which federal law sets drinking water standards for public systems?
+= Safe Drinking Water Act ~ Congress passed it in 1974.
+- Clean Water Act ~ This controls discharges to rivers and lakes.
+- Clean Air Act ~ This is about air.
+- Endangered Species Act ~ This is about wildlife.
+
+? Regulations | SDWA
+What does MCL stand for?
+= Maximum contaminant level ~ It is the highest amount legally allowed in drinking water.
+- Minimum chlorine level ~ Minimum residuals are separate rules.
+- Main control line ~ This isn't a term in the rules.
+- Monthly compliance list ~ This isn't a term in the rules.
+
+? Regulations | SDWA
+What is the difference between primary and secondary drinking water standards?
+= Primary protects health; secondary covers taste, odor and looks ~ Federal secondary standards are not enforceable.
+- Primary covers taste, odor and looks; secondary protects health ~ This is backward.
+- Primary is for cities; secondary is for towns ~ Size isn't the difference.
+- Primary is for wells; secondary is for rivers ~ Source isn't the difference.
+
+? Regulations | SDWA
+What is a public water system under federal rules?
+= One with 15 or more connections, or serving 25 or more people, for at least 60 days a year ~ It can be privately owned.
+- Only one that draws from a river or lake ~ Well systems count too.
+- Only one that is owned by a city or county and serves more than 3,300 people all year round ~ Ownership does not matter, and 3,300 is a cutoff in other rules.
+- Any private household well ~ One home isn't a public system.
+
+? Regulations | SDWA
+How soon must a Tier 1 public notice go out?
+= Within 24 hours ~ It covers immediate health risks such as E. coli.
+- Within 30 days ~ That is Tier 2.
+- Within 1 year ~ That is Tier 3.
+- Within 90 days ~ This isn't one of the tiers.
+
+? Regulations | SDWA
+How soon must a Tier 2 public notice go out?
+= Within 30 days ~ It covers violations that aren't an immediate danger.
+- Within 24 hours ~ That is Tier 1.
+- Within 1 year ~ That is Tier 3.
+- Within 7 years ~ This isn't a notice deadline.
+
+? Regulations | SDWA
+What is a Consumer Confidence Report?
+= A water quality report that community systems send to customers ~ It lists what was found and any violations.
+- A loan application ~ This isn't financial.
+- A pump test ~ This isn't for customers.
+- A list of customer complaints that the system sends to the state ~ Those are internal records.
+
+? Cross-connection control | WAC490
+In Washington, how often must an approved backflow assembly be tested?
+= On installation and at least once a year ~ Also after repair, moving, or a backflow incident.
+- Every 5 years ~ Too long under state rules.
+- Every 10 years, by the customer ~ A certified tester must do it far more often.
+- Only when it is seen leaking onto the ground ~ It must be tested on installation.
+
+? Cross-connection control | WAC490
+Who is responsible for a Washington water system's cross-connection control program?
+= The purveyor (the water system) ~ It must have a certified cross-connection control specialist.
+- The plumbing store ~ Sellers have no such duty.
+- The fire department ~ They may be a customer, not the program owner.
+- The federal EPA ~ The state rule puts it on the system.
+
+? Cross-connection control | WAC490
+Which assembly or method is needed for high-hazard premises such as a hospital or dairy?
+= An air gap or reduced pressure backflow assembly ~ These give the highest protection.
+- A single check valve ~ This isn't an approved assembly.
+- A double check valve assembly tested every year ~ This is for low hazards.
+- A gate valve kept closed ~ A closed valve isn't backflow protection.
+
+? Cross-connection control | WSO
+What is the most reliable way to prevent backflow?
+= An air gap ~ A physical space can't fail like moving parts.
+- A single check valve ~ It can stick or leak.
+- A hose bibb vacuum breaker ~ It covers only small, low-pressure uses.
+- A ball valve ~ This stops flow only when shut.
+
+? Cross-connection control | WSO
+How large must an air gap be?
+= Twice the supply pipe's diameter, and never under 1 inch ~ It is measured above the overflow rim.
+- Half the supply pipe's diameter, and never more than 1 inch ~ Too small to be safe.
+- Exactly 1 foot for every pipe ~ It depends on pipe size.
+- Any gap you can see ~ It must meet the minimum.
+
+? Cross-connection control | WSO
+Water is discharging steadily from the relief valve of a reduced pressure backflow assembly. What does this mean?
+= A check valve or the relief valve needs service ~ It is failing safe by dumping water out.
+- It is working perfectly and can be left like that ~ Only a brief spit is normal.
+- The relief port should be plugged ~ This removes the protection.
+- The customer is using too much water ~ Use doesn't open the relief.
+
+? Records | WSO
+Why should operators keep daily operating records?
+= To prove compliance and spot changes early ~ Good trends reveal problems before they fail.
+- To fill time ~ Records have legal and practical value.
+- To take the place of regular maintenance work ~ Records support maintenance.
+- To avoid sampling ~ Sampling is still required.
+
+? Records | WSO
+How should you fix a mistake in a written log?
+= Draw one line through it, correct it and initial it ~ The original must stay readable.
+- Cover it with correction fluid and write over it ~ This hides the original.
+- Tear out the page ~ This destroys a legal record.
+- Leave it and tell nobody ~ Wrong data can mislead others.
+
+? Records | WSO
+What is a standard operating procedure?
+= Written steps for doing a task the same safe way each time ~ It helps with training and consistency.
+- A verbal tip from a coworker ~ It must be written to be reliable.
+- A yearly budget ~ This is a finance document.
+- A manufacturer's advertisement for a new piece of equipment ~ This isn't a procedure.
+
+? Asset management | WSO
+What is the aim of asset management?
+= Keeping service reliable at the lowest long-term cost ~ It ranks assets by condition and by what failure would mean.
+- Replacing only the equipment that looks the oldest ~ Age alone is a poor guide.
+- Buying the cheapest parts ~ Low price can cost more over time.
+- Hiding repair costs ~ It makes costs visible.
+
+? Water loss | WSO
+What is non-revenue water?
+= Water produced but not billed ~ It includes leaks, theft, meter error and unbilled use.
+- Water sold at a discount ~ This still brings revenue.
+- Water that customers waste ~ It goes through the meter and is billed.
+- Water used by the largest customer ~ This is billed.
+
+? Water loss | WSO
+What is an apparent loss?
+= Water used but not measured or billed properly ~ Worn meters, theft and data errors cause it.
+- Water leaking from a main ~ That is a real loss.
+- Water lost from a tank overflow ~ That is a real loss.
+- Water lost to evaporation inside a closed pipe ~ Closed pipes don't lose water this way.
+
+? Public relations | WSO
+A customer calls, upset about dirty water. What should you do first?
+= Listen, get the details and record them ~ Then explain what will happen and follow up.
+- Tell them the water is fine ~ You don't know that yet.
+- Transfer the call until they give up ~ You could miss a real problem.
+- Blame their plumbing ~ You need facts first.
+
+? Public relations | WSO
+What should you do when a reporter asks about a contamination event?
+= Send them to the utility's spokesperson ~ One accurate voice prevents confusion.
+- Guess at the cause ~ Wrong information harms trust.
+- Deny that anything happened ~ This is dishonest and can be unsafe.
+- Share customers' names ~ This breaches privacy.
+
+? Public relations | WSO
+What should happen before a planned water shutoff?
+= Tell affected customers when and for how long ~ Give special notice to hospitals and dialysis patients.
+- Nothing, if it is under a day ~ People still need to prepare.
+- Tell only the people who call ~ Everyone affected needs notice.
+- Shut the water off first and explain it later ~ This can harm people who rely on water.

@@ -1,0 +1,125 @@
+package io.github.ih8legal.waterprep
+
+import android.graphics.Bitmap
+import android.os.ParcelFileDescriptor
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextInput
+import androidx.test.platform.app.InstrumentationRegistry
+import io.github.ih8legal.waterprep.study.Problem
+import java.io.File
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.Rule
+
+/** Walks through the app like a person would, and leaves pictures of it. */
+class ScreensTest {
+    @get:Rule val app = createAndroidComposeRule<MainActivity>()
+
+    private val model get() = androidx.lifecycle.ViewModelProvider(app.activity)[StudyModel::class.java]
+
+    private fun tap(text: String) = app.onNodeWithText(text).performClick()
+
+    private fun shoot(name: String) {
+        app.waitForIdle()
+        val tools = InstrumentationRegistry.getInstrumentation()
+        val file = File(tools.targetContext.externalCacheDir, "$name.png")
+        file.outputStream().use { tools.uiAutomation.takeScreenshot().compress(Bitmap.CompressFormat.PNG, 100, it) }
+        for (command in listOf("mkdir -p /sdcard/Download/shots", "cp ${file.path} /sdcard/Download/shots/")) {
+            ParcelFileDescriptor.AutoCloseInputStream(tools.uiAutomation.executeShellCommand(command)).use { it.readBytes() }
+        }
+    }
+
+    @Test fun walkThrough() {
+        shoot("1-home")
+        tap("Set date")
+        shoot("2-date")
+        tap("Set")
+        app.onNodeWithText("30 days to your test").assertIsDisplayed()
+
+        // A question from the plan, wrong on purpose.
+        val before = model.plan.size
+        tap("Start")
+        while (model.showing !is Showing.Ask) {
+            app.runOnUiThread {
+                model.solve(null)
+                model.next()
+            }
+            app.waitForIdle()
+        }
+        shoot("3-ask")
+        tap("I have an answer")
+        shoot("4-choices")
+        val ask = model.showing as Showing.Ask
+        app.onNodeWithText(ask.choices.first { !it.right }.text).performScrollTo().performClick()
+        shoot("5-wrong")
+        assertEquals(1, model.saved.memories.getValue(ask.item.id).misses)
+        tap("Flag as wrong")
+        tap("Next")
+        app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+        app.waitForIdle()
+        assertTrue(model.plan.size < before)
+        shoot("6-home-after")
+
+        // Math
+        app.onNodeWithText("Math").performScrollTo().performClick()
+        val work = model.showing as Showing.Work
+        app.onNode(hasText("Your answer")).performTextInput("1")
+        shoot("7-math")
+        tap("Check")
+        shoot("8-math-solved")
+        tap("Next")
+        val second = model.showing as Showing.Work
+        assertTrue(second.item.id != work.item.id)
+        app.onNode(hasText("Your answer")).performTextInput(Problem.show(second.problem.answer))
+        tap("Check")
+        assertTrue((model.showing as Showing.Work).right)
+        app.runOnUiThread { model.back() }
+
+        // My cards
+        app.onNodeWithText("My cards").performScrollTo().performClick()
+        tap("Add a card")
+        app.onNodeWithText("Question").performTextInput("What is a pig?")
+        app.onNodeWithText("Answer").performTextInput("A plug that cleans mains")
+        shoot("9-card")
+        tap("Save")
+        app.onNodeWithText("What is a pig?").assertIsDisplayed()
+        app.runOnUiThread { model.back() }
+
+        app.onNodeWithText("Flagged questions").performScrollTo().performClick()
+        shoot("a-flagged")
+        app.runOnUiThread { model.back() }
+
+        // The mock exam is kept when the app is left, and then finished.
+        app.onNodeWithText("Mock exam").performScrollTo().performClick()
+        val exam = model.saved.exam!!
+        app.onNodeWithText(exam.questions[0].choices[0].text).performScrollTo().performClick()
+        shoot("b-exam")
+        app.activityRule.scenario.recreate()
+        app.waitForIdle()
+        assertEquals(0, model.saved.exam!!.questions[0].picked)
+        app.runOnUiThread {
+            for (i in 1 until 100) {
+                model.goInExam(i)
+                val choices = exam.questions[i].choices
+                model.answerExam(choices.indexOfFirst { it.right == (i % 5 != 0) })
+            }
+        }
+        app.waitForIdle()
+        tap("Finish")
+        shoot("c-exam-end")
+        tap("See my score")
+        app.onAllNodesWithText("Your weakest area is first.").onFirst().assertIsDisplayed()
+        shoot("d-score")
+        tap("Back to start")
+        app.onNodeWithText("Links").performScrollTo().performClick()
+        shoot("e-links")
+    }
+}

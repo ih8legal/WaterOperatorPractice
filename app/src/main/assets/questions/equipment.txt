@@ -1,0 +1,615 @@
+? Main installation | WSO
+What is the best practice for the bottom of a trench before laying pipe?
+= Even support along the whole pipe, with holes dug for the bells ~ The barrel then carries the load, not the joints.
+- Firm support at the bells only, with the barrel left hanging ~ The pipe would bend and could crack.
+- Large rocks for drainage ~ Rocks make point loads that break pipe.
+- Loose organic soil ~ It settles unevenly.
+
+? Main installation | WSO
+What protects a pipe best from traffic loads and settlement?
+= Good bedding with backfill compacted in layers ~ Support around the pipe's sides is what carries load.
+- Dumping all the backfill in at once to save time ~ Voids are left and settle later.
+- Using frozen soil as backfill ~ It settles when it thaws.
+- Leaving the trench open longer ~ This adds hazard, not strength.
+
+? Main installation | WSO
+What is the common minimum horizontal separation between a water main and a sewer?
+= 10 feet ~ Edge to edge, so a leaking sewer is less likely to reach the main.
+- 2 feet ~ Too close for normal parallel installation.
+- 25 feet ~ More than the usual standard.
+- 50 feet ~ More than the usual standard for a parallel main.
+
+? Main installation | WSO
+When a water main must cross a sewer, what vertical arrangement is preferred?
+= Water main above, with at least 18 inches between them ~ Leaking sewage then falls away from the main.
+- Water main below, with at least 6 inches between them ~ A sewer leak would drain onto it.
+- Both pipes touching ~ Contact causes damage and contamination risk.
+- Both in one casing ~ A leak could then reach the water main.
+
+? Main installation | WSO
+What should be done with the open end of a main when work stops for the day?
+= Close it with a watertight plug ~ It keeps out dirt, trench water and animals.
+- Leave it open to dry ~ Contamination gets in.
+- Cover it with loose soil ~ This puts dirt in the pipe.
+- Fill it with chlorine tablets ~ Tablets do not replace a plug.
+
+? Main installation | WSO
+What decides how deep a water main should be buried in a cold climate?
+= The frost line ~ The pipe should lie below the deepest frost, with cover for traffic loads.
+- The length of the pipe ~ Length has no bearing on freezing.
+- The chlorine residual ~ Residual doesn't prevent freezing.
+- The meter size ~ Meters don't set main depth.
+
+? Main installation | WSO
+What does a tapping sleeve and valve let a crew do?
+= Connect a branch to a main while it is under pressure ~ Customers stay in service during a wet tap.
+- Repair a hydrant drain ~ That is done inside the hydrant.
+- Join two pipes of the same size end to end ~ That is a coupling.
+- Measure flow without a meter ~ It has no measuring role.
+
+? Main installation | WSO
+What should be done to a tapping sleeve before the main is cut?
+= Pressure test and disinfect it ~ Leaks and contamination are hard to fix afterward.
+- Bury it ~ The tap has to be made first.
+- Fill it with grease ~ Grease would contaminate the water.
+- Paint it blue ~ Color has no effect on the tap.
+
+? Main installation | WSO
+What does backfilling with material free of large rocks prevent?
+= Point loads that crack the pipe or damage its coating ~ This matters most close to the pipe.
+- Water hammer ~ Surge comes from velocity changes.
+- Taste and odor ~ Backfill does not affect taste.
+- High friction loss inside the pipe as water flows through ~ Friction depends on the inside of the pipe.
+
+? Pressure testing | C600
+What is a hydrostatic test on a new water main meant to show?
+= That joints and pipe hold pressure within the allowed leakage ~ The line is filled, pressurized above working pressure and watched.
+- That the water is free of bacteria ~ That is a coliform test.
+- That the pipe lining is smooth ~ That is a flow or C-factor test.
+- That the hydrants are painted the right color for their flow ~ Color is not tested this way.
+
+? Pressure testing | C600
+How long is a hydrostatic pressure test on a new main normally held?
+= At least 2 hours ~ Common AWWA installation practice uses a two-hour test.
+- 5 minutes ~ Too short to show slow leaks.
+- 24 hours ~ That is the chlorine contact time in the continuous-feed method.
+- 7 days ~ Far longer than needed.
+
+? Pressure testing | C600
+What must be removed from a pipeline before a hydrostatic test?
+= Trapped air ~ Air compresses, which hides leaks and makes a failure violent.
+- All the water ~ The test needs the pipe full of water.
+- The thrust restraint ~ Fittings would blow apart.
+- The backfill at every point ~ Partial backfill is needed to hold pipe down.
+
+? Main disinfection | C651
+What are the three usual ways to disinfect a new water main?
+= Tablet, continuous-feed and slug ~ These are the methods in AWWA C651.
+- Ozone, ultraviolet and boiling ~ These leave no lasting chlorine contact in a main.
+- Alum, lime and polymer ~ These are treatment chemicals.
+- Flushing, pigging and scraping ~ These clean but do not disinfect.
+
+? Main disinfection | C651
+In the continuous-feed method, what chlorine dose is put into a new main?
+= At least 25 mg/L ~ Current AWWA C651 practice; some older guides say 50 mg/L.
+- At least 4 mg/L ~ 4 mg/L is the most allowed in drinking water, on average.
+- At least 0.2 mg/L ~ That is a residual for customers.
+- At least 500 mg/L ~ Far above the method's dose.
+
+? Main disinfection | C651
+After 24 hours of continuous-feed disinfection, what free chlorine must remain in the main?
+= At least 10 mg/L ~ Less than this means the main had too much demand; repeat it.
+- At least 0.2 mg/L ~ That is a customer-level residual.
+- At least 25 mg/L ~ That is the starting dose.
+- Zero ~ This would show that disinfection failed.
+
+? Main disinfection | C651
+In the slug method, what chlorine dose moves through the main?
+= At least 100 mg/L ~ It is stronger because the contact time is shorter.
+- At least 25 mg/L ~ That is the continuous-feed dose.
+- At least 10 mg/L ~ That is the residual left after continuous feed.
+- At least 4 mg/L ~ That is the drinking water limit.
+
+? Main disinfection | C651
+How long must each part of the pipe be in contact with the chlorine slug?
+= At least 3 hours ~ The slug moves slowly enough to give every surface this time.
+- At least 24 hours ~ That is the continuous-feed method.
+- At least 30 minutes ~ Too short for the slug method.
+- At least 72 hours ~ Longer than needed.
+
+? Main disinfection | C651
+Which test must a new main pass before it goes into service?
+= Bacteriological (total coliform) ~ It shows that disinfection worked.
+- Hardness ~ This doesn't show safety.
+- Alkalinity (as calcium carbonate) ~ This doesn't show disinfection.
+- Fluoride ~ This has no link to main disinfection.
+
+? Main disinfection | C651
+What must happen to heavily chlorinated water flushed from a new main?
+= Dechlorinate it before it can reach a stream ~ Chlorine kills fish at very low levels.
+- Send it to customers slowly ~ It is far above the drinking water limit.
+- Discharge it to the nearest storm drain ~ Storm drains often lead straight to streams.
+- Store it in the clearwell ~ It would over-chlorinate the supply.
+
+? Main disinfection | C651
+Which chemical is commonly used to remove chlorine from flushed water?
+= Sodium thiosulfate ~ Ascorbic acid and sodium sulfite work too.
+- Sodium hypochlorite ~ This adds chlorine.
+- Sodium hydroxide ~ This raises pH.
+- Sodium fluoride ~ This adds fluoride.
+
+? Main disinfection | C651
+Why should the tablet method not be used if the pipe is dirty or wet inside?
+= It can't be flushed first without washing the tablets away ~ Clean, dry installation is needed for this method.
+- Tablets explode in water ~ They dissolve slowly.
+- The tablets would raise pressure ~ They have no real effect on pressure.
+- Dirt in the pipe raises the chlorine far too high ~ Dirt uses up chlorine.
+
+? Main breaks | WSO
+During a main break repair, why keep some pressure in the main as long as you safely can?
+= It keeps dirty trench water from getting into the pipe ~ Flow goes out, not in.
+- It makes the bolts on the repair clamp easier to turn ~ Pressure does not help bolting.
+- It raises the chlorine residual ~ Pressure doesn't make chlorine.
+- It stops the leak ~ Pressure feeds the leak.
+
+? Main breaks | WSO
+What is used to fix a small hole or crack around a pipe without cutting it?
+= A full-circle repair clamp ~ It wraps the pipe with a gasket and bolts tight.
+- A tapping sleeve ~ That is for making a branch.
+- A thrust block ~ That holds fittings in place.
+- A corporation stop ~ That connects a service.
+
+? Main breaks | WSO
+How are repair parts and pipe ends disinfected during a main break repair?
+= Swabbed or sprayed with 1 percent hypochlorite solution ~ This is strong enough for quick contact.
+- Rinsed with raw water ~ Raw water adds germs.
+- Wiped with gasoline ~ This is toxic and a fire hazard.
+- Left in the open air and sunshine for at least an hour ~ Sunlight isn't reliable disinfection.
+
+? Main breaks | WSO
+What is the first thing to do when a crew arrives at a main break?
+= Make the area safe and size up the hazard ~ Look at traffic, washed-out ground and electrical risks before starting.
+- Start digging right away to reach the pipe ~ Utilities must be located and the ground checked.
+- Shut every valve in town ~ Isolate the smallest area that works.
+- Take a bacteria sample ~ Sampling comes after repair.
+
+? Main breaks | WSO
+Which way does a circumferential break run?
+= Around the pipe ~ Bending or ground movement, often in cold weather, is the usual cause.
+- Along the pipe ~ That is a longitudinal split, often from pressure or crushing loads.
+- Only at the bell ~ That is a joint failure.
+- In a spiral from end to end ~ That is a different, rarer pattern.
+
+? Main breaks | WSO
+What should be done after a main is repaired and before full service returns?
+= Flush until clear and check the chlorine residual ~ Bacteria samples are added when contamination was possible.
+- Open all the valves as fast as possible ~ This causes surge and stirs up sediment.
+- Raise pressure to twice normal ~ This could break the main again.
+- Drain the storage tank ~ This removes the reserve.
+
+? Leak detection | WSO
+What do acoustic leak detectors listen for?
+= The sound of water escaping under pressure ~ Correlators compare two points to work out the location.
+- The sound of the pump motor ~ That is background noise.
+- Chlorine gas bubbles ~ There are none in a main.
+- The hum of electrical current in the pipe ~ That is how locators find pipe.
+
+? Leak detection | WSO
+At what time of day are leaks easiest to find by measuring flow?
+= Late at night ~ Customer use is lowest, so steady flow points to leaks.
+- Early evening ~ This is a peak use time.
+- Noon ~ Customer use hides leaks.
+- Right after school ends ~ Use is rising then.
+
+? Locating | APWA
+What color marks potable water lines under the APWA code?
+= Blue ~ Blue is for drinking water.
+- Green ~ Green is for sewers and drains.
+- Purple ~ Purple is for reclaimed water and irrigation.
+- Yellow ~ Yellow is for gas and oil.
+
+? Locating | APWA
+What do red marks on the ground mean before a dig?
+= Electric power lines ~ Red covers power cables, conduit and lighting.
+- Communication lines ~ Those are orange.
+- Gas lines ~ Those are yellow.
+- Proposed excavation ~ That is white.
+
+? Locating | APWA
+What do yellow marks on the ground mean before a dig?
+= Gas, oil, steam or petroleum lines ~ Hand dig near these with special care.
+- Drinking water lines ~ Those are blue.
+- Electric lines ~ Those are red.
+- Sewer lines ~ Those are green.
+
+? Locating | APWA
+What do orange marks on the ground mean before a dig?
+= Communication, alarm or signal lines ~ This includes phone, cable TV and fiber.
+- Electric power lines ~ Those are red.
+- Reclaimed water lines ~ Those are purple.
+- Survey marks ~ Those are pink.
+
+? Locating | APWA
+What does the color white mean in utility marking?
+= The area where digging is planned ~ The excavator marks it so locators know where to look.
+- A line that is out of service ~ White doesn't mean abandoned.
+- A drinking water line ~ That is blue.
+- A temporary survey mark ~ That is pink.
+
+? Locating | 811
+What must you do before digging, even for a small hole?
+= Call 811 and wait for utilities to be marked ~ State law sets how long to wait.
+- Check only your own water maps ~ They don't show other utilities.
+- Dig slowly with a backhoe and watch ~ This hits lines without warning.
+- Ask the property owner where the lines are buried ~ Owners often don't know.
+
+? Locating | 811
+How should you uncover a marked utility line?
+= By hand or vacuum digging near the marks ~ Marks are approximate, so expose the line gently.
+- With the backhoe bucket ~ This is how lines get cut.
+- With a trencher at low speed ~ This will cut the line.
+- By driving steel bars until you hit it ~ This can puncture gas or power lines.
+
+? Flushing | WSO
+What is the main reason for flushing water mains?
+= Removing sediment and stale water ~ It restores residual and clears up color, taste and odor.
+- Reducing the system's pressure ~ Low pressure is an unwanted side effect.
+- Testing customers' plumbing ~ It has no link to private plumbing.
+- Using up extra storage ~ This isn't the goal.
+
+? Flushing | C651
+What velocity is the usual target for flushing a main?
+= About 3 feet per second or more ~ Slower water leaves sediment behind; some older guides say 2.5.
+- About 0.5 feet per second ~ This won't lift sediment.
+- About 1 foot per second ~ This moves water without scouring.
+- About 25 feet per second ~ This would cause damage.
+
+? Flushing | WSO
+What is unidirectional flushing?
+= Closing valves so water runs one way at high speed from clean to dirty areas ~ It cleans better and uses less water.
+- Opening many hydrants at once so that the whole system flows at the same time ~ This gives low velocity everywhere.
+- Flushing only through customers' taps ~ This isn't main flushing.
+- Running the pumps backward ~ Pumps are not run this way.
+
+? Flushing | WSO
+In what order should a distribution system be flushed?
+= From the source outward ~ Clean water then follows the dirty water out.
+- From the dead ends back to the source ~ Dirty water would be pulled through cleaned mains.
+- In random order ~ Clean areas would get dirty again.
+- From the lowest pressure zone upward ~ Pressure isn't the guide; the clean source is.
+
+? Flushing | WSO
+Which customers should get special notice before mains are flushed?
+= Dialysis patients, laundries and food businesses ~ Color and pressure changes affect them most.
+- Only customers with past-due or unpaid bills ~ Billing has no bearing.
+- Only fire departments ~ They need notice, but so do customers.
+- Nobody, if it is done at night ~ Water may still be discolored in the morning.
+
+? Flushing | WSO
+What does pigging a main do?
+= Pushes a foam or plastic plug through to scrape out deposits ~ It helps restore carrying capacity.
+- Freezes a short section of pipe solid to stop the flow ~ That is pipe freezing.
+- Adds a cement lining ~ Lining may follow the cleaning.
+- Finds leaks by sound ~ That is acoustic detection.
+
+? Valve maintenance | WSO
+What is the main reason to exercise valves regularly?
+= To keep them working and find ones that don't ~ Valves that sit still seize with rust and scale.
+- To raise the pressure in that part of the system ~ Valves can't add pressure.
+- To measure flow in the main ~ Meters do that.
+- To add chlorine to the main ~ This has no link to exercising.
+
+? Valve maintenance | WSO
+How should you turn a valve that hasn't moved in years?
+= A few turns, back off, then repeat ~ This clears scale and prevents a broken stem.
+- With one hard pull to the end ~ This can snap the stem.
+- By hammering the stem ~ This bends or breaks it.
+- With the longest cheater bar you have ~ Too much torque breaks the valve.
+
+? Valve maintenance | WSO
+What should be recorded when a gate valve is exercised?
+= Location, turns, direction to open and condition ~ Turn counts later show if it's fully closed.
+- The names of the crew members, and nothing else ~ Valve details are what helps later.
+- Only the weather ~ This doesn't help operate the valve.
+- The chlorine dose ~ This belongs in water quality records.
+
+? Valve maintenance | WSO
+Which way do most valves turn to open?
+= Counterclockwise ~ Some systems have clockwise-open valves, so check the records.
+- Clockwise ~ Some do, but this isn't the common way.
+- Either way ~ Each valve opens in one direction only.
+- They pull straight up ~ Buried gate valves turn.
+
+? Valve maintenance | WSO
+A gate valve turned shut still lets water past. What is a common cause?
+= Debris in the seat ~ Partly opening it to flush the seat may clear it.
+- High chlorine residual ~ This doesn't stop a gate from seating.
+- A closed curb stop ~ This is downstream on a service.
+- Low pH ~ This doesn't cause sudden leakage.
+
+? Hydrant maintenance | WSO
+How often should fire hydrants normally be inspected?
+= At least once a year ~ In freezing areas, dry barrels are checked before winter too.
+- Every 10 years ~ Problems would go unseen for years.
+- Only after a fire ~ Faults must be found before a fire.
+- Only when they are painted ~ Paint isn't a test.
+
+? Hydrant maintenance | WSO
+What does it mean if water stands in a dry-barrel hydrant after it's closed?
+= The drain is plugged or the main valve leaks ~ Listen for flow to tell which.
+- The hydrant is working normally and is ready ~ The barrel should empty.
+- The street main is too large ~ Main size doesn't matter here.
+- The nozzle cap is missing ~ This wouldn't fill the barrel.
+
+? Hydrant maintenance | WSO
+A dry-barrel hydrant won't drain because of high groundwater. What should be done?
+= Plug the drain and pump the barrel out after each use ~ Also tag it so crews know.
+- Leave the main valve slightly open ~ Water would wash out the soil and could freeze.
+- Fill the barrel with automotive antifreeze every fall ~ This is toxic to people.
+- Remove the auxiliary valve ~ You would lose the means to isolate it.
+
+? Hydrant maintenance | WSO
+What should be done with nozzle cap threads during a hydrant inspection?
+= Clean and lubricate them with food-grade grease ~ Caps must come off quickly in a fire.
+- Paint them ~ Paint makes caps stick.
+- Seal them with epoxy so that nobody can open them ~ They could not be opened.
+- Wrap them with wire ~ This blocks hose connections.
+
+? Tank maintenance | C652
+What should be done after workers have been inside a storage tank?
+= Clean, disinfect and pass bacteria tests before use ~ Entry can bring in contamination.
+- Refill it and put it straight back into service ~ The water may be unsafe.
+- Only repaint it ~ Paint doesn't disinfect.
+- Leave it empty for a week ~ Drying isn't an accepted disinfection.
+
+? Tank maintenance | WSO
+What should a routine tank inspection check first for sanitary defects?
+= Hatch, vent screen, overflow and roof for openings ~ These are where birds, insects and rain get in.
+- The color of the exterior paint ~ Looks matter less than openings.
+- The distance from the tank to the nearest public road ~ This doesn't change.
+- The name on the tank ~ This has no health effect.
+
+? Tank maintenance | WSO
+What system protects the wetted steel inside a tank by using a small electric current?
+= Cathodic protection ~ The current makes the steel the cathode so it doesn't corrode.
+- SCADA ~ It monitors and controls.
+- Telemetry ~ It sends data.
+- Ground-fault protection ~ It protects people from shock.
+
+? Tank maintenance | WSO
+Which metal is often used as a sacrificial anode to protect steel?
+= Magnesium ~ Zinc is used too; both corrode in place of the steel.
+- Copper ~ Copper would make steel corrode faster.
+- Gold ~ It is more noble than steel.
+- Stainless steel ~ It is more noble than plain steel.
+
+? Pump operation | WSO
+What is priming a centrifugal pump?
+= Filling the casing and suction line with water before starting ~ It can't move air well enough to pull water up.
+- Greasing the bearings ~ That is lubrication.
+- Running it at full speed for a few minutes to warm it up ~ Running dry damages the seal.
+- Painting the casing ~ That is not a pump operation.
+
+? Pump operation | WSO
+What is cavitation?
+= Vapor bubbles forming in low pressure and collapsing on the impeller ~ It pits metal and sounds like pumping gravel.
+- Air leaking from the packing ~ That is air binding or a leak.
+- Rust forming on the shaft ~ That is corrosion.
+- Water flowing backward through the pump after the power is shut off ~ That is reverse flow.
+
+? Pump operation | WSO
+A pump sounds as if it is pumping gravel. What is the most likely problem?
+= Cavitation ~ Check for a plugged suction, high lift or too much flow.
+- Normal operation ~ A healthy pump runs smoothly.
+- Low chlorine residual ~ Chlorine makes no such noise.
+- High discharge head ~ This cuts flow; cavitation usually starts at the suction.
+
+? Pump operation | WSO
+Which condition is most likely to cause cavitation?
+= A blocked suction strainer or closed suction valve ~ Pressure at the impeller eye falls too low.
+- A closed discharge valve during a very short run ~ This overheats water but starves nothing at the suction.
+- A full storage tank ~ This raises discharge head.
+- A new impeller ~ New parts don't cause it.
+
+? Pump operation | WSO
+What should never be done with a positive displacement pump?
+= Running it against a closed discharge valve ~ Pressure keeps climbing until something breaks.
+- Running it at a low flow rate ~ These pumps handle low flow well.
+- Fitting a pressure relief valve ~ A relief valve is recommended.
+- Using it to feed chemicals ~ That is a normal use.
+
+? Pump operation | WSO
+Why is a centrifugal pump often started with its discharge valve closed or throttled?
+= It lowers the starting load and prevents surge ~ Then open the valve slowly.
+- It raises the pump's flow as it comes up to speed ~ Flow is near zero with it closed.
+- It primes the pump ~ Priming must be done first.
+- It cools the motor ~ It must not run closed for long.
+
+? Pump operation | WSO
+What happens if a centrifugal pump runs a long time with its discharge valve closed?
+= The water in the casing overheats and damages the pump ~ Energy turns to heat with no flow to carry it off.
+- The pressure keeps rising until the discharge pipe bursts ~ That is a positive displacement pump; this one tops out at shutoff head.
+- The pump runs backward ~ Nothing drives it backward.
+- The flow doubles ~ There is no flow.
+
+? Pump operation | WSO
+A pump is running but no water comes out. What should you check first?
+= Whether it has lost its prime ~ Look for suction leaks, low water level or a stuck foot valve.
+- Whether the meter has been read ~ Reading does not affect flow.
+- Whether the tank is painted ~ Paint does not affect flow.
+- Whether the chlorine is on ~ Feed does not affect pumping.
+
+? Pump operation | WSO
+What does a foot valve do on a suction line?
+= Holds water in the line so the pump stays primed ~ It is a check valve at the bottom, usually with a strainer.
+- Reduces discharge pressure ~ That is a control valve.
+- Measures the flow of water going into the pump ~ That is a meter.
+- Releases air from the tank ~ That is a vent.
+
+? Pump maintenance | WSO
+How much should water-lubricated pump packing leak while running?
+= A slow, steady drip ~ The drip cools and lubricates the shaft.
+- Not at all ~ Dry packing burns and scores the shaft.
+- A strong spray ~ Packing is worn or loose.
+- Only when the pump is off ~ Cooling is needed while it turns.
+
+? Pump maintenance | WSO
+What is the difference between a mechanical seal and packing?
+= A mechanical seal should have no visible leak ~ Packing needs to drip.
+- A mechanical seal must drip steadily ~ This would show it's failing.
+- Packing uses polished faces pressed together ~ That is how a mechanical seal works.
+- Packing never needs adjusting ~ The gland is tightened from time to time.
+
+? Pump maintenance | WSO
+How should the packing gland be tightened when leakage is too high?
+= Evenly, a little at a time, while running ~ Let the flow settle between adjustments.
+- As tight as possible ~ This burns the packing and scores the sleeve.
+- One side only ~ This cocks the gland and wears the shaft.
+- Only with the suction valve fully shut off ~ The pump would run dry.
+
+? Pump maintenance | WSO
+What are wear rings for in a centrifugal pump?
+= Limiting leakage from discharge back to suction ~ They are cheap parts that take wear instead of the casing.
+- Holding the motor and pump to their base plate ~ Bolts do that.
+- Balancing the shaft ~ Balancing is done on the impeller.
+- Sealing the discharge flange ~ A gasket does that.
+
+? Pump maintenance | WSO
+What is a common result of poor alignment between a pump and its motor?
+= Vibration and early bearing failure ~ Coupling and seal wear follow too.
+- Higher chlorine demand in the water ~ This has no link.
+- Lower static head ~ Elevations set static head.
+- A larger impeller ~ Parts don't grow.
+
+? Pump maintenance | WSO
+What happens when a motor bearing is given too much grease?
+= It overheats ~ Extra grease churns and can also damage seals.
+- It runs cooler ~ Churning adds heat.
+- It lasts longer ~ Over-greasing shortens its life.
+- Nothing ~ It is a common cause of failure.
+
+? Pump maintenance | WSO
+What does unusual heat at a pump bearing tell you?
+= There is a lubrication, alignment or wear problem ~ Shut down and find the cause before it fails.
+- The pump is running at its best efficiency point ~ Efficient pumps run cool.
+- The water is too cold ~ Cold water doesn't heat bearings.
+- The tank is full ~ Level doesn't heat bearings directly.
+
+? Motors and electrical | WSO
+What does a megohmmeter test?
+= The condition of motor winding insulation ~ Falling readings over time warn of failure.
+- The speed of the motor ~ That is a tachometer.
+- The current while running ~ That is an ammeter.
+- The flow from the pump ~ That is a flow meter.
+
+? Motors and electrical | WSO
+What instrument measures the current a motor draws without cutting the wire?
+= Clamp-on ammeter ~ It senses the magnetic field around one conductor.
+- Megohmmeter ~ It tests insulation with power off.
+- Tachometer ~ It measures speed.
+- Manometer ~ It measures pressure.
+
+? Motors and electrical | WSO
+What does a breaker or overload relay that trips repeatedly mean?
+= There is a fault to find before resetting again ~ It may be an overload, short or single phasing.
+- The breaker is weak and should be taped on ~ This risks fire and death.
+- A larger fuse should be fitted ~ This removes the protection.
+- The motor is running well ~ A healthy motor doesn't trip.
+
+? Motors and electrical | WSO
+What is single phasing in a three-phase motor?
+= Losing one of the three phases ~ The motor overheats and can burn out if it isn't protected.
+- Starting the motor at low speed ~ That is reduced-voltage or drive starting.
+- Running on battery power ~ This isn't single phasing.
+- Using only one pump ~ This is a pumping choice.
+
+? Motors and electrical | WSO
+What does a variable frequency drive do?
+= Changes motor speed to match demand ~ It saves energy and softens starts and stops.
+- Changes the pump's impeller size ~ That is trimming, done in a shop.
+- Tests the insulation ~ That is a megohmmeter.
+- Supplies power in an outage ~ That is a generator.
+
+? Motors and electrical | WSO
+How do you make a three-phase motor turn the other way?
+= Swap any two of the three power leads ~ A qualified person does it with power locked out.
+- Swap all three leads around in order ~ Moving all three keeps the same rotation.
+- Turn the motor around ~ This changes its position only.
+- Lower the voltage ~ This cuts torque, not direction.
+
+? Motors and electrical | WSO
+Why is a standby generator run under load on a schedule?
+= To prove that it can carry the system in an outage ~ Running without load can also foul a diesel engine.
+- To use up old fuel ~ This is a side benefit, not the purpose.
+- To save on power bills ~ Generator power costs more.
+- To let the utility charge its customers a higher rate ~ This has no link.
+
+? Meter maintenance | WSO
+Why should large customer meters be tested more often than home meters?
+= A small error in a large meter loses a lot of revenue ~ Large meters carry most of the volume.
+- They never wear ~ They wear like any other.
+- They are much easier to reach than the meters at homes ~ Access isn't the reason.
+- They hold more chlorine ~ This has no link.
+
+? Meter maintenance | WSO
+A customer's meter moves when every tap in the house is shut off. What does this suggest?
+= A leak on the customer's side ~ Toilets are a common cause.
+- A leak in the street main ~ Main leaks don't pass through the meter.
+- A meter that has stopped ~ It is moving.
+- A high chlorine residual ~ This has no link.
+
+? Meter maintenance | WSO
+Last month a meter read 4,512 (hundreds of gallons) and this month 4,587. How much was used?
+= 7,500 gallons ~ The difference is 75, times 100 gallons.
+- 75 gallons ~ Multiply by the 100-gallon unit.
+- 750 gallons ~ This multiplies by 10.
+- 458,700 gallons ~ This is the reading, not the difference.
+
+? Service lines | WSO
+Where should a service tap usually be made on a main?
+= On the side, near the 45-degree point ~ It avoids air at the top and sediment at the bottom.
+- At the very bottom ~ Sediment would enter the service.
+- At a joint ~ Tapping there weakens the joint.
+- As close as possible to another tap ~ Closely spaced taps weaken the pipe.
+
+? Service lines | WSO
+What does a gooseneck in a service line at the main do?
+= Allows movement without breaking the line ~ The loop flexes as soil settles; old lead ones should be reported.
+- Traps sediment ~ It isn't a trap.
+- Prevents backflow from the customer's side ~ Water can flow either way through it.
+- Measures pressure ~ It has no gauge.
+
+? Service lines | WSO
+What must be recorded about each service line for the federal inventory?
+= Its material, including lead or unknown ~ Systems must list lead, galvanized requiring replacement, non-lead or unknown.
+- Its yearly water use, in thousands of gallons ~ This is billing data.
+- Its paint color ~ Buried lines aren't painted.
+- Its owner's age ~ This isn't collected.
+
+? Well maintenance | C654
+How is a new or repaired well normally disinfected?
+= With a strong chlorine solution held for hours, then pumped out and tested ~ AWWA C654 covers it.
+- By pumping it to waste for 5 minutes and then putting it back into service ~ This doesn't disinfect.
+- With alum ~ Alum is a coagulant.
+- By lowering the pump ~ This doesn't kill bacteria.
+
+? Well maintenance | WSO
+Where should the top of a well casing end?
+= Above ground and above flood level, with a sanitary seal ~ This keeps surface water out.
+- Below ground in a pit ~ Pits flood.
+- Level with the ground ~ Runoff can enter.
+- Under the pump house floor, so that it can't be damaged ~ Leaks could collect around it.
+
+? Well maintenance | WSO
+Which of a well's records best shows a slow loss of performance?
+= Static level, pumping level and yield over time ~ They let you track specific capacity.
+- The date the pump house was last painted ~ This says nothing about the well.
+- The name of the driller ~ Useful, but not a trend.
+- The daily weather ~ It doesn't track well condition.
+
+? Maintenance planning | WSO
+What is preventive maintenance?
+= Scheduled work done before equipment fails ~ It cuts breakdowns and extends life.
+- Repair done after a failure ~ That is corrective or reactive work.
+- Replacing everything each year ~ This wastes good equipment.
+- Waiting until customers complain before acting ~ That is reactive.

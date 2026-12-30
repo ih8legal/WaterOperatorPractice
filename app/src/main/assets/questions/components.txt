@@ -1,0 +1,720 @@
+? Pressure and head | WSO
+How many feet of water does it take to produce 1 psi at the bottom of the column?
+= 2.31 feet ~ A column 2.31 ft tall presses down with 1 psi, whatever its width.
+- 0.433 feet ~ 0.433 is the reverse: the psi made by 1 foot of water.
+- 7.48 feet ~ 7.48 is the number of gallons in a cubic foot.
+- 8.34 feet ~ 8.34 is the weight of a gallon of water in pounds.
+
+? Pressure and head | WSO
+What pressure does each foot of water depth add?
+= 0.433 psi ~ 1 ÷ 2.31 = 0.433 psi per foot.
+- 2.31 psi ~ 2.31 is the feet of water in 1 psi, the other way round.
+- 1.0 psi ~ It takes 2.31 ft of water to make 1 psi.
+- 0.746 psi ~ 0.746 converts horsepower to kilowatts.
+
+? Pressure and head | WSO
+What is static pressure in a water main?
+= The pressure when no water is flowing ~ Static means at rest, so there is no friction loss in the reading.
+- The pressure while a hydrant is flowing ~ That is residual pressure.
+- The pressure caused by a sudden valve closure ~ That is a surge, or water hammer.
+- The pressure measured by a pitot gauge ~ A pitot gauge reads velocity pressure in a flowing stream.
+
+? Pressure and head | NFPA291
+During a hydrant flow test, what is the pressure at the test hydrant called while other hydrants are flowing?
+= Residual pressure ~ It is what remains in the main after flow and friction losses.
+- Static pressure ~ Static pressure is read before anything flows.
+- Pitot pressure ~ Pitot pressure is read in the stream at the flowing hydrant.
+- Surge pressure ~ Surge is a brief spike from a sudden change in velocity.
+
+? Pressure and head | WAC230
+In Washington, what pressure must a new system be designed to deliver at the meter during peak hourly demand?
+= 30 psi ~ State design rules call for 30 psi under peak hourly demand.
+- 20 psi ~ 20 psi is the floor during fire flow with maximum day demand.
+- 5 psi ~ 5 psi is the normal minimum for transmission lines, not for customers.
+- 80 psi ~ 80 psi is a common point for adding pressure reducers, not a minimum.
+
+? Pressure and head | WAC230
+What is the lowest pressure allowed in the distribution system during fire flow?
+= 20 psi ~ Below 20 psi, backflow and contamination become a real risk.
+- 0 psi ~ Zero pressure invites contaminated water in through leaks.
+- 30 psi ~ 30 psi is Washington's peak hourly demand design value.
+- 50 psi ~ 50 psi is a comfortable service pressure, not the fire flow minimum.
+
+? Pressure and head | WSO
+What does the hydraulic grade line show?
+= The height water would rise to in open tubes along the pipe ~ It is elevation plus pressure head at each point.
+- The depth of the buried pipe below the street along its route ~ That is cover, shown on a profile drawing.
+- The slope that the pipe was laid on ~ Pipe slope is grade and does not depend on pressure.
+- The speed of the water at each point ~ Velocity head is what separates it from the energy grade line.
+
+? Pressure and head | WSO
+A customer lives at a much higher elevation than the rest of the pressure zone. What should you expect at that house?
+= Lower pressure than neighbors downhill ~ Each foot of extra elevation costs 0.433 psi.
+- Higher pressure than neighbors downhill ~ Pressure is highest at the low points.
+- The same pressure as everyone in the zone ~ Pressure changes with elevation inside a zone.
+- Higher chlorine residual than neighbors ~ Elevation does not raise chlorine residual.
+
+? Flow and friction | WSO
+What does friction head loss do as the flow velocity in a pipe goes up?
+= Increases sharply ~ Loss rises with nearly the square of velocity.
+- Stays about the same ~ Friction depends strongly on velocity.
+- Decreases slightly ~ Faster water loses more energy, not less.
+- Drops to zero ~ Loss is zero only when water is standing still.
+
+? Flow and friction | WSO
+What does a high Hazen-Williams C factor tell you about a pipe?
+= The inside of the pipe is smooth ~ High C means low roughness and less head loss.
+- The inside of the pipe is rough ~ Rough, tuberculated pipe has a low C.
+- The pipe has a thick wall ~ C says nothing about wall thickness.
+- The pipe is under high pressure ~ C describes roughness, not pressure.
+
+? Flow and friction | WSO
+What usually happens to the C factor of unlined cast iron pipe as it ages?
+= It goes down as rust deposits build up ~ Tuberculation makes the wall rough and narrows the bore.
+- It goes up as the wall wears smooth ~ Iron corrodes and roughens rather than polishing.
+- It stays constant for the life of the pipe ~ Only smooth, non-corroding linings come close to that.
+- It changes only when pressure changes ~ Roughness is a surface condition.
+
+? Flow and friction | WSO
+Four things raise friction loss in a pipeline: flow, roughness, length, and what about the diameter?
+= A smaller diameter ~ The same flow must move much faster through a smaller pipe.
+- A larger diameter ~ Larger pipe lowers velocity and loss.
+- A diameter that matches the pump outlet ~ Matching sizes does not itself raise loss.
+- Diameter makes no difference ~ It has the largest effect of all.
+
+? Flow and friction | WSO
+What is the continuity equation for flow in a pipe?
+= Q = A × V ~ Flow equals the cross-section area times velocity.
+- Q = A ÷ V ~ Dividing gives a meaningless unit.
+- Q = V ÷ A ~ Velocity is flow divided by area, not the reverse.
+- Q = A + V ~ Area and velocity have different units and can't be added.
+
+? Flow and friction | WSO
+A pipe narrows from 12 inches to 6 inches while carrying the same flow. What happens to the velocity?
+= It becomes four times as fast ~ Half the diameter is one quarter of the area.
+- It becomes twice as fast ~ Area depends on the square of the diameter.
+- It becomes half as fast ~ Less area means faster flow, not slower.
+- It does not change ~ Only flow stays the same; velocity follows area.
+
+? Water hammer | WSO
+What causes water hammer?
+= A sudden change in the speed of the water ~ Stopping moving water turns its momentum into a pressure wave.
+- Too much chlorine in the water ~ Chlorine has no part in surges.
+- A slow drop in tank level ~ Slow changes do not create surges.
+- A steady flow of water through a long, rough pipe ~ Steady flow causes friction loss, not surge.
+
+? Water hammer | WSO
+How should you operate a hydrant or main valve to prevent water hammer?
+= Open and close it slowly ~ A gradual change keeps the pressure wave small.
+- Close it as fast as possible ~ Fast closure is what makes the surge.
+- Open it only halfway ~ A half-open hydrant can leak out its drain and wash out the soil.
+- Leave a second valve shut upstream ~ That stops flow but does not control the surge.
+
+? Water hammer | WAC230
+In Washington, transmission mains designed for velocities above what speed need a surge analysis?
+= 10 feet per second ~ State design rules require a hydraulic transient analysis above 10 ft/s.
+- 2 feet per second ~ This is an ordinary operating velocity.
+- 3 feet per second ~ This is close to a flushing velocity.
+- 25 feet per second ~ Damage risk starts far below this.
+
+? Demand | WSO
+What is peak hourly demand?
+= The highest use during any one hour ~ It is usually the largest demand short of fire flow.
+- The average use over a year ~ That is average annual demand.
+- The highest total use in one day ~ That is maximum day demand.
+- The use between midnight and 4 a.m. ~ That is minimum night flow, useful for finding leaks.
+
+? Demand | WSO
+What is maximum day demand?
+= The highest total use in 24 hours during the year ~ Supply sources are commonly sized to meet it.
+- The highest use in one hour ~ That is peak hourly demand.
+- A year's use divided by 365 ~ That is average day demand.
+- The design capacity of the largest pump in the whole system ~ Capacity is what equipment can do, not what customers use.
+
+? Demand | WSO
+Which use usually sets the needed pipe size and storage in a small distribution system?
+= Fire flow ~ Fire demand is short but far larger than small-system domestic use.
+- Drinking and cooking ~ These are a tiny part of demand.
+- Meter testing ~ Testing uses very little water.
+- Leak losses ~ Leaks matter but don't normally set the design.
+
+? Demand | WSO
+What does "per capita" water use mean?
+= Average use per person per day ~ Total daily use divided by the people served.
+- Average use per service connection ~ That is per connection, not per person.
+- Total use by the whole system ~ That is system demand.
+- Highest use by a single customer ~ That is a large-user figure.
+
+? System layout | WSO
+What is the main advantage of a looped or gridded distribution system?
+= Water can reach each point from more than one direction ~ Repairs isolate fewer customers and fire flow is better.
+- It uses much less pipe than a branching system of the same size ~ Loops need more pipe.
+- It needs no valves ~ Loops need valves to isolate sections.
+- It has higher water age at every point ~ Looping usually lowers water age.
+
+? System layout | WSO
+What water quality problem is most common in dead-end mains?
+= Stale water with low chlorine residual ~ Water sits, so chlorine decays and sediment settles.
+- Very high pressure ~ Dead ends do not raise pressure.
+- Excess dissolved oxygen in the water ~ Oxygen tends to be used up in stagnant water.
+- Too much fluoride ~ Fluoride does not build up in dead ends.
+
+? System layout | WSO
+What should be installed at the end of a dead-end main?
+= A blow-off or hydrant for flushing ~ It lets you move out stale water and sediment.
+- An altitude valve to control the level ~ Altitude valves control tank filling.
+- A compound meter ~ Meters do not fix stagnation.
+- A foot valve ~ Foot valves belong on pump suction lines.
+
+? System layout | WSO
+Why is a distribution system split into pressure zones?
+= To keep pressures reasonable at different elevations ~ Each zone serves a limited range of elevation.
+- To bill customers at different rates ~ Zones are hydraulic, not financial.
+- To keep water with different disinfectants from mixing ~ Zones normally carry the same water.
+- To avoid needing any storage ~ Zones often have their own storage.
+
+? System layout | WSO
+What is the difference between a transmission main and a distribution main?
+= Transmission mains move large flows with few or no customer taps ~ Distribution mains carry water past the customers.
+- Transmission mains carry only raw water and never finished water ~ They can carry raw or finished water.
+- Distribution mains are always larger ~ Transmission mains are usually larger.
+- Distribution mains have no valves ~ They need valves for isolation.
+
+? Water age | WSO
+What happens to chlorine residual as water age increases?
+= It falls ~ Chlorine keeps reacting with water, pipe walls and deposits.
+- It rises ~ Nothing in the pipe adds chlorine.
+- It stays constant ~ Residual decays with time.
+- It turns into fluoride ~ These are unrelated chemicals.
+
+? Water age | WSO
+Which disinfection byproduct result usually goes up with water age in a chlorinated system?
+= Total trihalomethanes ~ They keep forming as long as chlorine and organics are together.
+- Nitrate ~ Nitrate comes mainly from source water or nitrification.
+- Lead from the source ~ Lead comes mostly from customer plumbing.
+- Turbidity at the source ~ Source turbidity is not a byproduct.
+
+? Water age | WSO
+What operating change reduces water age in an oversized storage tank?
+= Lowering the operating level and turning the water over more ~ More of the volume is replaced each day.
+- Keeping the tank completely full at all times of the day and night ~ A full tank barely exchanges its water.
+- Closing the tank's vent ~ The vent lets air in and out; closing it can damage the tank.
+- Raising the overflow elevation ~ More volume means older water.
+
+? Pipe materials | WSO
+Why is ductile iron pipe often wrapped in polyethylene when it is buried?
+= To protect it from corrosive soil ~ The loose wrap separates metal from aggressive soil and moisture.
+- To insulate it from freezing ~ Thin film gives almost no insulation; depth prevents freezing.
+- To raise its pressure rating ~ Wrap adds no strength.
+- To make it easy to find with a locator ~ Metal pipe can be traced already.
+
+? Pipe materials | WSO
+What is the purpose of cement-mortar lining inside ductile iron pipe?
+= To prevent corrosion and tuberculation ~ It keeps water off the iron and holds the C factor up.
+- To add weight so the pipe won't float ~ Weight is not the reason for the lining.
+- To make the pipe flexible ~ Cement lining is brittle, not flexible.
+- To add chlorine to the water ~ Lining gives off no chlorine.
+
+? Pipe materials | WSO
+What must be buried along with PVC water main so that it can be located later?
+= Tracer wire ~ PVC does not conduct, so locators need a wire to follow.
+- Polyethylene wrap ~ Wrap protects metal pipe from soil.
+- A sacrificial anode ~ Anodes protect metal and do nothing for PVC.
+- Copper tubing ~ Tubing would be a service line, not a tracer.
+
+? Pipe materials | WSO
+What is a weakness of PVC pipe stored outdoors for a long time?
+= Sunlight makes it brittle ~ Ultraviolet light lowers its impact strength, so cover it.
+- It rusts at the joints ~ PVC does not rust.
+- It softens permanently in rain ~ Water does not harm it.
+- It absorbs chlorine from the air ~ This is not a storage problem.
+
+? Pipe materials | WSO
+What soil condition makes PVC or polyethylene pipe a poor choice?
+= Soil contaminated with gasoline or solvents ~ Organic chemicals can pass through plastic pipe and gaskets.
+- Sandy soil with good drainage and few rocks ~ This is good bedding.
+- Soil with low resistivity ~ Corrosive soil harms metal, not plastic.
+- Soil above the water table ~ Dry soil is no problem.
+
+? Pipe materials | WSO
+What hazard comes with cutting asbestos-cement pipe using a dry power saw?
+= Releasing asbestos fibers that can be inhaled ~ Use wet methods, proper tools and trained staff.
+- Creating chlorine gas ~ There is no chlorine in the pipe wall.
+- An electric shock from the pipe ~ The pipe does not conduct.
+- Weakening nearby metal pipe ~ Cutting has no effect on other pipes.
+
+? Pipe materials | NSF61
+What certification should pipe, coatings and gaskets have before they touch drinking water?
+= NSF/ANSI/CAN 61 ~ It covers what materials may leach into drinking water.
+- NSF/ANSI/CAN 60 ~ Standard 60 covers treatment chemicals.
+- NFPA 291 ~ That is a hydrant testing and marking practice.
+- AWWA C651 ~ That covers disinfecting mains.
+
+? Pipe materials | SDWA
+What is the most lead that "lead-free" pipe and fittings may contain on wetted surfaces?
+= 0.25 percent weighted average ~ Federal law has used this limit since 2014.
+- 8 percent weighted average ~ This was the older limit.
+- 0.2 percent weighted average ~ 0.2 percent is the limit for solder and flux.
+- 5 percent weighted average ~ No current rule allows this much.
+
+? Pipe joints | WSO
+What kind of pipe joint slides together with a rubber gasket and no bolts?
+= Push-on joint ~ It is the usual joint for buried ductile iron and PVC mains.
+- Flanged joint ~ Flanges are bolted and rigid.
+- Mechanical joint ~ It has a gasket too, but a bolted gland squeezes it.
+- Threaded joint ~ Threads are used on small pipe.
+
+? Pipe joints | WSO
+Why are flanged joints rarely used on buried mains?
+= They are rigid and can't move with the soil ~ Settlement can crack the flange or pipe.
+- They leak at any pressure ~ Flanges seal well above ground.
+- They can't be bolted together by hand in the field ~ They are bolted routinely.
+- They only fit plastic pipe ~ They are common on iron in pump stations.
+
+? Thrust | WSO
+What is a thrust block for?
+= Keeping fittings from moving under water pressure ~ It spreads the push into undisturbed soil.
+- Holding the pipe up above the trench bedding ~ Pipe should rest evenly on bedding.
+- Preventing corrosion at joints ~ Concrete there is structural.
+- Reducing friction in a bend ~ It sits outside the pipe.
+
+? Thrust | WSO
+Where along a water main is thrust restraint needed?
+= At bends, tees, dead ends and hydrants ~ Anywhere flow changes direction or stops.
+- At every joint on a straight run ~ Forces balance on a straight run.
+- Only where the pipe crosses a road ~ Crossings need load protection, not automatically thrust blocks.
+- Only at meters ~ Meters are not the main source of thrust.
+
+? Thrust | WSO
+What must a concrete thrust block bear against?
+= Undisturbed soil ~ Loose backfill gives way and the fitting moves.
+- Fresh backfill ~ Loose soil compresses under load.
+- The pipe bell only ~ It must pass the force to the ground.
+- Another utility's pipe ~ This would load and damage the other pipe.
+
+? Valves | WSO
+What is the normal use of a gate valve?
+= Isolating a section, either fully open or fully closed ~ Open, it causes very little head loss.
+- Throttling the flow all day to control the pressure ~ A part-open gate vibrates and wears.
+- Preventing backflow ~ A gate does not close on its own.
+- Reducing pressure to a zone ~ That takes a pressure reducing valve.
+
+? Valves | WSO
+How does a butterfly valve differ from a gate valve when fully open?
+= Its disc stays in the flow ~ This adds a little head loss and blocks cleaning pigs.
+- It leaves the pipe completely clear ~ That describes a gate valve.
+- It needs more turns to close ~ It usually needs far fewer turns.
+- It only works in one direction ~ That describes a check valve.
+
+? Valves | WSO
+What is the job of a check valve on a pump discharge?
+= Stopping water from flowing backward when the pump stops ~ Reverse flow could spin the pump backward and drain the line.
+- Measuring the pump's flow ~ Meters measure flow.
+- Letting air into the suction line ~ Air in the suction makes a pump lose prime.
+- Keeping the discharge pressure constant as demand changes ~ Pressure control takes a control valve.
+
+? Valves | WSO
+What does a pressure reducing valve do?
+= Holds a lower set pressure downstream ~ It lets high zones feed low zones safely.
+- Holds a set pressure upstream ~ That is a pressure sustaining valve.
+- Opens to release a surge ~ That is a pressure relief valve.
+- Shuts when a tank is full ~ That is an altitude valve.
+
+? Valves | WSO
+What does an altitude valve do?
+= Closes when a tank reaches its full level ~ It keeps the tank from overflowing.
+- Lets trapped air out at the high points of a pipeline ~ That is an air release valve.
+- Reduces pressure in low zones ~ That is a pressure reducing valve.
+- Drains a hydrant barrel ~ The hydrant's own drain does that.
+
+? Valves | WSO
+Where should air release valves be placed on a pipeline?
+= At high points ~ Air collects there and can choke the flow.
+- At low points ~ Low points get blow-offs for sediment.
+- At every service tap ~ Services do not need them.
+- On the pump suction bell ~ The aim there is to keep air out.
+
+? Valves | WSO
+What is installed at the low points of a transmission line?
+= A blow-off or drain valve ~ It clears sediment and drains the line for work.
+- An air release valve ~ Air gathers at high points.
+- A vacuum breaker ~ Vacuum breakers belong above the water level.
+- A surge tank ~ Surge tanks go where velocity changes.
+
+? Valves | WSO
+What do you call the small valve where a service line connects to the main?
+= Corporation stop ~ It is tapped into the main and normally stays open underground.
+- Curb stop ~ That is at the property line, for turning service on and off.
+- Gate valve ~ Gate valves isolate mains.
+- Ball check ~ This prevents reverse flow.
+
+? Valves | WSO
+Which valve does a utility use to shut off water to one customer from the street?
+= Curb stop ~ It sits in a curb box near the property line.
+- Corporation stop ~ This is buried at the main and hard to reach.
+- Altitude valve ~ That controls a tank.
+- Butterfly valve ~ That isolates large mains.
+
+? Valves | WSO
+Why do larger gate valves often have a small bypass valve?
+= To equalize pressure so the gate opens easily ~ Balanced pressure takes the load off the disc.
+- To meter low flows ~ A bypass is not a meter.
+- To feed chlorine into the main during disinfection ~ That uses a separate tap.
+- To drain the valve box ~ Boxes are not piped to the main.
+
+? Hydrants | WSO
+What is the purpose of the drain in a dry-barrel hydrant?
+= Emptying the barrel after use so it can't freeze ~ It opens when the main valve closes.
+- Flushing sediment out of the main during routine work ~ Flushing goes out the nozzles.
+- Relieving surge while it flows ~ The drain is shut when the hydrant is fully open.
+- Supplying a drinking fountain ~ Hydrant drains discharge to the ground.
+
+? Hydrants | WSO
+Why must a dry-barrel hydrant be opened all the way?
+= A part-open valve lets water out the drain and washes away soil ~ The drain closes only at full open.
+- It can't be closed again otherwise ~ It can be closed from any position.
+- The nozzle caps lock otherwise ~ Caps are independent of the valve.
+- The hydrant's built-in meter will read the flow wrongly otherwise ~ In fact, hydrants have no built-in meter.
+
+? Hydrants | WSO
+What is the difference between dry-barrel and wet-barrel hydrants?
+= A dry barrel keeps its valve below the frost line ~ A wet barrel is full of water and suits warm climates.
+- A dry barrel is used only for irrigation and dust control ~ Both types serve fire protection.
+- A wet barrel has no valves ~ Wet barrels have a valve at each outlet.
+- A wet barrel is safer in freezing areas ~ It would freeze and burst.
+
+? Hydrants | NFPA291
+Under NFPA 291 color marking, what does a light blue hydrant mean?
+= 1,500 gpm or more ~ Class AA is the highest flow class.
+- 1,000 to 1,499 gpm ~ That is green, Class A.
+- 500 to 999 gpm ~ That is orange, Class B.
+- Less than 500 gpm ~ That is red, Class C.
+
+? Hydrants | NFPA291
+Under NFPA 291 color marking, what does a red hydrant bonnet mean?
+= Less than 500 gpm ~ Red marks the weakest class, Class C.
+- 500 to 999 gpm ~ That is orange.
+- 1,000 to 1,499 gpm ~ That is green.
+- 1,500 gpm or more ~ That is light blue.
+
+? Hydrants | WSO
+Why is an auxiliary valve placed on the hydrant branch line?
+= To shut off the hydrant for repair without shutting the main ~ Customers stay in service.
+- To raise the pressure at the hydrant when a fire engine is pumping ~ A valve can't add pressure.
+- To measure fire flow ~ Flow is measured with a pitot gauge.
+- To drain the barrel ~ The hydrant has its own drain.
+
+? Hydrants | WAC230
+In Washington, what is the smallest main that a new standard fire hydrant may be connected to?
+= 6 inches ~ State rules bar new standard hydrants on smaller mains.
+- 2 inches ~ This can't carry fire flow.
+- 4 inches ~ Only some existing hydrants may stay on 4-inch mains.
+- 12 inches ~ Larger is allowed but not required.
+
+? Meters | WSO
+Which meter type is standard for homes?
+= Positive displacement ~ It is accurate at the low flows homes use.
+- Turbine ~ It suits steady high flows and misses low ones.
+- Venturi ~ It suits large pipelines.
+- Propeller ~ It suits large, steady flows.
+
+? Meters | WSO
+Why would an apartment building get a compound meter?
+= Its flow swings between very low and very high ~ It has one side for each range.
+- It has no moving parts ~ Magnetic meters have none.
+- It prevents backflow by itself, without an assembly ~ Meters are not backflow protection.
+- It is the cheapest meter ~ It is more costly and complex.
+
+? Meters | WSO
+How does a magnetic flow meter measure flow?
+= By the voltage made as water moves through a magnetic field ~ It has no moving parts and no head loss.
+- By counting turns of a disc ~ That is positive displacement.
+- By the pressure drop between the pipe and a narrow throat ~ That is a Venturi meter.
+- By weighing the water ~ Pipeline meters do not weigh water.
+
+? Meters | WSO
+What does a Venturi meter use to work out flow?
+= The pressure difference between a full section and a narrow throat ~ Faster flow in the throat lowers the pressure.
+- The time a float takes to pass ~ That is a rough open-channel method.
+- The voltage across the pipe ~ That is a magnetic meter.
+- The number of turns that a propeller makes in the moving stream ~ That is a propeller meter.
+
+? Meters | WSO
+What usually happens to the reading of a home water meter as it wears out?
+= It reads low ~ Water slips past worn parts, so revenue is lost.
+- It reads high ~ Wear rarely makes a meter over-register.
+- It stays exact until it stops ~ Accuracy drifts gradually, first at low flow.
+- It reads in the wrong units ~ Units are fixed by the register.
+
+? Meters | WSO
+Why is straight pipe needed before a turbine or propeller meter?
+= To give the meter smooth, even flow ~ Swirl from bends and valves causes errors.
+- To cool the water ~ Temperature isn't the concern.
+- To increase the velocity ~ Straight pipe doesn't speed up water.
+- To trap sand ~ Strainers do that.
+
+? Storage | WSO
+What are the main purposes of distribution storage?
+= Meeting peak demand, fire flow and emergencies ~ It also steadies pressure and pump operation.
+- Removing iron and manganese ~ That is treatment.
+- Increasing water age ~ Greater age is a drawback.
+- Replacing the need for disinfection in the pipes ~ Stored water still needs a residual.
+
+? Storage | WSO
+What is equalizing storage?
+= The volume used when demand exceeds supply ~ It refills when demand is low.
+- The volume kept only for fires ~ That is fire suppression storage.
+- The water below the outlet pipe ~ That is dead storage.
+- The air space above the overflow ~ That is freeboard.
+
+? Storage | WSO
+What is dead storage in a reservoir?
+= Water that can't be used at adequate pressure ~ It adds to water age without helping customers.
+- Water kept for firefighting ~ That is usable storage.
+- Water that failed a bacteria test ~ That is contaminated water.
+- Water lost through leaks ~ That is real loss.
+
+? Storage | WSO
+What should cover the vent on a finished water tank?
+= A fine corrosion-resistant screen ~ It keeps out insects, birds and animals while the tank breathes.
+- A solid sealed cap ~ With no air, the tank can collapse as it drains.
+- A gate valve ~ A shut valve would also starve it of air.
+- Nothing at all, so that air can move freely ~ Open vents let in animals and debris.
+
+? Storage | WSO
+What could happen if a steel tank's vent freezes or plugs while water is being drawn out?
+= A vacuum could collapse the tank ~ Air must replace the water that leaves.
+- The tank could overflow ~ Overflow comes from filling too much.
+- The chlorine residual could double ~ Venting doesn't add chlorine.
+- The pressure at customers would rise ~ Falling level lowers pressure.
+
+? Storage | WSO
+How should a tank overflow pipe end?
+= Screened, above ground, with an air gap ~ This prevents a cross-connection and shows an overflow.
+- Connected directly to a sanitary sewer ~ This is a direct cross-connection.
+- Below the surface of a pond ~ Submerged outlets can siphon back.
+- Tied into the tank's inlet ~ It couldn't carry the excess away.
+
+? Storage | WSO
+What does a hydropneumatic tank use to keep pressure in a small system?
+= Compressed air above the water ~ The air cushion pushes water out between pump cycles.
+- The height of the tank ~ That is an elevated tank.
+- A constant-speed pump running nonstop ~ The tank lets the pump rest.
+- Heated water ~ Heat isn't used for pressure.
+
+? Storage | WSO
+A pump serving a hydropneumatic tank starts and stops very often. What is the likely cause?
+= The tank is waterlogged ~ Its air has been lost, so there is no cushion.
+- The tank has too much water age ~ Age doesn't affect cycling.
+- The chlorine dose is too high ~ Dosage doesn't affect cycling.
+- The check valve is too large ~ Size alone doesn't cause rapid cycling.
+
+? Pumps | WSO
+What part of a centrifugal pump adds energy to the water?
+= The impeller ~ It spins and throws the water outward.
+- The volute ~ The casing turns that velocity into pressure.
+- The packing ~ It limits leakage along the shaft.
+- The coupling ~ It joins the pump and motor shafts.
+
+? Pumps | WSO
+What does the volute of a centrifugal pump do?
+= Changes velocity into pressure ~ The widening passage slows the water and raises pressure.
+- Seals the shaft ~ Packing or a mechanical seal does this.
+- Holds the shaft in line ~ Bearings do this.
+- Prevents backflow ~ The check valve does this.
+
+? Pumps | WSO
+What happens to flow from a centrifugal pump as the discharge head rises?
+= It decreases ~ This is the shape of the pump's performance curve.
+- It increases ~ More head means less flow.
+- It doesn't change ~ That is close to a positive displacement pump.
+- It reverses at once ~ It drops to zero at shutoff head.
+
+? Pumps | WSO
+What is shutoff head?
+= The head a centrifugal pump makes at zero flow ~ It is where the curve meets the zero-flow line.
+- The head at the best efficiency point ~ That is the design point.
+- The suction lift at which a pump loses prime ~ That is a suction limit.
+- The head lost in the discharge valve ~ That is a minor loss.
+
+? Pumps | WSO
+Two identical centrifugal pumps run in series. What does this mainly increase?
+= Head ~ Each pump adds its head to the same flow.
+- Flow ~ Pumps in parallel increase flow.
+- Water temperature ~ Heating is a side effect at most.
+- Suction lift ~ The first pump's suction limits don't change.
+
+? Pumps | WSO
+Two identical centrifugal pumps run in parallel. What does this mainly increase?
+= Flow ~ Each adds flow at the same head, though less than double because friction rises.
+- Shutoff head ~ Shutoff head stays the same in parallel.
+- Impeller size ~ Pump arrangement doesn't change parts.
+- Static head ~ Static head is set by elevations.
+
+? Pumps | WSO
+What is total dynamic head?
+= Static head plus friction and other losses ~ It is all the head that the pump must overcome.
+- Static head minus friction losses ~ Losses add to the pump's work.
+- The suction lift only ~ Lift is one part of it.
+- The pressure measured at the customer's tap ~ That is service pressure.
+
+? Pumps | WSO
+What is suction lift?
+= The height a pump must raise water when the source is below it ~ Air pressure pushes the water up to the pump.
+- The height from the pump to the tank ~ That is discharge head.
+- The height of the source when its level is above the pump ~ That is suction head.
+- The friction loss in the discharge pipe ~ That is discharge friction.
+
+? Pumps | WSO
+What practical limit do operators use for suction lift with a centrifugal pump?
+= About 15 to 25 feet ~ Theory allows about 34 ft at sea level, but losses cut it.
+- About 34 to 45 feet ~ Atmospheric pressure can't push water this high.
+- About 60 to 80 feet ~ No suction lift can reach this.
+- About 1 to 2 feet ~ Normal pumps can do much better.
+
+? Pumps | WSO
+What kind of pump is most common in deep municipal wells?
+= Vertical turbine or submersible ~ The bowls sit under water and push it up.
+- Horizontal split-case centrifugal ~ It sits at the surface and depends on suction.
+- Diaphragm ~ These feed chemicals at low rates.
+- Peristaltic ~ These feed chemicals through a tube.
+
+? Pumps | WSO
+What kind of pump usually feeds hypochlorite solution?
+= Positive displacement diaphragm or peristaltic pump ~ It gives a small, steady, adjustable dose.
+- Vertical turbine pump ~ It moves large flows.
+- Large horizontal split-case centrifugal pump ~ It moves large flows.
+- Jet pump ~ It is for shallow wells.
+
+? Wells | WSO
+What is the static water level in a well?
+= The level when the pump is off and the well has recovered ~ It is the starting point for drawdown.
+- The level while the pump is running at its normal rate ~ That is the pumping level.
+- The depth of the pump intake ~ That is the pump setting.
+- The bottom of the casing ~ That is a construction depth.
+
+? Wells | WSO
+What is drawdown in a well?
+= The static level depth subtracted from the pumping level depth ~ It is how far the water drops while pumping.
+- The depth from the ground surface down to the static level ~ That is depth to water.
+- The yield divided by hours pumped ~ This isn't a standard measure.
+- The drop in ground level around a well ~ That is subsidence.
+
+? Wells | WSO
+What is specific capacity?
+= Well yield per foot of drawdown ~ It is gpm divided by feet.
+- Total gallons pumped per day ~ That is production.
+- The volume of water in the casing ~ That is casing storage.
+- The maximum speed of the pump ~ Pump speed is rpm.
+
+? Wells | WSO
+A well's specific capacity has dropped steadily over several years. What does this suggest?
+= The screen or formation is plugging ~ More drawdown is needed for the same yield.
+- The chlorine dose is too low ~ Dose doesn't directly set capacity.
+- The meter is reading in wrong units ~ That would be a sudden change.
+- The aquifer has gained water ~ That would lower drawdown.
+
+? Wells | WSO
+What is the cone of depression?
+= The dip in the water table around a pumping well ~ Water flows toward the well down this slope.
+- The shape of the well screen ~ Screens are cylindrical.
+- The pit dug around a new wellhead for its piping ~ Wellheads should be above grade.
+- The bowl of a turbine pump ~ That is a pump part.
+
+? Wells | WSO
+What is the purpose of the grout seal around a well casing?
+= Keeping surface water from running down outside the casing ~ It is the main protection against surface contamination.
+- Holding the pump in place ~ The column or drop pipe holds the pump.
+- Filtering sand and silt from the water before it enters ~ The screen and gravel pack do that.
+- Insulating the motor ~ The motor isn't in the grout.
+
+? Wells | WSO
+What does a well screen do?
+= Lets water in while holding back sand ~ Slot size is matched to the formation.
+- Keeps insects and dust out of the well vent ~ The vent has its own screen.
+- Stops water flowing back down ~ A check valve does that.
+- Removes bacteria ~ Slots are far too large for that.
+
+? Wells | WSO
+What is a confined aquifer?
+= Water-bearing ground under pressure between tight layers ~ Water rises above the top of the aquifer in a well.
+- Ground whose top surface is the water table ~ That is unconfined.
+- An underground pipe that carries water ~ Aquifers are natural formations.
+- A lined reservoir ~ That is storage.
+
+? SCADA | WSO
+What does SCADA stand for?
+= Supervisory control and data acquisition ~ It gathers data and lets operators control equipment remotely.
+- System control and direct access ~ This isn't the term.
+- Standard chlorine and dosage analysis ~ SCADA isn't a lab method.
+- Storage capacity and demand assessment ~ This isn't the term.
+
+? SCADA | WSO
+What does a remote terminal unit do in a SCADA system?
+= Collects field signals and passes commands to equipment ~ It links the site to the central station.
+- Prints the monthly report ~ That happens at the central computer.
+- Pumps water by itself during an emergency or outage ~ It controls; it doesn't pump.
+- Tests chlorine in the lab ~ An online analyzer measures and sends its signal to it.
+
+? SCADA | WSO
+SCADA shows a tank level that has not changed at all for two days. What should you do first?
+= Go to the site and check the real level ~ A flat reading usually means a failed sensor or link.
+- Assume that demand exactly matched supply ~ A real level always moves a little.
+- Raise the pump speed ~ Acting on bad data could overflow the tank.
+- Turn off the alarms ~ This removes your warning.
+
+? SCADA | WSO
+What instrument commonly measures tank level by sensing the weight of water above it?
+= Pressure transducer ~ It turns pressure at the bottom into a level signal.
+- Pitot gauge ~ It measures velocity pressure in a stream.
+- Turbidimeter ~ It measures cloudiness.
+- Megohmmeter ~ It tests motor insulation.
+
+? Maps and drawings | WSO
+What is an as-built drawing?
+= A drawing of what was really installed ~ It includes changes made in the field.
+- The designer's first sketch ~ That is a preliminary design.
+- A drawing made for bidding ~ Those are bid plans.
+- A map of future projects ~ That is a capital plan.
+
+? Maps and drawings | WSO
+What does a profile drawing of a water main show?
+= A side view with elevations ~ It shows depth, slope and crossings.
+- A view from directly above ~ That is a plan view.
+- A slice across the trench ~ That is a cross-section.
+- A list of parts ~ That is a bill of materials.
+
+? Maps and drawings | WSO
+A map has a scale of 1 inch = 100 feet. Two valves are 3.5 inches apart on it. How far apart are they in the ground?
+= 350 feet ~ 3.5 × 100 = 350.
+- 35 feet ~ The decimal is one place off.
+- 103.5 feet ~ Multiply by the scale; don't add.
+- 28.6 feet ~ This divides instead of multiplying.
+
+? Maps and drawings | WSO
+What should you do when you find a valve in the field that isn't on the system map?
+= Record its location and get the map updated ~ Accurate maps save time in a main break.
+- Close it to see which customers lose water ~ This could cut off customers.
+- Remove it ~ It may be needed for isolation.
+- Leave it unless it leaks ~ The next crew would have the same problem.
+
+? Backflow basics | WSO
+What is backsiphonage?
+= Reverse flow caused by low or negative supply pressure ~ A main break or heavy fire flow can pull water back.
+- Reverse flow caused by higher customer pressure ~ That is backpressure.
+- Normal flow through a check valve ~ That is forward flow.
+- Leakage out of a hydrant drain ~ That isn't backflow.
+
+? Backflow basics | WSO
+What is backpressure backflow?
+= Reverse flow when customer pressure exceeds supply pressure ~ Boilers, pumps and elevated tanks can cause it.
+- Reverse flow caused by a vacuum in the main ~ That is backsiphonage.
+- Pressure lost to friction ~ That is head loss.
+- Pressure from a closed hydrant ~ This does not reverse flow.
+
+? Backflow basics | WSO
+What is a cross-connection?
+= Any link between drinking water and a possible source of contamination ~ It can be actual or potential.
+- A four-way pipe fitting ~ That is simply called a cross.
+- A meter that is shared by two homes on the same service line ~ That is a billing matter.
+- Two mains joined by a valve ~ That is an intertie if both are potable.
