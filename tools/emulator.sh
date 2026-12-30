@@ -2,7 +2,6 @@
 # Runs the on-device test on CI's emulator and prints its screenshots into the log as small base64
 # JPEGs, so that they can be looked at by an agent that can read logs but can't download files.
 set -u
-adb shell cmd uimode night "${NIGHT:-no}"
 timeout -k 10 15m ./gradlew --no-daemon :app:connectedDebugAndroidTest
 result=$?
 rm -rf shots

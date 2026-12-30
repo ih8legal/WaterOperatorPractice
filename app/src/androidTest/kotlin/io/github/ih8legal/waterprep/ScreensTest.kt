@@ -29,12 +29,17 @@ class ScreensTest {
 
     private fun shoot(name: String) {
         app.waitForIdle()
+        Thread.sleep(700) // The picture is taken of the screen itself, which is a little behind.
         val tools = InstrumentationRegistry.getInstrumentation()
         val file = File(tools.targetContext.externalCacheDir, "$name.png")
         file.outputStream().use { tools.uiAutomation.takeScreenshot().compress(Bitmap.CompressFormat.PNG, 100, it) }
-        for (command in listOf("mkdir -p /sdcard/Download/shots", "cp ${file.path} /sdcard/Download/shots/")) {
-            ParcelFileDescriptor.AutoCloseInputStream(tools.uiAutomation.executeShellCommand(command)).use { it.readBytes() }
-        }
+        shell("mkdir -p /sdcard/Download/shots")
+        shell("cp ${file.path} /sdcard/Download/shots/")
+    }
+
+    private fun shell(command: String) {
+        val output = InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(command)
+        ParcelFileDescriptor.AutoCloseInputStream(output).use { it.readBytes() }
     }
 
     @Test fun walkThrough() {
@@ -121,5 +126,14 @@ class ScreensTest {
         tap("Back to start")
         app.onNodeWithText("Links").performScrollTo().performClick()
         shoot("e-links")
+        app.runOnUiThread { model.back() }
+
+        shell("cmd uimode night yes")
+        Thread.sleep(1500)
+        shoot("f-home-dark")
+        app.runOnUiThread { model.startMath() }
+        app.waitForIdle()
+        app.runOnUiThread { model.solve(Problem.show((model.showing as Showing.Work).problem.answer)) }
+        shoot("g-math-dark")
     }
 }
