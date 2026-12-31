@@ -72,6 +72,7 @@ private fun Ask(model: StudyModel, now: Showing.Ask) {
                         OutlinedButton({ model.recalled(false) }, Modifier.weight(1f).heightIn(min = 52.dp)) { Text("Not sure") }
                         Button({ model.recalled(true) }, Modifier.weight(1f).heightIn(min = 52.dp)) { Text("I have an answer") }
                     }
+                else -> DontKnow(model::dontKnow)
             }
         },
     ) {
@@ -84,6 +85,12 @@ private fun Ask(model: StudyModel, now: Showing.Ask) {
         }
         if (revealed) Source(now.item.source)
     }
+}
+
+/** Kept away from the choices, so that it doesn't look like a fifth one. */
+@Composable
+private fun DontKnow(onClick: () -> Unit) {
+    OutlinedButton(onClick, Modifier.widthIn(max = 640.dp).fillMaxWidth().heightIn(min = 52.dp)) { Text("I don't know") }
 }
 
 @Composable
@@ -105,7 +112,7 @@ private fun Work(model: StudyModel, now: Showing.Work) {
                 BigButton("Next", model::next)
             } else {
                 if (now.choices == null) BigButton("Check", { model.solve(typed) }, enabled = ready)
-                TextButton({ model.solve(null) }) { Text("Show me how") }
+                DontKnow { model.solve(null) }
             }
         },
     ) {

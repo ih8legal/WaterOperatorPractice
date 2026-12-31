@@ -105,6 +105,35 @@ class ScreensTest {
             model.startMath()
         }
         app.waitForIdle()
+        app.runOnUiThread { model.back() }
+
+        // Not knowing is a miss, and isn't one of the choices.
+        app.runOnUiThread { model.startArea(io.github.ih8legal.waterprep.study.Area.Quality) }
+        app.waitForIdle()
+        while (model.showing !is Showing.Ask) {
+            app.runOnUiThread {
+                model.solve(null)
+                model.next()
+            }
+            app.waitForIdle()
+        }
+        val unknown = model.showing as Showing.Ask
+        assertEquals(4, unknown.choices.size)
+        shoot("n-dont-know")
+        tap("I don't know")
+        shoot("o-dont-know-after")
+        assertEquals(1, model.saved.memories.getValue(unknown.item.id).misses)
+        app.onNodeWithText("Right answer").performScrollTo().assertIsDisplayed()
+        tap("Next")
+        assertTrue(model.showing!!.item.id != unknown.item.id)
+        app.runOnUiThread { model.back() }
+        app.onNodeWithText("About").performScrollTo().performClick()
+        shoot("p-about")
+        app.runOnUiThread {
+            model.back()
+            model.startMath()
+        }
+        app.waitForIdle()
         val work = model.showing as Showing.Work
         shoot("l-math-choices")
         app.onNodeWithText(work.choices!!.first { !it.right }.text).performScrollTo().performClick()

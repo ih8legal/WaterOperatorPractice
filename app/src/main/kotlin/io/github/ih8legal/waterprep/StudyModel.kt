@@ -25,13 +25,15 @@ import io.github.ih8legal.waterprep.study.Session
 import java.time.LocalDate
 import java.util.UUID
 
-enum class Screen { Home, Study, Exam, ExamResult, Cards, Flagged, Links }
+enum class Screen { Home, Study, Exam, ExamResult, Cards, Flagged, Links, About }
 
 /** One item on screen, from the question to its explanation. */
 sealed interface Showing {
     val item: Item
 
-    data class Ask(override val item: Question, val choices: List<Choice>, val knew: Boolean? = null, val picked: Int? = null) : Showing
+    data class Ask(override val item: Question, val choices: List<Choice>, val knew: Boolean? = null, val picked: Int? = null) : Showing {
+        val right get() = picked?.let(choices::getOrNull)?.right == true
+    }
 
     /** With [choices], one is [picked]. Without them, the answer is [typed]. */
     data class Work(
@@ -138,12 +140,15 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
         showing = now.copy(knew = knew)
     }
 
+    /** Better than a guess: a lucky one would keep the question away for too long. */
+    fun dontKnow() = pick(DONT_KNOW)
+
     fun pick(choice: Int) {
         val now = showing as? Showing.Ask ?: return
         if (now.picked != null) return
-        showing = now.copy(picked = choice)
-        val right = now.choices[choice].right
-        grade(now.item, if (!right) Grade.Missed else if (now.knew == true) Grade.Knew else Grade.Unsure)
+        val answered = now.copy(picked = choice)
+        showing = answered
+        grade(now.item, if (!answered.right) Grade.Missed else if (now.knew == true) Grade.Knew else Grade.Unsure)
     }
 
     /** With null, the user asked to see how it's done. */
@@ -177,7 +182,7 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
 
     fun next() {
         when (val now = showing) {
-            is Showing.Ask -> next(now.choices[now.picked ?: return].right)
+            is Showing.Ask -> if (now.picked != null) next(now.right)
             is Showing.Work -> if (now.solved) next(now.right)
             else -> Unit
         }
@@ -254,5 +259,6 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
 
     private companion object {
         const val EXTRA = 15
+        const val DONT_KNOW = -1
     }
 }

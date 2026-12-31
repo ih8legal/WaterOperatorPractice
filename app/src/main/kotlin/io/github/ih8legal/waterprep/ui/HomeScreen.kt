@@ -86,6 +86,8 @@ fun HomeScreen(model: StudyModel) {
             Line("Flagged questions", if (saved.flagged.isEmpty()) "Ones that you think are wrong" else "${saved.flagged.size} to check") { model.open(Screen.Flagged) }
             HorizontalDivider()
             Line("Links", "Official outline, formula sheet and practice sites") { model.open(Screen.Links) }
+            HorizontalDivider()
+            Line("About", "Where the questions come from") { model.open(Screen.About) }
         }
     }
     if (picking) PickDate(model) { picking = false }
