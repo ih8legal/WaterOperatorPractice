@@ -7,7 +7,7 @@ import java.io.File
 
 fun shoot(name: String) {
     InstrumentationRegistry.getInstrumentation().waitForIdleSync()
-    Thread.sleep(700) // The picture is taken of the screen itself, which is a little behind.
+    Thread.sleep(2000) // The picture is taken of the screen itself, which is a little behind.
     val tools = InstrumentationRegistry.getInstrumentation()
     val file = File(tools.targetContext.externalCacheDir, "$name.png")
     file.outputStream().use { tools.uiAutomation.takeScreenshot().compress(Bitmap.CompressFormat.PNG, 100, it) }
