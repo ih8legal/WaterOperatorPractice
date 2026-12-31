@@ -23,11 +23,12 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.StudyModel
 import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.FORMULA_SHEET
 import io.github.ih8legal.waterprep.study.OwnCard
+import io.github.ih8legal.waterprep.study.Place
 
 private const val NEW = "new"
 
@@ -100,41 +101,32 @@ fun FlaggedScreen(model: StudyModel) {
             Panel {
                 Text(q.stem, style = MaterialTheme.typography.titleSmall)
                 Text("${q.answer.text}. ${q.answer.why}")
-                Text("Look it up in: ${q.source}", style = MaterialTheme.typography.bodySmall)
+                Text(q.reference?.let { "Look it up in: ${it.text}" } ?: "Not yet checked against a source", style = MaterialTheme.typography.bodySmall)
                 TextButton({ model.toggleFlag(q.id) }) { Text("Remove flag") }
             }
         }
     }
 }
 
-private val links =
-    listOf(
-        Triple("Exam outline and formula sheet", "Washington Department of Health, the official ones", "https://doh.wa.gov/community-and-environment/drinking-water/regulation-and-compliance/waterworks-operator-certification/exam-resources"),
-        Triple("WaterNuggets", "Practice tests and lessons", "https://waternuggets.com/"),
-        Triple("OpenExamPrep", "Free Distribution Class I questions", "https://open-exam-prep.com/practice/abc-water-distribution-class-1"),
-        Triple("In-training questions", "Washington's answers about the in-training certification", "https://doh.wa.gov/community-and-environment/drinking-water/regulation-and-compliance/waterworks-operator-certification/operator-training/frequently-asked-questions"),
-    )
-
 @Composable
 fun LinksScreen(model: StudyModel) {
-    val browser = LocalUriHandler.current
+    val open = opener()
+    val place = model.place
+    val links =
+        listOf(
+            Triple(if (place == null) "State programs" else "${place.name}'s program", "Who gives the exam, and how to apply", place?.url ?: Place.EVERY_STATE),
+            Triple("Official formula sheet", "The one that comes with the exam", FORMULA_SHEET),
+            Triple("Exam outlines", "The Need-to-Know criteria, from WPI", "https://gowpi.org/services/2025-need-to-know-criteria"),
+            Triple("WaterNuggets", "Practice tests and lessons", "https://waternuggets.com/"),
+            Triple("OpenExamPrep", "Free Distribution Class I questions", "https://open-exam-prep.com/practice/abc-water-distribution-class-1"),
+        )
     Page("Links", model::back) {
         Panel {
             links.forEachIndexed { i, (title, detail, url) ->
                 if (i > 0) HorizontalDivider()
-                Line(title, detail) {
-                    try {
-                        browser.openUri(url)
-                    } catch (_: IllegalArgumentException) {
-                        // There is no browser on this phone.
-                    }
-                }
+                Line(title, detail) { open(url) }
             }
         }
-        Text(
-            "The questions in this app were written for it from the public exam outline. They are not real exam questions, and the app isn't connected to WPI, the Department of Health or these sites.",
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
+        Text("The free manuals that the questions were checked against are listed under About.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }

@@ -1,46 +1,46 @@
-? Chlorine | WSO
+? Chlorine | PADC1 50
 What is chlorine residual?
 = The chlorine left after demand has been met ~ It keeps protecting water in the pipes.
 - The total chlorine added ~ That is the dose.
 - The chlorine that is used up by the water ~ That is the demand.
 - The chlorine lost to the air ~ That isn't residual.
 
-? Chlorine | WSO
+? Chlorine | PA8 65
 How are chlorine dose, demand and residual related?
 = Dose = demand + residual ~ What you add is either used up or left over.
 - Dose = demand − residual ~ Residual adds to demand; it isn't subtracted.
 - Demand = dose + residual ~ Demand is dose minus residual.
 - Residual = dose + demand ~ Residual is dose minus demand.
 
-? Chlorine | WSO
+? Chlorine | NM 40
 What is breakpoint chlorination?
 = Adding chlorine until free residual starts to rise steadily ~ Past the breakpoint, ammonia has been used up.
 - Adding chlorine until the pipe breaks from the high pressure ~ The term is about chemistry.
 - Adding ammonia to form chloramine ~ That is chloramination.
 - Stopping the chlorine feed at night ~ This leaves water unprotected.
 
-? Chlorine | WSO
+? Chlorine | WI 103
 What makes up total chlorine residual?
 = Free chlorine plus combined chlorine ~ Combined chlorine is mostly chloramines.
 - Free chlorine plus fluoride ~ Fluoride isn't chlorine.
 - Dose plus demand ~ These aren't residuals.
 - Chloride plus sodium ~ That is dissolved salt.
 
-? Chlorine | WSO
+? Chlorine | AKG 84
 Which form of free chlorine is the stronger disinfectant?
 = Hypochlorous acid ~ It is far more effective than hypochlorite ion.
 - Hypochlorite ion ~ This form grows as pH rises and is weaker.
 - Chloride ion ~ This does not disinfect.
 - Monochloramine ~ This is combined chlorine, and weaker.
 
-? Chlorine | WSO
+? Chlorine | AKG 84
 What happens to free chlorine's disinfecting power as pH goes up?
 = It weakens ~ More hypochlorous acid turns into weaker hypochlorite ion.
 - It strengthens ~ Lower pH favors the strong form.
 - It stays the same ~ pH has a large effect.
 - It doubles for each pH unit ~ The change is a loss.
 
-? Chlorine | WSO
+? Chlorine | AKG 86
 What happens to disinfection as water gets colder?
 = It works more slowly ~ More contact time or a higher residual is needed.
 - It works faster ~ Reactions slow down in the cold.
@@ -54,49 +54,49 @@ What is the maximum residual disinfectant level for chlorine in drinking water?
 - 1.3 mg/L ~ This is the copper action level.
 - 10 mg/L ~ This is the nitrate limit, and also the residual after main disinfection.
 
-? Chlorine | WSO
+? Chlorine | IN 45
 What common test measures free chlorine in the field?
 = DPD colorimetric test ~ The sample turns pink in proportion to chlorine.
 - Jar test ~ This finds a coagulant dose.
 - Multiple-tube fermentation ~ This finds coliform bacteria.
 - Winkler titration ~ This measures dissolved oxygen.
 
-? Chlorine | WSO
+? Chlorine | WI 60
 When should a chlorine residual sample be tested?
 = Right away in the field ~ Residual drops quickly, especially in sunlight.
 - Within 30 hours ~ That is the hold time for coliform samples.
 - Within 14 days ~ Too late to mean anything.
 - After it has warmed for a day ~ The residual would be gone.
 
-? Chlorine | WSO
+? Chlorine | PA8 63
 What sort of chlorine is sold as a dry powder, granules or tablets?
 = Calcium hypochlorite ~ It is about 65 percent available chlorine.
 - Sodium hypochlorite ~ This is a liquid bleach.
 - Chlorine gas ~ This comes in pressurized cylinders.
 - Chloramine ~ This is formed in the water.
 
-? Chlorine | WSO
+? Chlorine | PA1C 16
 What happens to sodium hypochlorite solution in storage?
 = It loses strength over time ~ Heat, light and high strength speed this up.
 - It gets stronger ~ It only breaks down.
 - It turns to calcium hypochlorite ~ These are different chemicals.
 - It stays the same for years ~ Order only what you will use soon.
 
-? Chlorine | WSO
+? Chlorine | GENERAL
 A chlorine residual at a far end of the system drops suddenly. What should you suspect?
 = Contamination or a new chlorine demand ~ Investigate, resample and check for a break or cross-connection.
 - Higher pressure ~ This doesn't use up chlorine.
 - A more accurate meter on that main ~ Metering has no effect.
 - Lower water age ~ This would raise residual.
 
-? Chloramine | WSO
+? Chloramine | WI 102
 How are chloramines made?
 = By combining chlorine with ammonia ~ They last longer in the pipes but disinfect more weakly.
 - By combining chlorine with alum ~ Alum is a coagulant.
 - By boiling chlorinated water ~ Boiling drives chlorine off.
 - By adding fluoride to bleach ~ This doesn't make chloramine.
 
-? Chloramine | WSO
+? Chloramine | TS 31
 What problem can bacteria cause in a chloraminated system when ammonia is left over?
 = Nitrification ~ Residual falls and nitrite rises, often in warm, old water.
 - Water hammer ~ That is a hydraulic event.
@@ -145,28 +145,28 @@ What is the usual maximum time between collecting a coliform sample and starting
 - 7 days ~ Bacteria counts would change.
 - 6 months ~ That is a hold time for some preserved metals samples.
 
-? Bacteria | WSO
+? Bacteria | WI 59
 Why is sodium thiosulfate put into bacteria sample bottles?
 = It neutralizes chlorine ~ Otherwise chlorine keeps killing bacteria on the way to the lab.
 - It feeds the bacteria ~ It isn't a nutrient.
 - It sterilizes the bottle ~ Bottles are already sterile.
 - It turns pink when bacteria are present ~ It isn't an indicator.
 
-? Bacteria | WSO
+? Bacteria | IN 34
 What volume is the standard sample for a coliform test?
 = 100 mL ~ Fill to the line and leave air space for mixing.
 - 10 mL ~ Too small for the standard test.
 - 1 liter ~ This is the first-draw lead sample size.
 - 5 gallons ~ Far more than the lab needs.
 
-? Bacteria | WSO
+? Bacteria | PADC1 77
 How do you prepare a tap before taking a bacteria sample?
 = Remove the aerator, disinfect the tap and flush it ~ Then fill without touching the bottle's rim.
 - Take the first water out without flushing ~ That is a lead and copper method.
 - Rinse out the sample bottle first ~ This washes out the thiosulfate.
 - Attach a garden hose ~ Hoses are full of bacteria.
 
-? Bacteria | WSO
+? Bacteria | PADC1 77
 Which tap makes a good bacteria sampling site?
 = A clean, smooth, indoor cold tap without attachments ~ It shows the water, not the fixture.
 - A leaking tap with a swivel ~ Swivels and leaks hold bacteria.
@@ -180,21 +180,21 @@ What does the Revised Total Coliform Rule require when a system has too many col
 - A new treatment plant ~ This isn't automatic.
 - No action if E. coli is absent ~ Total coliforms alone can trigger it.
 
-? Sampling | WSO
+? Sampling | IN 34
 What is a grab sample?
 = One sample taken at one time and place ~ It shows conditions at that moment.
 - Several samples mixed over a day ~ That is a composite sample.
 - A sample taken by a machine only ~ Grab samples are normally by hand.
 - A sample of sludge ~ The term isn't about material.
 
-? Sampling | WSO
+? Sampling | IN 39
 What is a chain of custody form for?
 = Showing who handled a sample from collection to lab ~ It supports the result in legal or compliance use.
 - Listing all of the parts that make up a chain hoist ~ That is an equipment record.
 - Paying the lab ~ That is an invoice.
 - Recording the chlorine dose ~ That goes in the operating log.
 
-? Sampling | WSO
+? Sampling | PADC1 77
 What should be on a sample bottle's label?
 = Place, date, time, collector and test needed ~ Without these, the lab may reject it.
 - Only the name of the town ~ This doesn't identify the sample.
@@ -243,70 +243,70 @@ What is the limit for the five haloacetic acids (HAA5)?
 - 1.3 mg/L ~ That is copper.
 - 0.3 mg/L ~ That is the secondary standard for iron.
 
-? Byproducts | WSO
+? Byproducts | PA1C 14
 How do trihalomethanes form?
 = Chlorine reacts with natural organic matter ~ Time, heat, higher pH and dose make more.
 - Chlorine reacts with sand ~ Sand doesn't react.
 - Lead dissolves from solder ~ That is corrosion.
 - Fluoride reacts with calcium ~ That is a different reaction.
 
-? Water chemistry | WSO
+? Water chemistry | WI 37
 What does a pH of 7 mean?
 = The water is neutral ~ Below 7 is acidic, above 7 is basic.
 - The water is strongly acidic ~ That is a low pH.
 - The water is strongly basic ~ That is a high pH.
 - The water has 7 mg/L of acid ~ pH is a scale, not a concentration.
 
-? Water chemistry | WSO
+? Water chemistry | AKG 28
 What is alkalinity?
 = Water's ability to resist a drop in pH ~ Bicarbonate, carbonate and hydroxide provide it.
 - The same as pH ~ pH shows acidity; alkalinity shows buffering.
 - The amount of calcium and magnesium ~ That is hardness.
 - The amount of salt ~ That is salinity.
 
-? Water chemistry | WSO
+? Water chemistry | WI 37
 What minerals cause hardness?
 = Calcium and magnesium ~ They form scale and stop soap lathering.
 - Sodium and potassium ~ These don't cause hardness.
 - Iron and lead only ~ They aren't the main cause.
 - Chlorine and fluoride ~ These aren't hardness minerals.
 
-? Water chemistry | WSO
+? Water chemistry | WI 37
 Water with low pH and low alkalinity is most likely to do what to pipes?
 = Corrode them ~ It dissolves metals, including lead and copper.
 - Coat them with scale ~ Scale forms in hard, high-pH water.
 - Make them stronger ~ Corrosion weakens them.
 - Have no effect ~ It is aggressive to metal.
 
-? Customer complaints | WSO
+? Customer complaints | GENERAL
 What does red or brown water usually point to?
 = Iron from rust or stirred-up sediment ~ Flushing often clears it.
 - Copper corrosion ~ This gives blue-green stains.
 - Dissolved air ~ This makes water look milky.
 - Manganese ~ This gives black or dark brown particles.
 
-? Customer complaints | WSO
+? Customer complaints | AKG 113
 Milky water clears from the bottom of the glass upward. What is the cause?
 = Tiny air bubbles ~ They rise and are harmless.
 - Iron ~ Iron gives a red or brown color.
 - High chlorine ~ This doesn't look milky.
 - Sewage ~ This wouldn't clear upward in a minute.
 
-? Customer complaints | WSO
+? Customer complaints | GENERAL
 Blue-green stains on a sink suggest what?
 = Copper corrosion ~ Low-pH water dissolves copper plumbing.
 - Iron bacteria ~ These leave reddish slime.
 - Manganese ~ This stains black.
 - Hardness ~ This leaves white scale.
 
-? Customer complaints | WSO
+? Customer complaints | GENERAL
 A single customer reports a rotten-egg smell only from the hot tap. What is the likely source?
 = The water heater ~ Bacteria and the anode rod can make hydrogen sulfide there.
 - The well ~ Then cold water and neighbors would smell too.
 - The storage tank ~ This would affect many customers.
 - The chlorine feed ~ Chlorine smells like bleach.
 
-? Turbidity | WSO
+? Turbidity | WI 35
 What does turbidity measure?
 = Cloudiness from suspended particles ~ It is reported in NTU by a light-scattering meter.
 - Dissolved salt ~ That is conductivity or dissolved solids.

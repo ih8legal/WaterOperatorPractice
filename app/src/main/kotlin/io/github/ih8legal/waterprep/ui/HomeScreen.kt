@@ -30,6 +30,7 @@ import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.Screen
 import io.github.ih8legal.waterprep.StudyModel
 import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.Uses
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
@@ -43,6 +44,7 @@ fun HomeScreen(model: StudyModel) {
     val saved = model.saved
     Page("Distribution Class I", onBack = null) {
         TestDate(model) { picking = true }
+        TestPlace(model)
         Today(model)
         ReminderPanel(model)
         ChoicesPanel(model)
@@ -74,12 +76,13 @@ fun HomeScreen(model: StudyModel) {
                 when {
                     exam != null -> "${exam.answered} of ${exam.questions.size} answered. Tap to go on."
                     last != null -> "100 questions. Last score: ${last.score}"
+                    model.place?.uses == Uses.Own -> "100 questions, split like the national exam"
                     else -> "100 questions, split like the real one"
                 },
                 model::openExam,
             )
             HorizontalDivider()
-            Line("Math", "New numbers every time, solved step by step", model::startMath)
+            Line("Math", "10 problems with the formula sheet at hand", model::startMath)
             HorizontalDivider()
             Line("My cards", if (saved.cards.isEmpty()) "Add questions that you missed elsewhere" else "${saved.cards.size} in your reviews") { model.open(Screen.Cards) }
             HorizontalDivider()
@@ -115,6 +118,18 @@ private fun TestDate(model: StudyModel, onPick: () -> Unit) {
             )
         }
         TextButton(onPick) { Text(if (day == null) "Set date" else "Change") }
+    }
+}
+
+@Composable
+private fun TestPlace(model: StudyModel) {
+    val place = model.place
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(place?.name ?: "No state chosen", style = MaterialTheme.typography.titleMedium)
+            Text(place?.summary ?: "Using the national exam's outline", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        TextButton({ model.open(Screen.Places) }) { Text(if (place == null) "Set state" else "Details") }
     }
 }
 

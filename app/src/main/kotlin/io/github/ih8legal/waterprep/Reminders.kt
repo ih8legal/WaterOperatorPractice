@@ -65,7 +65,7 @@ object Reminders {
         val minute = saved.reminder ?: return
         set(context, minute)
         if (action != RING) return
-        val left = Plan.of(Library.items(context, saved), saved.memories, LocalDate.now().toEpochDay(), saved.testDay).size
+        val left = Plan.of(Library.daily(Library.questions(context), saved), saved.memories, LocalDate.now().toEpochDay(), saved.testDay).size
         if (left > 0) show(context, left)
     }
 

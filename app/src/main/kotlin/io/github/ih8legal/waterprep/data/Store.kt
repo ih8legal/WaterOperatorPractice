@@ -21,6 +21,8 @@ data class Saved(
     val reminder: Int? = null,
     /** Shows the choices right away, for math too. */
     val choicesOnly: Boolean = false,
+    /** The code of the state where the test is taken, "" for elsewhere, or null if it wasn't asked yet. */
+    val state: String? = null,
 )
 
 /** Keeps [Saved] in one JSON file, with the previous version beside it in case the newest can't be read. */

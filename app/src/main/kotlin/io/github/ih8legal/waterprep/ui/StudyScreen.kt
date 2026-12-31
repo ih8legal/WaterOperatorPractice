@@ -27,7 +27,9 @@ import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.Showing
 import io.github.ih8legal.waterprep.StudyModel
 import io.github.ih8legal.waterprep.study.Grade
+import io.github.ih8legal.waterprep.study.Place
 import io.github.ih8legal.waterprep.study.Problem
+import io.github.ih8legal.waterprep.study.Question
 
 @Composable
 fun StudyScreen(model: StudyModel) {
@@ -76,14 +78,14 @@ private fun Ask(model: StudyModel, now: Showing.Ask) {
             }
         },
     ) {
-        Progress(model, now.item.topic)
+        Progress(model, now.item.topic + (Place.of(now.item.onlyIn)?.let { " · ${it.name} only" } ?: ""))
         Text(now.item.stem, style = MaterialTheme.typography.headlineSmall)
         if (now.knew == null) {
             Text("Say your answer to yourself before you see the choices.", color = MaterialTheme.colorScheme.onSurfaceVariant)
         } else {
             now.choices.forEachIndexed { i, choice -> ChoiceCard(choice, now.picked == i, revealed) { model.pick(i) } }
         }
-        if (revealed) Source(now.item.source)
+        if (revealed) LookUp(now.item)
     }
 }
 
@@ -94,8 +96,16 @@ private fun DontKnow(onClick: () -> Unit) {
 }
 
 @Composable
-private fun Source(source: String) {
-    Text("Look it up in: $source", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+private fun LookUp(question: Question) {
+    val open = opener()
+    val reference = question.reference
+    val url = reference?.source?.url
+    Text(
+        if (reference == null) "General trade knowledge, not yet checked against a source" else "Look it up in: ${reference.text}",
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    if (url != null) TextButton({ open(if (reference.page == null) url else "$url#page=${reference.page}") }) { Text("Open source") }
 }
 
 @Composable
@@ -107,6 +117,7 @@ private fun Work(model: StudyModel, now: Showing.Work) {
         title(model),
         model::back,
         top = now.problem.text to solved,
+        actions = { FormulasButton() },
         bottom = {
             if (solved) {
                 BigButton("Next", model::next)
@@ -146,6 +157,7 @@ private fun Work(model: StudyModel, now: Showing.Work) {
             }
             Panel {
                 Text(problem.formula, style = MaterialTheme.typography.titleMedium)
+                if (!now.item.onSheet) Text("This isn't on the exam's formula sheet, so learn it.", style = MaterialTheme.typography.bodySmall)
                 problem.steps.forEachIndexed { i, step -> Text("${i + 1}. $step") }
             }
         }

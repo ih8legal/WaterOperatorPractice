@@ -1,5 +1,6 @@
 package io.github.ih8legal.waterprep
 
+import io.github.ih8legal.waterprep.data.Library
 import io.github.ih8legal.waterprep.data.Saved
 import io.github.ih8legal.waterprep.data.Store
 import io.github.ih8legal.waterprep.study.Area
@@ -8,6 +9,8 @@ import io.github.ih8legal.waterprep.study.Exam
 import io.github.ih8legal.waterprep.study.Grade
 import io.github.ih8legal.waterprep.study.MathProblems
 import io.github.ih8legal.waterprep.study.Memory
+import io.github.ih8legal.waterprep.study.Outline
+import io.github.ih8legal.waterprep.study.Place
 import io.github.ih8legal.waterprep.study.Plan
 import io.github.ih8legal.waterprep.study.Problem
 import io.github.ih8legal.waterprep.study.QuestionFile
@@ -96,7 +99,7 @@ class StudyTest {
     }
 
     @Test fun `following the plan shows everything before the test`() {
-        val items = questions + MathProblems.all
+        val items = questions
         val testDay = 40L
         val memories = HashMap<String, Memory>()
         val random = Random(1)
@@ -169,6 +172,8 @@ class StudyTest {
         answerOf("m-trench") { _, (l, w, d) -> l / 3 * (w / 3) * (d / 3) }
         answerOf("m-loss") { _, (made, billed) -> 100 - billed / made * 100 }
         answerOf("m-dose") { _, (demand, residual) -> demand + residual }
+        answerOf("m-scale") { _, n -> n[1] * n[2] }
+        answerOf("m-reading") { _, (before, after) -> (after - before) * 100 }
         answerOf("m-square") { _, (small, big) -> big * big / small / small }
     }
 
@@ -194,10 +199,45 @@ class StudyTest {
 
     // The mock exam
 
+    @Test fun `the 2017 outline has its own split`() {
+        val exam = Exam.create(questions, MathProblems.all, Outline.Edition2017, Random(5))
+        assertEquals(100, exam.questions.size)
+        assertEquals(27, exam.questions.count { it.area == Area.Quality })
+        assertEquals(8, exam.questions.count { it.topic == "Math" })
+        Outline.entries.forEach { assertEquals(100, it.questions.values.sum()) }
+    }
+
+    @Test fun `state rules are only asked in that state, and never in the national exam`() {
+        val washington = questions.filter { it.onlyIn == "WA" }
+        assertEquals(5, washington.size)
+        questions.filter { it.stem.contains("Washington") }.forEach { assertEquals(it.stem, "WA", it.onlyIn) }
+        assertTrue(Library.daily(questions, Saved(state = "WA")).containsAll(washington))
+        assertTrue(Library.daily(questions, Saved(state = "OR")).none { it in washington })
+        assertTrue(Library.daily(questions, Saved()).none { it in washington })
+        repeat(20) { seed ->
+            val ids = Exam.create(questions, MathProblems.all, random = Random(seed)).questions.map { it.id }
+            assertTrue(washington.none { it.id in ids })
+        }
+    }
+
+    @Test fun `there is an entry for every state`() {
+        assertEquals(51, Place.all.map { it.code }.toSet().size)
+        assertEquals(Place.all.map { it.name }.sorted(), Place.all.map { it.name })
+        assertTrue(Place.all.all { it.url.startsWith("https://") })
+        assertEquals(Outline.Edition2017, Place.of("OR")!!.outline)
+        assertNull(Place.of(""))
+    }
+
+    @Test fun `most questions name a source`() {
+        val sourced = questions.count { it.reference != null }
+        println("SOURCED $sourced of ${questions.size}, with a page ${questions.count { it.reference?.page != null }}")
+        assertTrue(sourced > questions.size * 0.85)
+    }
+
     @Test fun `the mock exam is split like the real one`() {
-        val exam = Exam.create(questions, MathProblems.all, Random(3))
+        val exam = Exam.create(questions, MathProblems.all, random = Random(3))
         assertEquals(100, exam.questions.map { it.id }.toSet().size)
-        Area.entries.forEach { area -> assertEquals(area.onExam, exam.questions.count { it.area == area }) }
+        Area.entries.forEach { area -> assertEquals(Outline.Edition2025.questions[area], exam.questions.count { it.area == area }) }
         assertEquals(9, exam.questions.count { it.topic == "Math" })
         val right = exam.pick(exam.questions[0].choices.indexOfFirst { it.right })
         assertEquals(1, right.score)
@@ -213,7 +253,7 @@ class StudyTest {
         assertEquals(Saved(), store.load())
         val first = Saved(testDay = 5, memories = mapOf("a" to Memory(1.0, 2.0, 3, 4, 5)), cards = listOf(OwnCard("own-1", "Q", "A", Area.Safety)))
         store.save(first)
-        val second = first.copy(flagged = setOf("a"), exam = Exam.create(questions, MathProblems.all, Random(4)))
+        val second = first.copy(flagged = setOf("a"), exam = Exam.create(questions, MathProblems.all, random = Random(4)))
         store.save(second)
         assertEquals(second, Store(folder.root).load())
         File(folder.root, "progress.json").writeText("{ broken")

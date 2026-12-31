@@ -7,7 +7,7 @@ In Washington, at what depth must a trench normally have cave-in protection?
 
 ? Trench safety | OSHA-P
 Under federal OSHA, at what depth must a trench normally have cave-in protection?
-= 5 feet ~ This is likely the national exam answer; Washington's own rule is 4 feet.
+= 5 feet ~ Some states are stricter: Washington's rule is 4 feet.
 - 3 feet ~ Shallower than the federal rule.
 - 10 feet ~ Too deep; many deaths happen in shallower trenches.
 - 20 feet ~ That is where an engineer's design is needed.
@@ -103,14 +103,14 @@ What is the attendant's job during a permit-required entry?
 - Leave to get supplies ~ The attendant must stay at the entry.
 - Do the work inside ~ That is the entrant's role.
 
-? Confined space | WSO
+? Confined space | OSHA-H2S
 Which gas is heavier than air, smells of rotten eggs and can deaden your sense of smell?
 = Hydrogen sulfide ~ You can't rely on your nose to warn you.
 - Methane ~ It is lighter than air and has no smell by itself.
 - Carbon monoxide ~ It has no smell.
 - Oxygen ~ It has no smell and is needed to breathe.
 
-? Confined space | WSO
+? Confined space | AK3 14
 Which gas from engine exhaust is odorless and can kill in a vault or trench?
 = Carbon monoxide ~ Keep engines away and test the air.
 - Hydrogen sulfide ~ This has a rotten-egg smell and comes from decay.
@@ -145,49 +145,49 @@ What does a Safety Data Sheet tell you?
 - The daily chemical use ~ That is in the operating log.
 - The quality of the water delivered to customers last year ~ That is in the consumer report.
 
-? Chemical safety | WSO
+? Chemical safety | NM 41
 Where does leaking chlorine gas collect?
 = Near the floor ~ It is about 2.5 times heavier than air.
 - Near the ceiling ~ That would be a lighter gas such as ammonia.
 - Evenly through the room ~ It settles low first.
 - Only inside the cylinder ~ A leak spreads.
 
-? Chemical safety | WSO
+? Chemical safety | NM 49
 What is used to find a small chlorine gas leak?
 = Ammonia vapor from a swab or squeeze bottle ~ It makes white smoke at the leak.
 - A lit match ~ Never use flame around chemicals.
 - Soapy water sprayed on the cylinder valve ~ Water plus chlorine makes acid that worsens the leak.
 - Your nose up close ~ Chlorine harms the lungs at low levels.
 
-? Chemical safety | WSO
+? Chemical safety | NM 43
 What breathing protection is needed to enter a room with a chlorine gas leak?
 = Self-contained breathing apparatus ~ It supplies its own clean air.
 - A dust mask ~ It doesn't stop gas.
 - A wet cloth ~ It gives no real protection.
 - An air-purifying cartridge respirator ~ It isn't safe for unknown or high levels.
 
-? Chemical safety | WSO
+? Chemical safety | UIUC
 What can happen if chlorine bleach is mixed with acid?
 = Toxic chlorine gas is released ~ Store and feed them apart.
 - Nothing ~ It is a dangerous reaction.
 - The bleach gets safer ~ It gets far more dangerous.
 - Oxygen is used up ~ Gas release is the hazard.
 
-? Chemical safety | WSO
+? Chemical safety | AKG 169
 Why must calcium hypochlorite be kept away from oil, grease and organic material?
 = It can cause a fire ~ It is a strong oxidizer.
 - It turns to stone ~ This isn't the hazard.
 - It loses its color ~ This isn't the hazard.
 - It freezes ~ This isn't the hazard.
 
-? Chemical safety | WSO
+? Chemical safety | DOE
 When diluting a strong acid, what is the safe order?
 = Add acid to water ~ The water absorbs the heat.
 - Add water to acid ~ It can boil and splash acid.
 - Pour both in together ~ Heat can't be controlled.
 - The order doesn't matter ~ It matters a great deal.
 
-? Chemical safety | WSO
+? Chemical safety | DOE
 What should you do first if a chemical splashes in your eyes?
 = Rinse at an eyewash for at least 15 minutes ~ Then get medical help.
 - Rub them ~ This adds injury.
@@ -222,7 +222,7 @@ Which parts of a work zone come in this order: advance warning, transition, acti
 - Taper area ~ This is in the transition area.
 - Detour area ~ This isn't one of the four parts.
 
-? General safety | WSO
+? General safety | PADC2 65
 Which fire extinguisher is right for an electrical fire?
 = Class C rated ~ Its agent does not conduct electricity.
 - Class A only ~ This is for wood and paper, often with water.
@@ -236,7 +236,7 @@ At what average noise level over 8 hours must an employer start a hearing progra
 - 60 decibels ~ That is normal talking.
 - 140 decibels ~ That is a pain-level noise.
 
-? General safety | WSO
+? General safety | PADC2 69
 What is the right way to lift a heavy object?
 = Bend the knees, keep it close and use your legs ~ Get help or a hoist for very heavy items.
 - Bend at the waist and twist as you lift the load ~ This injures the back.
@@ -250,14 +250,14 @@ At what angle should an extension ladder be set?
 - Straight up and down ~ This would tip backward.
 - 1 foot out for each foot up ~ This is too flat.
 
-? Security | WSO
+? Security | GENERAL
 You find a cut lock and an open hatch on a storage tank. What should you do first?
 = Call police and your supervisor, and don't disturb the scene ~ Isolate the tank if it can be done safely.
 - Replace the lock and leave ~ The water may be contaminated.
 - Climb in to look ~ This is unsafe and spoils evidence.
 - Drain the tank to the street, then refill it from the main ~ Evidence is lost and it may be hazardous.
 
-? Security | WSO
+? Security | IN 104
 What is a vulnerability assessment?
 = A review of where a system could be harmed and how to lower the risk ~ It covers physical, cyber and natural threats.
 - A test of each operator's health and ability to do heavy work alone ~ This is about the system.
@@ -271,28 +271,28 @@ Which federal law requires larger water systems to do risk assessments and emerg
 - National Electrical Code ~ This is a wiring code.
 - Fair Labor Standards Act ~ This is about pay and hours.
 
-? Security | WSO
+? Security | IN 105
 Which step best protects a SCADA system from hackers?
 = Strong unique passwords and limited remote access ~ Extra sign-in steps and updates help too.
 - One password shared by everyone ~ It can't be controlled or traced.
 - Leaving default passwords in place ~ Attackers know these.
 - Posting login details in the control room for all ~ Anyone could use them.
 
-? Emergency planning | WSO
+? Emergency planning | IN 106
 What is an emergency response plan?
 = Written steps, roles and contacts for emergencies ~ It must be practiced and kept current.
 - The yearly budget ~ This is a finance document.
 - A list of new customers and their account numbers ~ This isn't an emergency tool.
 - A map for meter readers ~ This is for routine work.
 
-? Emergency planning | WSO
+? Emergency planning | EPABOIL
 What should customers do under a boil water advisory?
 = Bring water to a rolling boil for 1 minute before drinking ~ At high altitude, boil for 3 minutes.
 - Heat water until it is warm ~ This doesn't kill germs.
 - Run the water through a clean coffee filter before drinking ~ This doesn't remove germs.
 - Let it stand overnight ~ This doesn't kill germs.
 
-? Emergency planning | WSO
+? Emergency planning | GENERAL
 When is a "do not use" notice better than a boil notice?
 = When chemical contamination is suspected ~ Boiling can concentrate chemicals or put them in the air.
 - When coliform bacteria are found ~ Boiling works for these.
@@ -362,93 +362,107 @@ Who is responsible for a Washington water system's cross-connection control prog
 - The fire department ~ They may be a customer, not the program owner.
 - The federal EPA ~ The state rule puts it on the system.
 
-? Cross-connection control | WAC490
+? Cross-connection control | PA9 22
 Which assembly or method is needed for high-hazard premises such as a hospital or dairy?
 = An air gap or reduced pressure backflow assembly ~ These give the highest protection.
 - A single check valve ~ This isn't an approved assembly.
 - A double check valve assembly tested every year ~ This is for low hazards.
 - A gate valve kept closed ~ A closed valve isn't backflow protection.
 
-? Cross-connection control | WSO
+? Cross-connection control | PA9 24
 What is the most reliable way to prevent backflow?
 = An air gap ~ A physical space can't fail like moving parts.
 - A single check valve ~ It can stick or leak.
 - A hose bibb vacuum breaker ~ It covers only small, low-pressure uses.
 - A ball valve ~ This stops flow only when shut.
 
-? Cross-connection control | WSO
+? Cross-connection control | IN 94
 How large must an air gap be?
 = Twice the supply pipe's diameter, and never under 1 inch ~ It is measured above the overflow rim.
 - Half the supply pipe's diameter, and never more than 1 inch ~ Too small to be safe.
 - Exactly 1 foot for every pipe ~ It depends on pipe size.
 - Any gap you can see ~ It must meet the minimum.
 
-? Cross-connection control | WSO
+? Cross-connection control | PA9 32
 Water is discharging steadily from the relief valve of a reduced pressure backflow assembly. What does this mean?
 = A check valve or the relief valve needs service ~ It is failing safe by dumping water out.
 - It is working perfectly and can be left like that ~ Only a brief spit is normal.
 - The relief port should be plugged ~ This removes the protection.
 - The customer is using too much water ~ Use doesn't open the relief.
 
-? Records | WSO
+? Records | IN 46
 Why should operators keep daily operating records?
 = To prove compliance and spot changes early ~ Good trends reveal problems before they fail.
 - To fill time ~ Records have legal and practical value.
 - To take the place of regular maintenance work ~ Records support maintenance.
 - To avoid sampling ~ Sampling is still required.
 
-? Records | WSO
+? Records | GENERAL
 How should you fix a mistake in a written log?
 = Draw one line through it, correct it and initial it ~ The original must stay readable.
 - Cover it with correction fluid and write over it ~ This hides the original.
 - Tear out the page ~ This destroys a legal record.
 - Leave it and tell nobody ~ Wrong data can mislead others.
 
-? Records | WSO
+? Records | PA10 45
 What is a standard operating procedure?
 = Written steps for doing a task the same safe way each time ~ It helps with training and consistency.
 - A verbal tip from a coworker ~ It must be written to be reliable.
 - A yearly budget ~ This is a finance document.
 - A manufacturer's advertisement for a new piece of equipment ~ This isn't a procedure.
 
-? Asset management | WSO
+? Asset management | GENERAL
 What is the aim of asset management?
 = Keeping service reliable at the lowest long-term cost ~ It ranks assets by condition and by what failure would mean.
 - Replacing only the equipment that looks the oldest ~ Age alone is a poor guide.
 - Buying the cheapest parts ~ Low price can cost more over time.
 - Hiding repair costs ~ It makes costs visible.
 
-? Water loss | WSO
+? Water loss | PA8 42
 What is non-revenue water?
 = Water produced but not billed ~ It includes leaks, theft, meter error and unbilled use.
 - Water sold at a discount ~ This still brings revenue.
 - Water that customers waste ~ It goes through the meter and is billed.
 - Water used by the largest customer ~ This is billed.
 
-? Water loss | WSO
+? Water loss | PA8 42
 What is an apparent loss?
 = Water used but not measured or billed properly ~ Worn meters, theft and data errors cause it.
 - Water leaking from a main ~ That is a real loss.
 - Water lost from a tank overflow ~ That is a real loss.
 - Water lost to evaporation inside a closed pipe ~ Closed pipes don't lose water this way.
 
-? Public relations | WSO
+? Public relations | GENERAL
 A customer calls, upset about dirty water. What should you do first?
 = Listen, get the details and record them ~ Then explain what will happen and follow up.
 - Tell them the water is fine ~ You don't know that yet.
 - Transfer the call until they give up ~ You could miss a real problem.
 - Blame their plumbing ~ You need facts first.
 
-? Public relations | WSO
+? Public relations | GENERAL
 What should you do when a reporter asks about a contamination event?
 = Send them to the utility's spokesperson ~ One accurate voice prevents confusion.
 - Guess at the cause ~ Wrong information harms trust.
 - Deny that anything happened ~ This is dishonest and can be unsafe.
 - Share customers' names ~ This breaches privacy.
 
-? Public relations | WSO
+? Public relations | GENERAL
 What should happen before a planned water shutoff?
 = Tell affected customers when and for how long ~ Give special notice to hospitals and dialysis patients.
 - Nothing, if it is under a day ~ People still need to prepare.
 - Tell only the people who call ~ Everyone affected needs notice.
 - Shut the water off first and explain it later ~ This can harm people who rely on water.
+
+? Chemical safety | WI 104
+Where should the exhaust fan in a chlorine gas room draw its air from?
+= Near the floor ~ Chlorine is heavier than air and settles there.
+- Near the ceiling ~ Chlorine would stay in the room below.
+- From the middle of the wall ~ The heaviest gas would be left behind.
+- From the next room ~ This wouldn't clear the chlorine.
+
+? Cross-connection control | AKG 117
+How often should a testable backflow assembly usually be tested?
+= At least once a year ~ Also after it's installed, repaired or moved. States set the exact rule.
+- Every 10 years ~ Worn parts would go unnoticed for years.
+- Only after it has failed ~ A failed assembly gives no warning.
+- Every day by the customer ~ Testing takes a certified tester and a gauge.

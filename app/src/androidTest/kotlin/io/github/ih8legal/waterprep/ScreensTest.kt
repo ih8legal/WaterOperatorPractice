@@ -1,7 +1,5 @@
 package io.github.ih8legal.waterprep
 
-import android.graphics.Bitmap
-import android.os.ParcelFileDescriptor
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -13,8 +11,9 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.test.platform.app.InstrumentationRegistry
+import io.github.ih8legal.waterprep.data.Library
+import io.github.ih8legal.waterprep.data.Saved
 import io.github.ih8legal.waterprep.study.Problem
-import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -23,12 +22,14 @@ import org.junit.rules.ExternalResource
 
 /** Walks through the app like a person would, and leaves pictures of it. */
 class ScreensTest {
-    /** Each test starts without progress. This has to happen before the app opens. */
+    /** Each test starts without progress, in Washington. This has to happen before the app opens. */
     @get:Rule(order = 0)
     val fresh =
         object : ExternalResource() {
             override fun before() {
-                File(InstrumentationRegistry.getInstrumentation().targetContext.filesDir, "study").deleteRecursively()
+                val store = Library.store(InstrumentationRegistry.getInstrumentation().targetContext)
+                store.save(Saved(state = "WA"))
+                store.save(Saved(state = "WA")) // Twice, to replace the spare file too.
             }
         }
 
@@ -38,21 +39,6 @@ class ScreensTest {
     private val model get() = androidx.lifecycle.ViewModelProvider(app.activity)[StudyModel::class.java]
 
     private fun tap(text: String) = app.onNodeWithText(text).performClick()
-
-    private fun shoot(name: String) {
-        app.waitForIdle()
-        Thread.sleep(700) // The picture is taken of the screen itself, which is a little behind.
-        val tools = InstrumentationRegistry.getInstrumentation()
-        val file = File(tools.targetContext.externalCacheDir, "$name.png")
-        file.outputStream().use { tools.uiAutomation.takeScreenshot().compress(Bitmap.CompressFormat.PNG, 100, it) }
-        shell("mkdir -p /sdcard/Download/shots")
-        shell("cp ${file.path} /sdcard/Download/shots/")
-    }
-
-    private fun shell(command: String) {
-        val output = InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(command)
-        ParcelFileDescriptor.AutoCloseInputStream(output).use { it.readBytes() }
-    }
 
     /** Sets a reminder for the next minute or two and waits for the real alarm. */
     @Test fun reminder() {
@@ -182,6 +168,9 @@ class ScreensTest {
         val work = model.showing as Showing.Work
         app.onNode(hasText("Your answer")).performTextInput("1")
         shoot("7-math")
+        tap("Formulas")
+        shoot("q-formulas")
+        tap("Close")
         tap("Check")
         shoot("8-math-solved")
         tap("Next")

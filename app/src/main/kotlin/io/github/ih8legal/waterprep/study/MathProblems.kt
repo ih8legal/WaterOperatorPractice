@@ -50,6 +50,8 @@ class MathItem(
     override val id: String,
     override val area: Area,
     val title: String,
+    /** Whether the exam's formula sheet has the formula. */
+    val onSheet: Boolean = true,
     private val make: (Random) -> Problem,
 ) : Item {
     override val topic = "Math"
@@ -222,7 +224,7 @@ object MathProblems {
                     ),
                 )
             },
-            MathItem("m-drawdown", Area.Components, "Drawdown") { r ->
+            MathItem("m-drawdown", Area.Components, "Drawdown", onSheet = false) { r ->
                 val static = r.step(30, 140, 1)
                 val down = r.step(12, 75, 1)
                 Problem(
@@ -238,7 +240,7 @@ object MathProblems {
                     ),
                 )
             },
-            MathItem("m-capacity", Area.Components, "Specific capacity") { r ->
+            MathItem("m-capacity", Area.Components, "Specific capacity", onSheet = false) { r ->
                 val q = r.step(100, 900, 10)
                 val static = r.step(30, 120, 1)
                 val down = r.step(10, 60, 1)
@@ -339,7 +341,7 @@ object MathProblems {
                     ),
                 )
             },
-            MathItem("m-trench", Area.Equipment, "Trench volume") { r ->
+            MathItem("m-trench", Area.Equipment, "Trench volume", onSheet = false) { r ->
                 val l = r.step(50, 600, 10)
                 val b = r.step(2, 5, 1)
                 val h = r.step(3, 8, 1)
@@ -357,7 +359,7 @@ object MathProblems {
                     ),
                 )
             },
-            MathItem("m-loss", Area.Safety, "Percent water loss") { r ->
+            MathItem("m-loss", Area.Safety, "Percent water loss", onSheet = false) { r ->
                 val made = r.step(100, 900, 10) * 10_000
                 val lossPercent = r.step(6, 28, 1)
                 val billed = made / 100 * (100 - lossPercent)
@@ -374,7 +376,7 @@ object MathProblems {
                     ),
                 )
             },
-            MathItem("m-dose", Area.Quality, "Chlorine dose") { r ->
+            MathItem("m-dose", Area.Quality, "Chlorine dose", onSheet = false) { r ->
                 val demand = r.step(4, 25, 1) / 10.0
                 val residual = r.step(2, 15, 1) / 10.0
                 val dose = demand + residual
@@ -391,7 +393,7 @@ object MathProblems {
                     ),
                 )
             },
-            MathItem("m-square", Area.Components, "Changing pipe size") { r ->
+            MathItem("m-square", Area.Components, "Changing pipe size", onSheet = false) { r ->
                 val small = listOf(4, 6, 8).random(r)
                 val big = listOf(12, 16, 24).random(r)
                 val ratio = (big / small.toDouble()).pow(2)
@@ -405,6 +407,38 @@ object MathProblems {
                         big / small.toDouble() to "This compares the diameters. Square it for area.",
                         (big - small).toDouble() to "This subtracts the diameters.",
                         ratio * 0.785 to "0.785 cancels out when you compare two circles.",
+                    ),
+                )
+            },
+            MathItem("m-scale", Area.Components, "Map scale", onSheet = false) { r ->
+                val scale = listOf(40, 50, 100, 200).random(r)
+                val inches = r.step(15, 85, 5) / 10.0
+                Problem(
+                    "A map's scale is 1 inch = $scale feet. Two valves are $inches inches apart on it. How far apart are they in the ground?",
+                    "Real distance = inches on the map × feet per inch",
+                    listOf("$inches × $scale = ${s(inches * scale)} ft"),
+                    inches * scale,
+                    "ft",
+                    listOf(
+                        scale / inches to "This divides. Multiply by the scale.",
+                        scale + inches to "This adds the scale. Multiply by it.",
+                        inches * scale / 12 to "The scale already gives feet, so don't divide by 12.",
+                    ),
+                )
+            },
+            MathItem("m-reading", Area.Equipment, "Meter reading", onSheet = false) { r ->
+                val before = r.step(1200, 8800, 1)
+                val used = r.step(35, 190, 1)
+                Problem(
+                    "A meter reads in hundreds of gallons. Last month it read ${s(before)} and this month ${s(before + used)}. How many gallons were used?",
+                    "Use = (this reading − last reading) × the meter's unit",
+                    listOf("${s(before + used)} − ${s(before)} = $used", "$used × 100 = ${s(used * 100)} gal"),
+                    used * 100.0,
+                    "gal",
+                    listOf(
+                        used.toDouble() to "Multiply by the meter's unit of 100 gallons.",
+                        used * 10.0 to "This multiplies by 10. The unit is 100 gallons.",
+                        used * 748.0 to "This would be for a meter that reads in hundreds of cubic feet.",
                     ),
                 )
             },

@@ -17,5 +17,6 @@ fun App(model: StudyModel) {
         Screen.Flagged -> FlaggedScreen(model)
         Screen.Links -> LinksScreen(model)
         Screen.About -> AboutScreen(model)
+        Screen.Places -> PlacesScreen(model)
     }
 }

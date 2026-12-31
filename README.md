@@ -14,8 +14,10 @@ are not copied from other practice sites. They can contain mistakes: flag anythi
 - **Spaced repetition.** The open FSRS-5 formulas decide when each item comes back. Reviews that would come too late
   are moved to before the test, except for what you'd clearly still know by then.
 - **Mixed topics.** Neighboring questions come from different topics.
-- **Math** has new numbers each time, worked solutions, and names the slip when it recognizes one.
-- **Mock exam** with 100 questions: 35 components, 30 equipment, 15 water quality, 20 safety and admin.
+- **Math** is practiced apart from the daily reviews, with the formula sheet at hand, as in the exam. It has new numbers
+  each time, worked solutions, and names the slip when it recognizes one.
+- **Mock exam** with 100 questions, split like the outline of the state where the test is taken (2025 or 2017 edition).
+- **State setting**, asked for at the start and changeable later (`Place.kt`). A state's own rules are only asked there.
 
 - **Daily reminder** at a time you pick. It stays quiet on days when you're already done.
 
@@ -32,7 +34,8 @@ The question, which must make sense without the choices
 - wrong answer ~ why it's wrong
 ```
 
-`SOURCE` is one of the codes in `QuestionFile` (`Question.kt`). Progress is saved under the wording of the question, so
+`SOURCE` is one of the codes in `Source.kt`, with a page of the PDF if it has pages, such as `IN 62`, or `GENERAL` for
+what no free source was found for. Progress is saved under the wording of the question, so
 rewording one makes it new again. Math problems are in `MathProblems.kt`. The tests check the format and the formulas.
 
 ## Building

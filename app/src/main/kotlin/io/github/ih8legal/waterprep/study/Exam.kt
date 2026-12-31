@@ -22,12 +22,12 @@ data class Exam(val questions: List<ExamQuestion>, val at: Int = 0) {
     fun go(to: Int) = copy(at = to.coerceIn(questions.indices))
 
     companion object {
-        /** WPI's split: 100 questions over four areas, 9 of them calculations. */
-        fun create(questions: List<Question>, math: List<MathItem>, random: Random = Random.Default): Exam {
+        /** 100 questions, split like the [outline]. One state's own rules aren't on the national exam. */
+        fun create(questions: List<Question>, math: List<MathItem>, outline: Outline = Outline.Edition2025, random: Random = Random.Default): Exam {
             val picked =
                 Area.entries.flatMap { area ->
-                    val sums = math.filter { it.area == area }.shuffled(random).take(area.mathOnExam)
-                    val rest = questions.filter { it.area == area }.shuffled(random).take(area.onExam - sums.size)
+                    val sums = math.filter { it.area == area }.shuffled(random).take(outline.math[area] ?: 0)
+                    val rest = questions.filter { it.area == area && it.onlyIn == null }.shuffled(random).take(outline.questions.getValue(area) - sums.size)
                     sums.map { of(it, random) } + rest.map { of(it, random) }
                 }
             return Exam(picked.shuffled(random))

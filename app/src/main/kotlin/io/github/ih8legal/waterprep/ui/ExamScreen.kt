@@ -37,7 +37,10 @@ fun ExamScreen(model: StudyModel) {
         "${exam.at + 1} of ${exam.questions.size}",
         model::back,
         top = exam.at,
-        actions = { TextButton({ ending = true }) { Text("End") } },
+        actions = {
+            FormulasButton()
+            TextButton({ ending = true }) { Text("End") }
+        },
         bottom = {
             Row(Modifier.widthIn(max = 640.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 OutlinedButton({ model.goInExam(exam.at - 1) }, Modifier.weight(1f).heightIn(min = 52.dp), enabled = exam.at > 0) { Text("Previous") }

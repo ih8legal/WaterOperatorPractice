@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -23,18 +24,26 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.R
 import io.github.ih8legal.waterprep.study.Choice
+import io.github.ih8legal.waterprep.study.FORMULA_SHEET
+import io.github.ih8legal.waterprep.study.Formulas
 
 /** A page with a title, contents that scroll, and buttons that stay at the bottom. Scrolls back up when [top] changes. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -122,4 +131,40 @@ fun ChoiceCard(choice: Choice, picked: Boolean, revealed: Boolean, onClick: () -
             if (revealed) Text(choice.why, style = MaterialTheme.typography.bodyMedium)
         }
     }
+}
+
+/** Opens web pages, if there is a browser on this phone. */
+@Composable
+fun opener(): (String) -> Unit {
+    val browser = LocalUriHandler.current
+    return { url ->
+        try {
+            browser.openUri(url)
+        } catch (_: IllegalArgumentException) {
+            // There is none.
+        }
+    }
+}
+
+/** A button that shows the formulas, as on the sheet that comes with the exam. */
+@Composable
+fun FormulasButton() {
+    var shown by rememberSaveable { mutableStateOf(false) }
+    TextButton({ shown = true }) { Text("Formulas") }
+    if (!shown) return
+    val open = opener()
+    AlertDialog(
+        onDismissRequest = { shown = false },
+        title = { Text("Formulas") },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Formulas.groups.forEach { group ->
+                    Text(group.title, style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(top = 8.dp))
+                    group.lines.forEach { Text(it) }
+                }
+            }
+        },
+        confirmButton = { TextButton({ shown = false }) { Text("Close") } },
+        dismissButton = { TextButton({ open(FORMULA_SHEET) }) { Text("Official sheet") } },
+    )
 }

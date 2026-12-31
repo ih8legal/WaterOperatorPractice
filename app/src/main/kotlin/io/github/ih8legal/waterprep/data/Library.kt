@@ -3,7 +3,6 @@ package io.github.ih8legal.waterprep.data
 import android.content.Context
 import io.github.ih8legal.waterprep.study.Area
 import io.github.ih8legal.waterprep.study.Item
-import io.github.ih8legal.waterprep.study.MathProblems
 import io.github.ih8legal.waterprep.study.Question
 import io.github.ih8legal.waterprep.study.QuestionFile
 import java.io.File
@@ -15,7 +14,8 @@ object Library {
             QuestionFile.parse(area, context.assets.open("questions/${area.file}.txt").bufferedReader().use { it.readText() })
         }
 
-    fun items(context: Context, saved: Saved): List<Item> = questions(context) + MathProblems.all + saved.cards
+    /** What daily reviews are made of. Math is practiced apart, as the exam comes with a formula sheet. */
+    fun daily(questions: List<Question>, saved: Saved): List<Item> = questions.filter { it.onlyIn == null || it.onlyIn == saved.state } + saved.cards
 
     fun store(context: Context) = Store(File(context.filesDir, "study"))
 }
