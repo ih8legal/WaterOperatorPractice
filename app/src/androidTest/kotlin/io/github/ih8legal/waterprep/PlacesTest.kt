@@ -29,10 +29,10 @@ class PlacesTest {
 
     @Test fun stateIsAskedForAndCanBeChanged() {
         val model = ViewModelProvider(app.activity)[StudyModel::class.java]
-        shoot("r-states")
+        app.shoot("r-states")
         app.onNodeWithText("Search").performTextInput("oreg")
         app.onNodeWithText("Oregon").performClick()
-        shoot("s-oregon")
+        app.shoot("s-oregon")
         app.onNodeWithText("Done").performClick()
         app.onNodeWithText("Oregon").assertIsDisplayed()
         app.runOnUiThread { model.openExam() }
@@ -46,6 +46,6 @@ class PlacesTest {
         app.onNodeWithText("Washington").performClick()
         app.onNodeWithText("Done").performClick()
         assertEquals("WA", model.saved.state)
-        shoot("t-home-state")
+        app.shoot("t-home-state")
     }
 }

@@ -48,10 +48,10 @@ class ScreensTest {
         val notifications = context.getSystemService(android.app.NotificationManager::class.java)
         notifications.cancelAll()
         app.onNodeWithContentDescription("Daily reminder").performClick()
-        shoot("h-time")
+        app.shoot("h-time")
         tap("Save time")
         app.onNodeWithText("Every day at 7:00 PM").assertIsDisplayed()
-        shoot("i-reminder")
+        app.shoot("i-reminder")
         val soon = java.time.LocalTime.now().plusSeconds(70)
         app.runOnUiThread { model.setReminder(soon.hour * 60 + soon.minute) }
         val end = System.currentTimeMillis() + 90_000
@@ -62,7 +62,7 @@ class ScreensTest {
         assertEquals(soon.minute, java.time.LocalTime.now().minute)
         shell("cmd statusbar expand-notifications")
         Thread.sleep(1500)
-        shoot("j-notification")
+        app.shoot("j-notification")
         shell("cmd statusbar collapse")
         app.runOnUiThread { model.setReminder(null) }
         shell("cmd uimode night no")
@@ -71,7 +71,7 @@ class ScreensTest {
     @Test fun choicesOnly() {
         app.onNodeWithText("Multiple choice only").performScrollTo().performClick()
         assertTrue(model.saved.choicesOnly)
-        shoot("k-choices-only")
+        app.shoot("k-choices-only")
         app.runOnUiThread { model.startArea(io.github.ih8legal.waterprep.study.Area.Safety) }
         app.waitForIdle()
         while (model.showing !is Showing.Ask) {
@@ -105,25 +105,25 @@ class ScreensTest {
         }
         val unknown = model.showing as Showing.Ask
         assertEquals(4, unknown.choices.size)
-        shoot("n-dont-know")
+        app.shoot("n-dont-know")
         tap("I don't know")
-        shoot("o-dont-know-after")
+        app.shoot("o-dont-know-after")
         assertEquals(1, model.saved.memories.getValue(unknown.item.id).misses)
         app.onNodeWithText("Right answer").performScrollTo().assertIsDisplayed()
         tap("Next")
         assertTrue(model.showing!!.item.id != unknown.item.id)
         app.runOnUiThread { model.back() }
         app.onNodeWithText("About").performScrollTo().performClick()
-        shoot("p-about")
+        app.shoot("p-about")
         app.runOnUiThread {
             model.back()
             model.startMath()
         }
         app.waitForIdle()
         val work = model.showing as Showing.Work
-        shoot("l-math-choices")
+        app.shoot("l-math-choices")
         app.onNodeWithText(work.choices!!.first { !it.right }.text).performScrollTo().performClick()
-        shoot("m-math-picked")
+        app.shoot("m-math-picked")
         assertEquals(1, model.saved.memories.getValue(work.item.id).misses)
         app.runOnUiThread { model.next() }
         app.waitForIdle()
@@ -133,9 +133,9 @@ class ScreensTest {
     }
 
     @Test fun walkThrough() {
-        shoot("1-home")
+        app.shoot("1-home")
         tap("Set date")
-        shoot("2-date")
+        app.shoot("2-date")
         tap("Set")
         app.onNodeWithText("30 days to your test").assertIsDisplayed()
 
@@ -149,30 +149,30 @@ class ScreensTest {
             }
             app.waitForIdle()
         }
-        shoot("3-ask")
+        app.shoot("3-ask")
         tap("I have an answer")
-        shoot("4-choices")
+        app.shoot("4-choices")
         val ask = model.showing as Showing.Ask
         app.onNodeWithText(ask.choices.first { !it.right }.text).performScrollTo().performClick()
-        shoot("5-wrong")
+        app.shoot("5-wrong")
         assertEquals(1, model.saved.memories.getValue(ask.item.id).misses)
         tap("Flag as wrong")
         tap("Next")
         app.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
         app.waitForIdle()
         assertTrue(model.plan.size < before)
-        shoot("6-home-after")
+        app.shoot("6-home-after")
 
         // Math
         app.onNodeWithText("Math").performScrollTo().performClick()
         val work = model.showing as Showing.Work
         app.onNode(hasText("Your answer")).performTextInput("1")
-        shoot("7-math")
+        app.shoot("7-math")
         tap("Formulas")
-        shoot("q-formulas")
+        app.shoot("q-formulas")
         tap("Close")
         tap("Check")
-        shoot("8-math-solved")
+        app.shoot("8-math-solved")
         tap("Next")
         val second = model.showing as Showing.Work
         assertTrue(second.item.id != work.item.id)
@@ -186,20 +186,20 @@ class ScreensTest {
         tap("Add a card")
         app.onNodeWithText("Question").performTextInput("What is a pig?")
         app.onNodeWithText("Answer").performTextInput("A plug that cleans mains")
-        shoot("9-card")
+        app.shoot("9-card")
         tap("Save")
         app.onNodeWithText("What is a pig?").assertIsDisplayed()
         app.runOnUiThread { model.back() }
 
         app.onNodeWithText("Flagged questions").performScrollTo().performClick()
-        shoot("a-flagged")
+        app.shoot("a-flagged")
         app.runOnUiThread { model.back() }
 
         // The mock exam is kept when the app is left, and then finished.
         app.onNodeWithText("Mock exam").performScrollTo().performClick()
         val exam = model.saved.exam!!
         app.onNodeWithText(exam.questions[0].choices[0].text).performScrollTo().performClick()
-        shoot("b-exam")
+        app.shoot("b-exam")
         app.activityRule.scenario.recreate()
         app.waitForIdle()
         assertEquals(0, model.saved.exam!!.questions[0].picked)
@@ -212,21 +212,21 @@ class ScreensTest {
         }
         app.waitForIdle()
         tap("Finish")
-        shoot("c-exam-end")
+        app.shoot("c-exam-end")
         tap("See my score")
         app.onAllNodesWithText("Your weakest area is first.").onFirst().assertIsDisplayed()
-        shoot("d-score")
+        app.shoot("d-score")
         tap("Back to start")
         app.onNodeWithText("Links").performScrollTo().performClick()
-        shoot("e-links")
+        app.shoot("e-links")
         app.runOnUiThread { model.back() }
 
         shell("cmd uimode night yes")
         Thread.sleep(1500)
-        shoot("f-home-dark")
+        app.shoot("f-home-dark")
         app.runOnUiThread { model.startMath() }
         app.waitForIdle()
         app.runOnUiThread { model.solve(Problem.show((model.showing as Showing.Work).problem.answer)) }
-        shoot("g-math-dark")
+        app.shoot("g-math-dark")
     }
 }
