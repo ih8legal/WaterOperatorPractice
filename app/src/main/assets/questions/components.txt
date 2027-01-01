@@ -697,3 +697,269 @@ What does a pressure relief valve do?
 - Holds a lower set pressure downstream at all times of the day ~ That is a pressure reducing valve.
 - Lets trapped air out at the high points of a line ~ That is an air release valve.
 - Shuts off the flow when a tank is full ~ That is an altitude valve.
+
+? Pressure and head | GENERAL | D2
+A tank's water surface is 185 feet above a hydrant. No water is flowing. What pressure should the hydrant show?
+= About 80 psi ~ 185 × 0.433. If it reads much lower, water is moving or a valve is partly closed.
+- About 185 psi ~ Feet of head aren't psi.
+- About 427 psi ~ That multiplies by 2.31 instead of dividing.
+- About 43 psi ~ That doesn't follow from 185 feet.
+
+? Pipe flow | GENERAL | D2
+How does doubling a main's diameter change how much water it can carry at the same velocity?
+= It carries four times as much ~ The area grows with the square of the diameter.
+- It carries twice as much ~ That would be true if the area grew in step with the diameter.
+- It carries eight times as much ~ That is the cube.
+- It carries the same ~ A larger pipe holds more water.
+
+? Pipe flow | GENERAL | D2
+Flow in a main doubles. What happens to the friction loss, roughly?
+= It rises to nearly four times as much ~ In the Hazen-Williams formula, loss grows with the flow to the power of 1.85.
+- It doubles ~ Loss rises faster than the flow.
+- It is cut in half, as the water moves faster ~ More flow never means less friction.
+- It stays the same ~ Only the static head stays the same.
+
+? Pressure zones | GENERAL | D2
+Customers at the top of a pressure zone have 22 psi at peak hour, and those at the bottom have 105 psi. What is the best long-term fix?
+= Split it into two zones ~ The top gets a booster or a higher tank, and the bottom gets a reducing valve.
+- Raise the pump pressure for the whole zone ~ The bottom would go far above 105 psi.
+- Close the valves at the bottom ~ Those customers would have no water.
+- Ask people at the top to use less ~ That doesn't change their elevation.
+
+? Storage | GENERAL | D2
+What makes a tank's top third stale while the bottom is fresh?
+= Water enters and leaves near the bottom without mixing ~ In summer, warm water floats on top. A mixer or a jet inlet cures it.
+- The overflow is too high ~ The overflow's height doesn't stop mixing.
+- The tank is painted white, so the sun can't warm it ~ White keeps the water cooler.
+- The level swings too much ~ Large swings help mixing.
+
+? Storage | PA8 54 | D2
+What three uses does distribution storage have to cover?
+= Equalizing, fire and emergency ~ Equalizing covers the daily peaks, and the others are held in reserve.
+- Cooking, washing and drinking ~ These are uses in the home.
+- Winter, spring and summer ~ Seasonal storage takes a reservoir.
+- Flushing, painting and repair ~ These are maintenance tasks.
+
+? SCADA | GENERAL | D2
+A booster station's pressure reads zero on SCADA, but customers have no complaints. What is the most likely cause?
+= A failed sensor or signal ~ Check it on site with a gauge, and don't assume that it is only the sensor.
+- All customers are on vacation ~ That is very unlikely.
+- The main has been empty for days ~ Customers would have called.
+- The water has turned to ice ~ Customers would have noticed.
+
+? Metering | GENERAL | D2
+Which customers' meters deserve the most frequent testing?
+= The few largest ones ~ A small error in a large meter loses more money than hundreds of worn home meters.
+- The newest ones ~ New meters are the most accurate.
+- Those in the shade ~ Shade doesn't wear a meter.
+- Those with the lowest readings ~ Low use can't lose much.
+
+? Valves | GENERAL | D2
+Pressure downstream of a reducing valve slowly climbs to the upstream pressure at night. What is wrong?
+= The valve doesn't close tightly ~ Dirt on its seat or a torn diaphragm lets water creep past when the use is low.
+- The valve is set too low ~ Then the pressure would be too low.
+- Use is too high at night ~ High use would lower the pressure.
+- The main is too small ~ That shows as low pressure at peak times.
+
+? Wells | MIL 29 | D2
+Two wells 200 feet apart run at the same time, and both drop more than usual. What is this called?
+= Well interference ~ Their cones of depression overlap. Run them at different times if you can.
+- Well development ~ That is cleaning a new well to improve its flow.
+- Artesian flow ~ That is water that rises by its own pressure.
+- Recharge ~ That is water going into the aquifer.
+
+? Demand | GENERAL | D2
+A system's average day demand is 2.0 MGD and its maximum day is 3.6 MGD. What is the peaking factor?
+= 1.8 ~ 3.6 ÷ 2.0. It is used to size pumps and treatment.
+- 0.56 ~ That is upside down.
+- 5.6 ~ That adds them.
+- 7.2 ~ That multiplies them.
+
+? Maps | MIL 22 | D2
+What is a GIS most useful for in a distribution system?
+= Linking a map to records of each pipe, valve and hydrant ~ One click shows age, size, breaks and the last time it was turned.
+- Measuring the pressure at every hydrant in real time ~ SCADA does that.
+- Finding leaks by sound ~ That takes listening equipment.
+- Billing customers by satellite ~ Billing uses meters.
+
+? Hydraulics | GENERAL | D3
+Two pipes run side by side between the same two points, an 8-inch and a 12-inch. What is equal in both?
+= The head loss ~ Both start and end at the same pressures, so the flow divides until the losses match.
+- The flow ~ The 12-inch carries much more.
+- The velocity ~ It is higher in the larger pipe here.
+- The volume of water in them ~ The larger one holds more.
+
+? Hydraulics | GENERAL | D3
+A C-factor test on a 1950s main gives 62. New lined pipe has about 140. What does this suggest?
+= Cleaning and lining could restore its capacity ~ Replacing it is the other choice. At the same pressure drop, it carries less than half of what it could.
+- The main is in very good shape for something its age ~ A low C means a rough pipe.
+- The pressure is too high ~ C describes the pipe, not the pressure.
+- The main is oversized ~ Its capacity is low, not high.
+
+? Hydraulics | GENERAL | D3
+What does a hydraulic model need before its answers can be trusted?
+= Calibration against field measurements ~ Compare it with real pressures and flows. Without that, closed valves and rough pipes stay hidden.
+- A color map ~ Looks don't make it right.
+- Data from another town ~ Every system is different.
+- At least one whole year without any leaks ~ All systems leak, and the model has to allow for it.
+
+? Hydraulics | GENERAL | D3
+Fire flow test: static 68 psi, residual 50 psi while 1,100 gpm flows. About how much flow is available at 20 psi?
+= About 1,870 gpm ~ 1,100 × (48 ÷ 18) to the power of 0.54.
+- About 1,100 gpm ~ That is the flow at 50 psi.
+- About 2,930 gpm ~ That leaves out the power of 0.54.
+- About 750 gpm ~ More water is available at 20 psi, not less.
+
+? Hydraulics | GENERAL | D3
+How long does a pressure wave from a fast valve closure stay strongest?
+= Until it has run to the end of the pipe and back ~ Closing a valve more slowly than this round trip makes the surge much smaller.
+- Exactly one hour ~ These waves take seconds.
+- Until the pump's motor cools down to normal ~ That has no link to it.
+- Until the next day ~ The wave fades within seconds or minutes.
+
+? Storage | GENERAL | D3
+A tank is to turn over every 3 days. It holds 900,000 gallons. How much has to pass through each day?
+= 300,000 gallons ~ 900,000 ÷ 3. A deeper daily swing gets more of it moving.
+- 2,700,000 gallons ~ That multiplies instead of dividing.
+- 90,000 gallons ~ That would take 10 days.
+- 450,000 gallons ~ That would be every 2 days.
+
+? Pumps | NM 101 | D3
+Where a pump's curve crosses the system curve is an important spot. What does it show?
+= The flow and head at which the pump will run ~ Open or close a valve and the system curve moves, and so does this point.
+- The pump's shutoff head ~ That is where the flow is zero.
+- The speed at which the motor burns out ~ The curves don't show that.
+- The pipe's bursting pressure ~ That is the pipe's rating.
+
+? Pumps | GENERAL | D3
+What tells you that a booster pump runs near its best efficiency point?
+= Low vibration, and flow near the middle of its curve ~ Far from this point, bearings and seals wear out early.
+- A hot motor ~ That is a warning sign.
+- A throttled discharge valve that holds the pressure high ~ Throttling wastes energy and moves the pump off its best point.
+- A loud rattle ~ That is cavitation.
+
+? Backflow | GENERAL | D3
+A survey finds a cooling tower with chemicals, fed directly from the main. What is the right order of work?
+= Protect it now with an air gap or RPBA, then test it yearly ~ If the customer refuses, service can be shut off.
+- Send a letter and check again in 5 years ~ A high health hazard can't wait.
+- Install a double check, as towers are a low hazard ~ The chemicals make it a high hazard.
+- Nothing, if the tower is above ground ~ Its height adds backpressure.
+
+? Surge | AKG 114 | D3
+Which device on a pump discharge softens the surge after a power failure?
+= A surge tank or a surge relief valve ~ A check valve alone may slam and make it worse.
+- A larger strainer ~ It only catches debris.
+- A chlorine injector at the pump's discharge ~ It doses chemicals.
+- A flow meter ~ It only measures.
+
+? Design | GENERAL | D4
+A new subdivision can be fed by a 2,000-foot 8-inch dead-end, or by looping the same pipe to a second main. What does the loop add?
+= Much more fire flow, fresher water and a second way in ~ With two feeds each carries half, and friction falls steeply.
+- Nothing but cost ~ The gains are large.
+- A lower pressure for everybody on both of the mains ~ Friction falls, so the pressure is better.
+- Protection from backflow ~ A loop isn't backflow protection.
+
+? Design | GENERAL | D4
+Planners expect growth of 2% a year from 4.0 MGD. What demand should be planned for in 20 years?
+= About 5.9 MGD ~ 4.0 × 1.02 to the power of 20. Conservation could lower it.
+- About 5.6 MGD ~ That adds 2% of the first year each time and leaves out the compounding.
+- About 4.1 MGD ~ That is one year of growth.
+- About 8.0 MGD ~ Doubling takes about 35 years at 2%.
+
+? Design | GENERAL | D4
+Why might a smaller main be the better choice for a neighborhood with hydrants on another line?
+= Water stays fresher in it ~ Mains sized for fires hold the daily water for days. The fire flow has to come from somewhere else, though.
+- It loses less pressure to friction ~ A smaller pipe loses more.
+- It never breaks ~ Small mains break more often.
+- It needs no valves ~ All mains need valves.
+
+? Hydraulics | AK6 19 | D4
+A 12-inch main carries 1,500 gpm with 4 feet of loss per 1,000 feet. About what would the loss be at 2,500 gpm?
+= About 10 feet per 1,000 feet ~ (2,500 ÷ 1,500) to the power of 1.85 is about 2.6, times 4.
+- About 6.7 feet per 1,000 feet ~ That treats the loss as if it grew in step with the flow.
+- About 4 feet per 1,000 feet ~ More flow means more loss.
+- About 18.5 feet per 1,000 feet ~ That is the cube of the flow ratio.
+
+? Pumps | GENERAL | D4
+A station has one pump for 1,200 gpm. The state asks for firm capacity of 1,200 gpm. What is missing?
+= A second pump of at least that size ~ Firm capacity is what is left with the largest pump out of service.
+- A larger impeller ~ One pump is still one pump.
+- A longer suction pipe with a second foot valve ~ It adds loss.
+- A higher voltage ~ It doesn't add a spare.
+
+? Storage | GENERAL | D4
+A tank overflows while a neighborhood farther away has low pressure. What should be looked at first?
+= A closed or broken valve between them ~ If the tank can't drain toward the low area, something blocks the way.
+- The tank's paint ~ It has no effect.
+- The neighborhood's water heaters ~ They don't lower the main's pressure.
+- The chlorine dose ~ It has no effect on pressure.
+
+? Energy | GENERAL | D4
+Why do pumps use less energy when a tank is filled slowly over 12 hours instead of quickly over 4?
+= Less flow means much less friction head ~ The lift is the same either way, but the friction at a third of the flow is only about an eighth.
+- Night air is denser ~ It doesn't matter.
+- Water weighs less when it moves slowly ~ It doesn't.
+- The tank is lower at night ~ Its height doesn't change.
+
+? Resilience | GENERAL | D4
+After an earthquake, pressure drops all over the system. Why do automatic valves at the tanks matter?
+= They keep some water from draining out through broken mains ~ That water is left for fires and for people.
+- They raise the pressure above normal ~ They only close.
+- They tell customers in the area to boil their water before use ~ That takes a notice.
+- They repair small leaks ~ Crews have to do that.
+
+? Instrumentation | GENERAL | D4
+A hydraulic model is compared with field readings. What points to a hidden closed valve?
+= Pressures that disagree only on one side of a spot ~ Large extra loss between two points usually means a valve.
+- Chlorine and temperature at the plant ~ They say nothing about one valve.
+- The yearly budget and the break count ~ These don't locate a valve.
+- The tank's color and its age ~ These say nothing.
+
+? Small systems | IN 78 | S
+What does a pressure tank do in a small well system?
+= It stores water under air pressure ~ The pump can rest between uses. It starts at the lower pressure setting and stops at the higher one.
+- It removes iron and sand from the water ~ It has no filter.
+- It raises the water table ~ It sits in the pump house.
+- It adds chlorine ~ A feeder does that.
+
+? Small systems | GENERAL | S
+A well pump starts every 30 seconds whenever somebody uses water. What is the usual cause?
+= The pressure tank has lost its air ~ Water fills the tank and there is no cushion left. Short cycling burns up the motor.
+- The well is too deep ~ Depth doesn't make it cycle.
+- The water is too hard ~ Hardness doesn't make it cycle.
+- The meter is too small ~ It doesn't control the pump.
+
+? Small systems | NM 89 | S
+What does a pressure switch marked 40/60 do?
+= It starts the pump at 40 psi and stops it at 60 psi ~ The 20 psi between them keeps the pump from cycling.
+- It keeps the pressure at 100 psi ~ The numbers aren't added.
+- It runs the pump for at least 40 and at most 60 minutes ~ It reacts to pressure, not time.
+- It opens a valve at 60°F ~ It doesn't measure temperature.
+
+? Small systems | GENERAL | S
+A small system has only one well. What is its greatest weakness?
+= One failure leaves everybody without water ~ A second source, storage, or an agreement with a neighbor lowers the risk.
+- The water is always unsafe ~ One well can give very good water.
+- It costs more than two wells ~ It usually costs less.
+- It can't be metered ~ One well is easy to meter.
+
+? Small systems | PADC1 75 | S
+What is a sanitary survey?
+= A review of the whole system by the state ~ It goes from source to tap: treatment, storage, pipes, pumps, records and the operator.
+- A poll of the customers about taste and service ~ It isn't a questionnaire.
+- A test of the sewer system ~ It is about drinking water.
+- A map of the property lines ~ A land survey gives that.
+
+? Small systems | GENERAL | S
+How much water do 45 homes need on an average day, at 2.5 people per home and 100 gallons each?
+= 11,250 gallons ~ 45 × 2.5 × 100.
+- 4,500 gallons ~ That counts one person per home.
+- 112,500 gallons ~ That is ten times too much.
+- 250 gallons ~ That is one home.
+
+? Small systems | GENERAL | S
+Why does a small system need a map of its valves and lines?
+= So that anybody can shut off a break quickly ~ Many small systems depend on one person's memory.
+- So that customers can dig on their own ~ They have to call 811 first.
+- So that the meters read correctly ~ A map doesn't affect meters.
+- So that the pipes last longer ~ It doesn't change their life.

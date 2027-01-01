@@ -2,12 +2,20 @@ package io.github.ih8legal.waterprep.study
 
 import kotlinx.serialization.Serializable
 
-/** The four parts of WPI's Water Distribution Class I outline. */
+/** The parts that the exam outlines are divided into. Distribution and treatment share the last one of the first four. */
 enum class Area(val title: String, val file: String) {
     Components("System components", "components"),
     Equipment("Equipment and repair", "equipment"),
     Quality("Water quality", "quality"),
     Safety("Safety and admin", "safety"),
+    Process("Treatment process", "process"),
+    Laboratory("Laboratory", "laboratory"),
+    Machinery("Plant equipment", "machinery"),
+    SourceWater("Source water", "source"),
+    Hazards("Backflow and hazards", "hazards"),
+    Preventers("Backflow preventers", "preventers"),
+    Testing("Testing assemblies", "testing"),
+    Program("Rules and program", "program"),
 }
 
 /** [why] says why this choice is right, or why it is wrong. */
@@ -28,6 +36,8 @@ data class Question(
     val choices: List<Choice>,
     /** Null for general knowledge that no free source was found for. */
     val reference: Reference?,
+    /** The exams that ask this, each with the lowest level that does. */
+    val levels: Map<Kind, Int>,
     /** The state whose own rule this is. It is only asked there. */
     val onlyIn: String? = null,
 ) : Item {
@@ -48,7 +58,10 @@ object QuestionFile {
     private fun block(area: Area, block: String): Question {
         val lines = block.lines().map { it.trim() }
         require(lines.size == 6 && lines[0].startsWith("? ")) { "Not a question:\n$block" }
-        val (topic, source) = lines[0].drop(2).split(" | ").also { require(it.size == 2) { block } }
+        val head = lines[0].drop(2).split(" | ").also { require(it.size in 2..3) { block } }
+        val (topic, source) = head
+        val tags = head.getOrElse(2) { "D1" }.split(" ")
+        val states = tags.filter { it == WASHINGTON }
         val choices =
             lines.drop(2).map { line ->
                 val parts = line.drop(2).split(" ~ ")
@@ -56,7 +69,7 @@ object QuestionFile {
                 Choice(parts[0], parts[1], right = line[0] == '=')
             }
         require(choices.count { it.right } == 1) { "Needs one right answer:\n$block" }
-        return Question(idOf(lines[1]), area, topic, lines[1], choices, Sources.reference(source), Sources.stateOf(source))
+        return Question(idOf(lines[1]), area, topic, lines[1], choices, Sources.reference(source), Kind.levels(tags - states), states.firstOrNull() ?: Sources.stateOf(source))
     }
 
     /** From the wording, so questions can be moved or added without losing anyone's progress. */

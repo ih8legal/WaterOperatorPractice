@@ -4,10 +4,12 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.platform.app.InstrumentationRegistry
 import io.github.ih8legal.waterprep.study.Area
+import io.github.ih8legal.waterprep.study.Cert
 import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Rule
@@ -34,6 +36,9 @@ class PlacesTest {
         app.onNodeWithText("Oregon").performClick()
         app.shoot("s-oregon")
         app.onNodeWithText("Done").performClick()
+        app.shoot("u-exams-oregon")
+        app.onNodeWithText("Distribution Class I").assertIsDisplayed()
+        app.onNodeWithText("Done").performClick()
         app.onNodeWithText("Oregon").assertIsDisplayed()
         app.runOnUiThread { model.openExam() }
         app.waitForIdle()
@@ -47,5 +52,43 @@ class PlacesTest {
         app.onNodeWithText("Done").performClick()
         assertEquals("WA", model.saved.state)
         app.shoot("t-home-state")
+
+        // Another exam has other areas, its own questions and its own mock exam. The one under way is kept.
+        app.onNodeWithText("Change exam").performClick()
+        app.onNodeWithText("WTPO 2, Treatment Class II").performScrollTo().performClick()
+        app.shoot("v-exams-washington")
+        app.onNodeWithText("Done").performClick()
+        assertEquals(Cert.WTPO2, model.saved.cert)
+        app.onNodeWithText("Treatment process").performScrollTo().assertIsDisplayed()
+        app.onNodeWithText("Mock exam, WDM 1").performScrollTo().assertIsDisplayed()
+        app.runOnUiThread { model.startMath() }
+        app.waitForIdle()
+        app.shoot("w-treatment-math")
+        app.runOnUiThread { model.back() }
+
+        app.onNodeWithText("Change exam").performScrollTo().performClick()
+        app.onNodeWithText("CCS, Cross-Connection Specialist").performScrollTo().performClick()
+        app.onNodeWithText("Done").performClick()
+        app.onNodeWithText("Math").assertDoesNotExist()
+        app.shoot("x-home-specialist")
+        app.runOnUiThread {
+            model.openExam()
+            model.dropExam()
+            model.openExam()
+        }
+        app.waitForIdle()
+        assertEquals(60, model.saved.exam!!.questions.size)
+        assertEquals(Cert.CCS, model.saved.exam!!.cert)
+        app.shoot("y-specialist-exam")
+        app.runOnUiThread {
+            for (i in 0 until 60) {
+                model.goInExam(i)
+                model.answerExam(model.saved.exam!!.questions[i].choices.indexOfFirst { it.right == (i % 4 != 0) })
+            }
+            model.finishExam()
+        }
+        app.waitForIdle()
+        app.onNodeWithText("75%").assertIsDisplayed()
+        app.shoot("z-specialist-score")
     }
 }

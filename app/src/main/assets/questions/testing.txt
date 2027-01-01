@@ -1,0 +1,300 @@
+? Test kits | WAC034 | C B WA
+How often must a tester's field test kit be checked for accuracy in Washington?
+= At least once in the 12 months before the test ~ An independent laboratory has to do it.
+- Once every 5 years ~ A gauge can drift a lot in that time.
+- Only after it has been dropped ~ A fall is a good reason for an extra check, but the yearly one is required.
+- Before each workday ~ A quick look is wise, but the laboratory check is yearly.
+
+? Test kits | GENERAL | C B
+What does a differential pressure gauge show?
+= The difference between the pressures in its two hoses ~ The high hose goes on the higher pressure and the low hose on the lower one.
+- The pressure of the supply line ~ A single gauge shows that.
+- The flow through the assembly ~ That takes a meter.
+- The pressure of the supply above that of a perfect vacuum ~ That is absolute pressure.
+
+? Test kits | GENERAL | B
+Why must the air be bled out of the test kit and hoses before a reading?
+= Trapped air squeezes and makes the needle read wrong ~ Water hardly compresses, so a hose full of water passes the pressure on exactly.
+- Air rusts the inside of the gauge and makes its needle stick ~ Rust isn't the reason for bleeding.
+- Air makes the relief valve stick ~ The relief valve is in the assembly, not in the hoses.
+- Air cools the gauge too much ~ Temperature isn't the problem.
+
+? Test kits | GENERAL | B
+How should a differential test kit be stored over the winter?
+= Drained, with its valves open, where it can't freeze ~ Water left inside can freeze and ruin the diaphragm.
+- Full of water, with all of its valves closed tightly ~ Trapped water can freeze and crack the kit.
+- Connected to an assembly ~ That leaves it out in the cold and under pressure.
+- Filled with light oil ~ Oil would contaminate the next drinking water line.
+
+? Test kits | USC 1 | B
+Why must the gauge be held at the right height while testing a double check assembly?
+= Each foot of height changes the reading by 0.43 psi ~ The passing mark is only 1 psid, so a foot or two can turn a pass into a fail.
+- The needle falls off zero when it is tilted ~ Tilt matters little next to the water column in the hose.
+- The hoses would kink ~ Kinks are a handling problem.
+- The assembly would drain too fast ~ Height doesn't change how fast it drains.
+
+? Before the test | BPAT 6 | C B
+What does a tester do before shutting off water to a business?
+= Tell the people in charge and get permission ~ A sudden shutoff can ruin a process, set off a fire alarm or harm patients.
+- Close both shutoffs quickly, to save time ~ Closing fast can cause water hammer and surprises everybody.
+- Remove the assembly's handles ~ The handles are needed for the test.
+- Drain the whole building ~ Only the assembly has to be isolated.
+
+? Before the test | BPAT 5 | C B
+What should a tester write down before touching any valve?
+= The assembly's make, model, size and serial number ~ It proves which assembly was tested and lets the tester check the approved list.
+- The color of the pipe ~ It doesn't identify the assembly.
+- The weather, the time of sunset and the number of bystanders ~ These don't belong on the report.
+- The building's yearly water bill ~ A tester has no use for it.
+
+? Before the test | GENERAL | B
+An assembly is on a fire line. Who has to know before the test starts?
+= The building's owner, the alarm company and the fire department ~ Closing the valve puts the sprinklers out of service and may set off the alarm.
+- Only the water utility's billing office, so it can adjust the bill ~ Billing isn't affected.
+- Nobody, if the test takes under an hour ~ A fire can start in that hour.
+- The manufacturer ~ The manufacturer plays no part in a routine test.
+
+? Before the test | EPAX 31 | C B
+Why are the test cocks opened briefly before the hoses go on?
+= To flush out dirt that could foul the gauge ~ Grit in the gauge or hoses gives false readings.
+- To lower the pressure in the main ~ A test cock lets out too little water for that.
+- To find out if the water is warm ~ Temperature isn't part of the test.
+- To empty the customer's plumbing ~ The plumbing stays full.
+
+? Before the test | USC 1 | B
+Why does the current USC procedure for an RPBA open test cock 4 first?
+= To keep water moving forward so the relief valve doesn't dump ~ Flow through the assembly keeps the zone's pressure below the supply's.
+- To drain the customer's building ~ A test cock is far too small for that.
+- To bleed the air out of the relief valve before the gauge is connected ~ The relief valve isn't bled through test cock 4.
+- To check that the water is clear ~ Flushing clears dirt, but the order is about the relief valve.
+
+? Test cocks | EPAX 32 | C B
+Where is test cock 1 on a double check or reduced pressure assembly?
+= On the supply side of the assembly ~ It is at or before the first shutoff valve. The numbers run in the direction of flow, from 1 to 4.
+- Between the two check valves ~ That is test cock 3.
+- After the second check valve ~ That is test cock 4.
+- On the relief valve's outlet ~ The relief valve has no numbered test cock.
+
+? Test cocks | EPAX 33 | C B
+Which test cock sits between the two checks of an RPBA?
+= Test cock 3 ~ It reads the pressure in the reduced pressure zone.
+- Test cock 1 ~ It is on the supply side of the first shutoff.
+- Test cock 2 ~ It is between the first shutoff and the first check.
+- Test cock 4 ~ It is after the second check.
+
+? Passing marks | EPAX 32 | C B
+At what reading must the relief valve of an RPBA start to open?
+= At 2.0 psid or more ~ It has to open while the zone is still at least 2 psi below the supply.
+- At exactly 0 psid ~ By then the supply has no advantage left and backflow could begin.
+- At 1.0 psid or less ~ That is too late. 1.0 is the mark for double checks.
+- At 14.7 psid ~ That is the pressure of the atmosphere, not a test mark.
+
+? Passing marks | USC 1 | C B
+What does the current USC procedure ask of the first check valve in an RPBA?
+= At least 5.0 psid, and above the relief valve's opening point ~ That leaves room, so normal pressure changes don't make the relief valve spit.
+- At least 1.0 psid ~ That is enough for a double check, but not here.
+- Exactly 2.0 psid ~ That is the least for the relief valve.
+- Any reading, as long as it is steady and above the supply pressure ~ A steady but low reading still fails.
+
+? Passing marks | USC 1 | B
+The older USC procedure compared the first check with the relief valve. What did it ask for?
+= 3.0 psid more than the relief valve's opening point ~ The 10th edition replaced this with a fixed minimum of 5.0 psid.
+- 3.0 psid less than the relief valve's opening point ~ Then the relief valve would be open all the time.
+- The same reading as the relief valve ~ With no gap between them, the relief valve would drip constantly.
+- Twice the supply pressure ~ A check valve holds only a few psi.
+
+? Passing marks | EPAX 33 | C B
+What is the least that each check of a double check valve assembly must hold?
+= 1.0 psid in the direction of flow ~ Less than that means the check is dirty, worn or has a weak spring.
+- 0.1 psid in the direction of flow ~ That is too weak to be sure of a seal.
+- 5.0 psid in the direction of flow ~ That is the mark for the first check of an RPBA.
+- 15 psid against the flow ~ The checks are tested in the direction of flow.
+
+? Passing marks | GENERAL | C B
+What must a pressure vacuum breaker's air inlet do to pass?
+= Start to open at 1.0 psid or more ~ The reading shows that air enters before the line's pressure drops to that of the air outside.
+- Stay closed until there is a full vacuum ~ That would be far too late to break the siphon.
+- Open at 20 psid or more ~ Then it would be open in normal use.
+- Open at the same moment as the check ~ They do different jobs and are tested apart.
+
+? Passing marks | GENERAL | C B
+What must the check valve in a pressure vacuum breaker hold?
+= At least 1.0 psid ~ The air inlet has the same mark.
+- At least 2.0 psid ~ 2.0 is for the relief valve of an RPBA.
+- At least 5.0 psid ~ 5.0 is for the first check of an RPBA.
+- Any amount above zero ~ A weak check can be held open by dirt.
+
+? Reading results | EPAX 33 | C B
+In the backpressure test of an RPBA's second check, the gauge falls and water comes from the relief valve. What does that mean?
+= The second check leaks ~ High-pressure water fed in behind it is getting through into the zone.
+- The relief valve opens too early ~ It opened because the zone filled up, which is its job.
+- The first shutoff leaks ~ That would show on other readings.
+- The assembly passes ~ A tight second check keeps the gauge steady and the relief dry.
+
+? Reading results | EPAX 31 | C B
+You close the second shutoff on an RPBA and water pours steadily from the relief valve. What is the likely cause?
+= Dirt is holding the first check open ~ Supply water leaks into the zone and raises its pressure, so the relief valve has to open.
+- The supply pressure is too low ~ Low pressure by itself doesn't make the relief run steadily.
+- The test kit isn't calibrated ~ The kit isn't even connected yet.
+- The second shutoff is closed too tightly ~ A tight shutoff is what you want.
+
+? Reading results | GENERAL | B
+An RPBA's relief valve drips while nobody uses water, and stops as soon as a tap is opened. Which part is suspect?
+= The first check valve ~ Flow makes its pressure drop again, which lets the relief valve close. At rest, the leak fills the zone.
+- The relief valve's own seat ~ A bad seat would leak with the tap open too.
+- The second shutoff valve ~ It doesn't control the pressure in the zone.
+- The fourth test cock ~ A leak there would drip at the test cock.
+
+? Reading results | GENERAL | B
+An RPBA's relief valve keeps running whether water is used or not. What is the best first suspect?
+= Dirt or damage in the relief valve itself ~ If flow doesn't stop the discharge, the relief valve probably can't close.
+- A closed first shutoff ~ Then no water could reach the assembly.
+- A gauge that reads high ~ A gauge can't make the relief valve run.
+- Too much demand in the building while the test is done ~ Demand lowers the zone's pressure and helps the relief stay closed.
+
+? Reading results | GENERAL | C B
+An RPBA spits a little water now and then, but passes every test. What is the usual reason?
+= The supply pressure jumps up and down ~ A sudden dip in the supply shrinks the difference for a moment, and the relief valve reacts.
+- The second check is missing ~ Then it couldn't pass.
+- The relief valve is stuck shut ~ Then it couldn't spit.
+- The air gap below it is too large ~ The air gap has no influence on the valve.
+
+? Reading results | GENERAL | B
+Both checks of a DCVA read 0.4 psid. What should the report say?
+= It failed, because each check needs 1.0 psid ~ It has to be cleaned or repaired and tested again.
+- It passed, because both read the same ~ Matching readings don't help if they are too low.
+- It passed, because the readings add up to 0.8 ~ The checks are judged one by one.
+- It can't be judged without the supply pressure ~ The mark doesn't depend on the supply pressure.
+
+? Reading results | GENERAL | B
+An RPBA reads: relief valve opened at 1.4 psid, first check 6.2 psid, second check tight. What is the result?
+= Fail, because the relief valve opened too late ~ It has to open at 2.0 psid or more.
+- Pass, because both checks are good ~ The relief valve has to pass as well.
+- Fail, because the first check is too high ~ 6.2 is above the 5.0 that it needs.
+- Pass, because 1.4 is above 1.0 ~ 1.0 is the mark for double checks and vacuum breakers.
+
+? Reading results | GENERAL | B
+An RPBA reads: relief valve opened at 2.6 psid, first check 7.0 psid, second check tight. What is the result?
+= Pass ~ The relief is at 2.0 or more, the first check at 5.0 or more and above the relief, and the second check holds.
+- Fail, because the relief valve opened too early ~ 2.6 is above the minimum of 2.0, which is fine.
+- Fail, because the first check should read 1.0 ~ 1.0 is a minimum for double checks.
+- It needs a second test to be sure ~ One good test is enough for a pass.
+
+? Reading results | GENERAL | B
+During a test the gauge won't hold steady, and a little water keeps leaving the last open test cock. What is likely wrong?
+= A shutoff valve is leaking ~ Water sneaks past it, so the assembly isn't really isolated.
+- The assembly is the wrong size ~ Size doesn't cause an unsteady reading.
+- The check valves are too strong ~ Strong springs give a high and steady reading.
+- The hoses are too short ~ Length doesn't make the reading drift.
+
+? Reading results | USC 1 | B
+What is the bleed-off valve at test cock 1 of a vacuum breaker for?
+= To carry off water that leaks past the first shutoff ~ Without it, the leak would keep the body under pressure and spoil the reading.
+- To add water when the body runs dry ~ It lets water out, not in.
+- To drain the test kit after the job ~ The kit has its own valves for that.
+- To raise the pressure above the air inlet before the reading ~ The test needs the pressure to fall.
+
+? Reading results | USC 1 | B
+After the air inlet of a PVBA begins to open, what else does the current USC procedure check?
+= That it opens all the way ~ A partly stuck inlet lets in too little air to break a strong siphon.
+- That it closes within 5 seconds ~ There is no closing time to check.
+- That it makes a loud pop ~ Many open quietly.
+- That it opens again at the same reading ~ A second opening isn't part of the test.
+
+? Test order | USC 2 | B
+What did the 10th edition change about testing a spill-resistant vacuum breaker?
+= The check valve is now read before the air inlet ~ It makes the procedure simpler.
+- The air inlet is no longer tested ~ It is still tested, second.
+- It now takes a gauge on the sprinkler heads ~ The readings come from the assembly itself.
+- It must be taken to a shop ~ It is still tested in place.
+
+? Test order | USC 1 | B
+What does the first part of the USC test on an RPBA find out?
+= At what point the relief valve opens ~ Next come the second check against backpressure, and then the first check.
+- How much water the assembly can carry ~ Flow isn't part of a field test.
+- Whether the meter reads correctly ~ Meters are tested separately.
+- How fast the shutoff valves close ~ They have to be tight, but nobody times them.
+
+? After the test | GENERAL | C B
+In what order should the shutoff valves be opened after a test?
+= The supply side first and slowly, then the customer side ~ Filling slowly avoids water hammer and lets the assembly come up to pressure.
+- The customer side first and quickly ~ That could drop the pressure in the assembly and let water back.
+- Both at once, as fast as possible ~ A surge can damage the checks and the plumbing.
+- Neither, until the report has been mailed to the purveyor ~ The customer needs water right away.
+
+? After the test | WAC034 | C B WA
+Who gets the completed test report in Washington?
+= The assembly's owner and the purveyor ~ The rule names both. The purveyor's CCS then reviews it.
+- Only the state health department ~ The department gets yearly summaries, not each report.
+- Only the manufacturer ~ The manufacturer has no part in it.
+- Only the tester, who keeps it on file ~ The owner and purveyor both need a copy.
+
+? After the test | WAC036 | C B
+An assembly failed, was repaired on the spot, and then passed. What goes on the report?
+= The readings from both tests, and what was repaired ~ The first readings show what was wrong, and how long protection may have been missing.
+- Only the final readings, as the assembly passed in the end ~ That hides the failure from the purveyor.
+- Only a note that it works now ~ Real readings are required.
+- Nothing until next year's test ~ A repair always calls for a test and a report.
+
+? After the test | CCR 15 | C B
+When does an assembly need a test besides the yearly one?
+= After it is installed, repaired or moved ~ After a backflow incident as well. Each of these can change whether it works.
+- Each time the customer pays a bill ~ Billing has nothing to do with it.
+- After every power outage ~ An assembly needs no power.
+- Whenever the meter is read ~ Reading a meter doesn't affect the assembly.
+
+? After the test | CCR 15 | C
+An RPBA at a metal plating shop has failed two years in a row. What may the purveyor do?
+= Require tests more often than once a year ~ The rule allows this for high hazards and for assemblies that keep failing.
+- Accept it, because it was repaired each time ~ Repeated failures are a reason to look more closely.
+- Replace it with an atmospheric vacuum breaker ~ That gives far less protection.
+- Stop the tests, as they always end in failure ~ Annual tests are the minimum.
+
+? Repair | GENERAL | B
+What is the most common reason that a check valve fails its test?
+= Dirt or a pebble on the seat ~ Cleaning often fixes it, so look there before you order parts.
+- A cracked body ~ Cracks are rare and mostly come from freezing.
+- A missing serial number ~ That is a paperwork problem.
+- A wrong color of paint ~ Paint doesn't affect a check.
+
+? Repair | GENERAL | B
+Which parts may be used to repair an approved assembly?
+= The manufacturer's own parts for that model ~ Other parts could change how it works, and then it is no longer what was approved.
+- Any parts of the same size ~ Size alone doesn't make a part right.
+- Parts from an assembly of another brand ~ Seats, springs and discs differ.
+- Homemade gaskets, if they seal ~ A homemade part isn't approved for drinking water or for the assembly.
+
+? Repair | OSHA-147 | B
+Before opening a large assembly for repair, what has to be done about its shutoff valves?
+= Close and lock them, then release the pressure ~ A spring and trapped pressure can throw a cover with great force.
+- Open both, so the pressure is equal ~ Equal pressure is still pressure, and the cover would fly off.
+- Close only the customer's side ~ The supply would still be live.
+- Loosen the cover bolts first ~ Loosening under pressure is how people get hurt.
+
+? Tester's duties | WAC034 | C B WA
+What may only a certified backflow assembly tester do for the purveyor in Washington?
+= Field-test the assemblies that protect the public system ~ A CCS may inspect an installation, but the test itself takes a BAT.
+- Read the water meter next to the assembly and record its number ~ Anybody may read a meter.
+- Decide which hazards exist on a property ~ That is for the CCS.
+- Shut off service for unpaid bills ~ That is for the utility.
+
+? Tester's duties | CCR 15 | C B WA
+Who may inspect an air gap that is used instead of an assembly in Washington?
+= Either a BAT or a CCS ~ There is nothing to test with a gauge, so either may measure and check it.
+- Only the plumbing inspector ~ The purveyor relies on its own certified people.
+- Only the property owner ~ The owner isn't certified to judge it.
+- Nobody, because an air gap can't fail ~ It can be altered, for example by a longer pipe or a hose.
+
+? Tester's duties | BPAT 5 | C B
+An assembly is in a deep vault with a ladder. What comes first?
+= Treating it as a confined space and testing the air ~ Vaults can lack oxygen or hold gas, and testers have died in them.
+- Going down quickly, to look for leaks ~ A quick look can be enough to pass out.
+- Pumping out the water with a gasoline pump inside ~ Its exhaust would fill the vault with carbon monoxide.
+- Lowering the test kit on its hoses ~ The kit can wait until the space is safe.
+
+? Tester's duties | CCG 125 | C
+A CCS notices that one tester's reports show the same readings at every address. What should follow?
+= A review, and a report to the certification program if needed ~ Checking testers' work is part of the purveyor's quality program.
+- Nothing, if all of the assemblies passed and the customers are happy ~ Identical readings are a sign that tests may not have been done.
+- A higher fee for the customers ~ The customers aren't at fault.
+- A change to atmospheric vacuum breakers ~ That solves nothing and lowers the protection.

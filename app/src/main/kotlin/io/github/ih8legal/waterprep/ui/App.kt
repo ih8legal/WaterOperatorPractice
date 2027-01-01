@@ -18,5 +18,6 @@ fun App(model: StudyModel) {
         Screen.Links -> LinksScreen(model)
         Screen.About -> AboutScreen(model)
         Screen.Places -> PlacesScreen(model)
+        Screen.Certs -> CertsScreen(model)
     }
 }

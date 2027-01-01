@@ -16,7 +16,7 @@ fun AboutScreen(model: StudyModel) {
     Page("About", model::back) {
         Title("Where the questions come from")
         Text(
-            "The questions were written for this app with the help of AI. They follow the topics of the public exam outline. " +
+            "The questions were written for this app with the help of AI. They follow the topics of the public exam outlines. " +
                 "None are real exam questions, and none were copied from other practice tests or books.",
         )
         val sourced = model.questions.count { it.reference != null }
@@ -26,8 +26,14 @@ fun AboutScreen(model: StudyModel) {
                 "If something looks wrong, flag it and trust your textbook, your instructor or the rule itself.",
         )
 
+        Title("How the mock exams are split")
+        Text(
+            "The distribution, treatment and very small system exams follow the outlines that Water Professionals International publishes. " +
+                "For the cross-connection specialist and the backflow tester, no split was found. Theirs is a guess, and it's shorter than the real exam.",
+        )
+
         Title("Free manuals")
-        Text("Public agencies publish these. Answers were compared with them in December 2026, and they are good books to study from.")
+        Text("Public agencies publish these. Answers were compared with them by January 2027, and they are good books to study from.")
         SourceList(Sources.manuals.values)
 
         Title("Rules and official pages")

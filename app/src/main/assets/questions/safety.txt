@@ -61,133 +61,133 @@ What should you do if a coworker is buried in a trench collapse?
 - Dig fast with the backhoe ~ The bucket can kill the person.
 - Go to the shop for help ~ Call at once.
 
-? Confined space | OSHA-146
+? Confined space | OSHA-146 | D1 T1
 What makes a space a confined space?
 = Big enough to enter, hard to get in or out of, and not meant for steady occupancy ~ All three apply.
 - Any room without windows ~ Windows aren't in the definition.
 - Any space below ground ~ Depth isn't in the definition.
 - Any room or vault with a low ceiling, whatever its size or use, that people sometimes enter ~ Height alone doesn't decide it.
 
-? Confined space | OSHA-146
+? Confined space | OSHA-146 | D1 T1
 What makes a confined space "permit-required"?
 = A serious hazard, such as bad air or engulfment ~ A written permit must then control entry.
 - A floor area larger than about 100 square feet ~ Size isn't the test.
 - Being owned by a city ~ Ownership doesn't matter.
 - Being entered once a year ~ Frequency isn't the test.
 
-? Confined space | OSHA-146
+? Confined space | OSHA-146 | D1 T1
 In what order should confined space air be tested?
 = Oxygen, then flammable gas, then toxic gas ~ Combustible meters need enough oxygen to read properly.
 - Toxic gas, then oxygen, then flammable gas ~ Oxygen comes first.
 - Flammable gas, then toxic gas, then oxygen ~ Without oxygen data, that reading can be wrong.
 - The order doesn't matter ~ The order affects accuracy and safety.
 
-? Confined space | OSHA-146
+? Confined space | OSHA-146 | D1 T1
 What is the acceptable range of oxygen in a confined space?
 = 19.5 to 23.5 percent ~ Below is too little to breathe safely; above is a fire hazard.
 - 10 to 15 percent ~ This can make you collapse.
 - 16 to 18 percent ~ This is still oxygen-deficient.
 - 25 to 30 percent ~ This makes materials burn fiercely.
 
-? Confined space | OSHA-146
+? Confined space | OSHA-146 | D1 T1
 What flammable gas reading makes a confined space hazardous?
 = More than 10 percent of the lower explosive limit ~ This leaves a wide safety margin.
 - More than 50 percent of the lower explosive limit ~ You should be out long before this.
 - More than 90 percent of the lower explosive limit ~ This is close to exploding.
 - Only 100 percent of the lower explosive limit ~ This can explode.
 
-? Confined space | OSHA-146
+? Confined space | OSHA-146 | D1 T1
 What is the attendant's job during a permit-required entry?
 = Stay outside, watch the entrants and call for rescue ~ The attendant never goes in to rescue.
 - Go in and pull people out if someone gets into trouble ~ Many victims are would-be rescuers.
 - Leave to get supplies ~ The attendant must stay at the entry.
 - Do the work inside ~ That is the entrant's role.
 
-? Confined space | OSHA-H2S
+? Confined space | OSHA-H2S | D1 T1
 Which gas is heavier than air, smells of rotten eggs and can deaden your sense of smell?
 = Hydrogen sulfide ~ You can't rely on your nose to warn you.
 - Methane ~ It is lighter than air and has no smell by itself.
 - Carbon monoxide ~ It has no smell.
 - Oxygen ~ It has no smell and is needed to breathe.
 
-? Confined space | AK3 14
+? Confined space | AK3 14 | D1 T1
 Which gas from engine exhaust is odorless and can kill in a vault or trench?
 = Carbon monoxide ~ Keep engines away and test the air.
 - Hydrogen sulfide ~ This has a rotten-egg smell and comes from decay.
 - Chlorine ~ This has a strong smell.
 - Ozone ~ This has a sharp smell.
 
-? Lockout/tagout | OSHA-147
+? Lockout/tagout | OSHA-147 | D1 T1
 What is lockout/tagout for?
 = Keeping equipment from starting or releasing energy during work ~ It covers electric, hydraulic, pressure and stored energy.
 - Keeping customers from using water while a main is shut off ~ That is shutting off a service.
 - Marking buried pipe ~ That is utility locating.
 - Tracking tools in the shop ~ That is inventory.
 
-? Lockout/tagout | OSHA-147
+? Lockout/tagout | OSHA-147 | D1 T1
 Who may remove a lockout lock?
 = The person who put it on ~ Each worker's lock protects that worker.
 - Any supervisor walking by ~ Only a strict written procedure allows any exception.
 - The next shift's operator ~ They must use their own lock.
 - Anyone with bolt cutters ~ This could kill someone.
 
-? Lockout/tagout | OSHA-147
+? Lockout/tagout | OSHA-147 | D1 T1
 After locking out a pump, what must you do before working on it?
 = Try to start it to prove that it's dead ~ Then return the switch to off.
 - Start work right away to save time in the outage ~ The wrong breaker may be locked.
 - Remove the tag ~ The tag must stay on.
 - Wait 24 hours ~ Time doesn't prove anything.
 
-? Chemical safety | OSHA-HAZ
+? Chemical safety | OSHA-HAZ | D1 T1
 What does a Safety Data Sheet tell you?
 = A chemical's hazards, protection, first aid and spill steps ~ It has 16 standard sections.
 - The price and supplier only ~ It is a safety document.
 - The daily chemical use ~ That is in the operating log.
 - The quality of the water delivered to customers last year ~ That is in the consumer report.
 
-? Chemical safety | NM 41
+? Chemical safety | NM 41 | D1 T1
 Where does leaking chlorine gas collect?
 = Near the floor ~ It is about 2.5 times heavier than air.
 - Near the ceiling ~ That would be a lighter gas such as ammonia.
 - Evenly through the room ~ It settles low first.
 - Only inside the cylinder ~ A leak spreads.
 
-? Chemical safety | NM 49
+? Chemical safety | NM 49 | D1 T1
 What is used to find a small chlorine gas leak?
 = Ammonia vapor from a swab or squeeze bottle ~ It makes white smoke at the leak.
 - A lit match ~ Never use flame around chemicals.
 - Soapy water sprayed on the cylinder valve ~ Water plus chlorine makes acid that worsens the leak.
 - Your nose up close ~ Chlorine harms the lungs at low levels.
 
-? Chemical safety | NM 43
+? Chemical safety | NM 43 | D1 T1
 What breathing protection is needed to enter a room with a chlorine gas leak?
 = Self-contained breathing apparatus ~ It supplies its own clean air.
 - A dust mask ~ It doesn't stop gas.
 - A wet cloth ~ It gives no real protection.
 - An air-purifying cartridge respirator ~ It isn't safe for unknown or high levels.
 
-? Chemical safety | UIUC
+? Chemical safety | UIUC | D1 T1
 What can happen if chlorine bleach is mixed with acid?
 = Toxic chlorine gas is released ~ Store and feed them apart.
 - Nothing ~ It is a dangerous reaction.
 - The bleach gets safer ~ It gets far more dangerous.
 - Oxygen is used up ~ Gas release is the hazard.
 
-? Chemical safety | AKG 169
+? Chemical safety | AKG 169 | D1 T1
 Why must calcium hypochlorite be kept away from oil, grease and organic material?
 = It can cause a fire ~ It is a strong oxidizer.
 - It turns to stone ~ This isn't the hazard.
 - It loses its color ~ This isn't the hazard.
 - It freezes ~ This isn't the hazard.
 
-? Chemical safety | DOE
+? Chemical safety | DOE | D1 T1
 When diluting a strong acid, what is the safe order?
 = Add acid to water ~ The water absorbs the heat.
 - Add water to acid ~ It can boil and splash acid.
 - Pour both in together ~ Heat can't be controlled.
 - The order doesn't matter ~ It matters a great deal.
 
-? Chemical safety | DOE
+? Chemical safety | DOE | D1 T1
 What should you do first if a chemical splashes in your eyes?
 = Rinse at an eyewash for at least 15 minutes ~ Then get medical help.
 - Rub them ~ This adds injury.
@@ -222,126 +222,126 @@ Which parts of a work zone come in this order: advance warning, transition, acti
 - Taper area ~ This is in the transition area.
 - Detour area ~ This isn't one of the four parts.
 
-? General safety | PADC2 65
+? General safety | PADC2 65 | D1 T1
 Which fire extinguisher is right for an electrical fire?
 = Class C rated ~ Its agent does not conduct electricity.
 - Class A only ~ This is for wood and paper, often with water.
 - Class D ~ This is for burning metals.
 - Class K ~ This is for cooking oils.
 
-? General safety | OSHA
+? General safety | OSHA | D1 T1
 At what average noise level over 8 hours must an employer start a hearing program?
 = 85 decibels ~ Protection becomes mandatory at higher levels.
 - 40 decibels ~ That is a quiet room.
 - 60 decibels ~ That is normal talking.
 - 140 decibels ~ That is a pain-level noise.
 
-? General safety | PADC2 69
+? General safety | PADC2 69 | D1 T1
 What is the right way to lift a heavy object?
 = Bend the knees, keep it close and use your legs ~ Get help or a hoist for very heavy items.
 - Bend at the waist and twist as you lift the load ~ This injures the back.
 - Hold it at arm's length ~ This multiplies the load on the back.
 - Jerk it up quickly ~ This strains muscles.
 
-? General safety | OSHA
+? General safety | OSHA | D1 T1
 At what angle should an extension ladder be set?
 = 1 foot out for each 4 feet up ~ This is the 4-to-1 rule.
 - 4 feet out for each 1 foot up ~ This would slide out.
 - Straight up and down ~ This would tip backward.
 - 1 foot out for each foot up ~ This is too flat.
 
-? Security | GENERAL
+? Security | GENERAL | D1 T1
 You find a cut lock and an open hatch on a storage tank. What should you do first?
 = Call police and your supervisor, and don't disturb the scene ~ Isolate the tank if it can be done safely.
 - Replace the lock and leave ~ The water may be contaminated.
 - Climb in to look ~ This is unsafe and spoils evidence.
 - Drain the tank to the street, then refill it from the main ~ Evidence is lost and it may be hazardous.
 
-? Security | IN 104
+? Security | IN 104 | D1 T1
 What is a vulnerability assessment?
 = A review of where a system could be harmed and how to lower the risk ~ It covers physical, cyber and natural threats.
 - A test of each operator's health and ability to do heavy work alone ~ This is about the system.
 - A list of unpaid bills ~ This is a finance matter.
 - A measure of water hardness ~ This is water quality.
 
-? Security | AWIA
+? Security | AWIA | D1 T1
 Which federal law requires larger water systems to do risk assessments and emergency plans?
 = America's Water Infrastructure Act of 2018 ~ It applies to community systems serving more than 3,300 people.
 - Clean Air Act ~ This is about air pollution.
 - National Electrical Code ~ This is a wiring code.
 - Fair Labor Standards Act ~ This is about pay and hours.
 
-? Security | IN 105
+? Security | IN 105 | D1 T1
 Which step best protects a SCADA system from hackers?
 = Strong unique passwords and limited remote access ~ Extra sign-in steps and updates help too.
 - One password shared by everyone ~ It can't be controlled or traced.
 - Leaving default passwords in place ~ Attackers know these.
 - Posting login details in the control room for all ~ Anyone could use them.
 
-? Emergency planning | IN 106
+? Emergency planning | IN 106 | D1 T1
 What is an emergency response plan?
 = Written steps, roles and contacts for emergencies ~ It must be practiced and kept current.
 - The yearly budget ~ This is a finance document.
 - A list of new customers and their account numbers ~ This isn't an emergency tool.
 - A map for meter readers ~ This is for routine work.
 
-? Emergency planning | EPABOIL
+? Emergency planning | EPABOIL | D1 T1
 What should customers do under a boil water advisory?
 = Bring water to a rolling boil for 1 minute before drinking ~ At high altitude, boil for 3 minutes.
 - Heat water until it is warm ~ This doesn't kill germs.
 - Run the water through a clean coffee filter before drinking ~ This doesn't remove germs.
 - Let it stand overnight ~ This doesn't kill germs.
 
-? Emergency planning | GENERAL
+? Emergency planning | GENERAL | D1 T1
 When is a "do not use" notice better than a boil notice?
 = When chemical contamination is suspected ~ Boiling can concentrate chemicals or put them in the air.
 - When coliform bacteria are found ~ Boiling works for these.
 - When pressure falls slightly ~ This alone doesn't call for it.
 - When a tank is being painted outside ~ This doesn't affect the water.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 Which federal law sets drinking water standards for public systems?
 = Safe Drinking Water Act ~ Congress passed it in 1974.
 - Clean Water Act ~ This controls discharges to rivers and lakes.
 - Clean Air Act ~ This is about air.
 - Endangered Species Act ~ This is about wildlife.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 What does MCL stand for?
 = Maximum contaminant level ~ It is the highest amount legally allowed in drinking water.
 - Minimum chlorine level ~ Minimum residuals are separate rules.
 - Main control line ~ This isn't a term in the rules.
 - Monthly compliance list ~ This isn't a term in the rules.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 What is the difference between primary and secondary drinking water standards?
 = Primary protects health; secondary covers taste, odor and looks ~ Federal secondary standards are not enforceable.
 - Primary covers taste, odor and looks; secondary protects health ~ This is backward.
 - Primary is for cities; secondary is for towns ~ Size isn't the difference.
 - Primary is for wells; secondary is for rivers ~ Source isn't the difference.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 What is a public water system under federal rules?
 = One with 15 or more connections, or serving 25 or more people, for at least 60 days a year ~ It can be privately owned.
 - Only one that draws from a river or lake ~ Well systems count too.
 - Only one that is owned by a city or county and serves more than 3,300 people all year round ~ Ownership does not matter, and 3,300 is a cutoff in other rules.
 - Any private household well ~ One home isn't a public system.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 How soon must a Tier 1 public notice go out?
 = Within 24 hours ~ It covers immediate health risks such as E. coli.
 - Within 30 days ~ That is Tier 2.
 - Within 1 year ~ That is Tier 3.
 - Within 90 days ~ This isn't one of the tiers.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 How soon must a Tier 2 public notice go out?
 = Within 30 days ~ It covers violations that aren't an immediate danger.
 - Within 24 hours ~ That is Tier 1.
 - Within 1 year ~ That is Tier 3.
 - Within 7 years ~ This isn't a notice deadline.
 
-? Regulations | SDWA
+? Regulations | SDWA | D1 T1
 What is a Consumer Confidence Report?
 = A water quality report that community systems send to customers ~ It lists what was found and any violations.
 - A loan application ~ This isn't financial.
@@ -390,28 +390,28 @@ Water is discharging steadily from the relief valve of a reduced pressure backfl
 - The relief port should be plugged ~ This removes the protection.
 - The customer is using too much water ~ Use doesn't open the relief.
 
-? Records | IN 46
+? Records | IN 46 | D1 T1
 Why should operators keep daily operating records?
 = To prove compliance and spot changes early ~ Good trends reveal problems before they fail.
 - To fill time ~ Records have legal and practical value.
 - To take the place of regular maintenance work ~ Records support maintenance.
 - To avoid sampling ~ Sampling is still required.
 
-? Records | GENERAL
+? Records | GENERAL | D1 T1
 How should you fix a mistake in a written log?
 = Draw one line through it, correct it and initial it ~ The original must stay readable.
 - Cover it with correction fluid and write over it ~ This hides the original.
 - Tear out the page ~ This destroys a legal record.
 - Leave it and tell nobody ~ Wrong data can mislead others.
 
-? Records | PA10 45
+? Records | PA10 45 | D1 T1
 What is a standard operating procedure?
 = Written steps for doing a task the same safe way each time ~ It helps with training and consistency.
 - A verbal tip from a coworker ~ It must be written to be reliable.
 - A yearly budget ~ This is a finance document.
 - A manufacturer's advertisement for a new piece of equipment ~ This isn't a procedure.
 
-? Asset management | GENERAL
+? Asset management | GENERAL | D1 T1
 What is the aim of asset management?
 = Keeping service reliable at the lowest long-term cost ~ It ranks assets by condition and by what failure would mean.
 - Replacing only the equipment that looks the oldest ~ Age alone is a poor guide.
@@ -432,28 +432,28 @@ What is an apparent loss?
 - Water lost from a tank overflow ~ That is a real loss.
 - Water lost to evaporation inside a closed pipe ~ Closed pipes don't lose water this way.
 
-? Public relations | GENERAL
+? Public relations | GENERAL | D1 T1
 A customer calls, upset about dirty water. What should you do first?
 = Listen, get the details and record them ~ Then explain what will happen and follow up.
 - Tell them the water is fine ~ You don't know that yet.
 - Transfer the call until they give up ~ You could miss a real problem.
 - Blame their plumbing ~ You need facts first.
 
-? Public relations | GENERAL
+? Public relations | GENERAL | D1 T1
 What should you do when a reporter asks about a contamination event?
 = Send them to the utility's spokesperson ~ One accurate voice prevents confusion.
 - Guess at the cause ~ Wrong information harms trust.
 - Deny that anything happened ~ This is dishonest and can be unsafe.
 - Share customers' names ~ This breaches privacy.
 
-? Public relations | GENERAL
+? Public relations | GENERAL | D1 T1
 What should happen before a planned water shutoff?
 = Tell affected customers when and for how long ~ Give special notice to hospitals and dialysis patients.
 - Nothing, if it is under a day ~ People still need to prepare.
 - Tell only the people who call ~ Everyone affected needs notice.
 - Shut the water off first and explain it later ~ This can harm people who rely on water.
 
-? Chemical safety | WI 104
+? Chemical safety | WI 104 | D1 T1
 Where should the exhaust fan in a chlorine gas room draw its air from?
 = Near the floor ~ Chlorine is heavier than air and settles there.
 - Near the ceiling ~ Chlorine would stay in the room below.
@@ -466,3 +466,472 @@ How often should a testable backflow assembly usually be tested?
 - Every 10 years ~ Worn parts would go unnoticed for years.
 - Only after it has failed ~ A failed assembly gives no warning.
 - Every day by the customer ~ Testing takes a certified tester and a gauge.
+
+? Excavation | PADC2 58 | D2
+A trench is 7 feet deep in sandy soil, and the crew has no trench box. What is allowed under OSHA?
+= Sloping the sides back at 1½ to 1 or flatter ~ For loose soil that means about 10½ feet on each side.
+- Working fast and staying near the ladder ~ Cave-ins take seconds.
+- Sloping the sides at ½ to 1 ~ That is for the firmest soil only.
+- Wetting the sand so it sticks ~ Water makes it less stable.
+
+? Confined space | GENERAL | D2
+The gas meter reads 20.9% oxygen, 0% LEL and 18 ppm hydrogen sulfide. May the crew enter the vault?
+= Not yet, as the hydrogen sulfide is too high ~ Ventilate and test again. Many programs set the limit at 10 ppm.
+- Yes, as the oxygen and the flammable gas are normal ~ All gases have to be safe.
+- Yes, with a dust mask ~ It doesn't stop gas.
+- Yes, if they hurry ~ Time doesn't make it safe.
+
+? Traffic | GENERAL | D2
+What decides how long the taper of cones has to be?
+= The speed of the traffic and the width of the closed lane ~ For 45 mph and more, the usual formula is width times speed.
+- The number of workers ~ It isn't in the formula.
+- The color of the cones and the time of day they are set out ~ They are orange in any case.
+- The depth of the hole ~ It isn't in the formula.
+
+? Water loss | PA8 32 | D2
+In a yearly water audit, what are real losses?
+= Water that leaks out before it reaches the customer ~ Meter errors, theft and billing mistakes are apparent losses.
+- Water that customers waste ~ They have paid for it.
+- Water used for fighting fires and for flushing mains ~ It is authorized, even if it isn't billed.
+- Money lost to unpaid bills ~ That is a collection problem.
+
+? Water loss | PADC2 31 | D2
+A system pumps 52 million gallons in a month and bills 44. Flushing and fires took 2. How much was lost?
+= 6 million gallons ~ 52 - 44 - 2. That is about 12% of what was pumped.
+- 8 million gallons ~ That counts flushing and fires as losses.
+- 10 million gallons ~ That adds the 2 instead of taking it off.
+- 2 million gallons ~ That is the flushing and fires only.
+
+? Records | IN 46 | D2
+How long must a system keep its bacteria test results under federal rules?
+= 5 years ~ Chemical results have to be kept for 10 years.
+- 1 month ~ That is far too short.
+- 1 year ~ That is too short.
+- 50 years ~ That is longer than the rule asks.
+
+? Customers | GENERAL | D2
+A customer's bill is four times as high as usual. What is the best first step?
+= Read the meter again and look for a leak ~ See whether the meter turns with all taps closed. That separates a misread from a leak, such as a running toilet.
+- Cancel the bill ~ First find out what happened.
+- Tell the customer to use less ~ That doesn't answer the question.
+- Replace the meter without testing the old one ~ The old meter may be right.
+
+? Security | GENERAL | D2
+An unknown person is taking photos of a booster station's locks. What should an operator do?
+= Keep a distance, note details and call the police ~ Write down the looks, the car and the time.
+- Chase the person ~ It can be dangerous.
+- Ignore it, as photos are legal ~ It may be harmless, but it should be reported.
+- Post the person's picture online and ask who it is ~ That can harm an innocent person and an investigation.
+
+? Emergency planning | GENERAL | D2
+What should an emergency plan list first?
+= Who is in charge, and how to reach them at any hour ~ Names and numbers go out of date, so check them twice a year.
+- The history of the water system and a map of its first wells ~ It doesn't help in an emergency.
+- The price of spare parts ~ It is useful, but not first.
+- The customers' water use ~ It isn't needed first.
+
+? Budget | GENERAL | D2
+Which of these is a fixed cost of a water system?
+= The yearly loan payment ~ It stays the same however much water is sold. Power and chemicals rise with the amount.
+- Electricity for the pumps ~ It rises with the pumping.
+- Chlorine ~ It rises with the amount treated.
+- Water bought from a neighbor ~ It rises with the amount bought.
+
+? Cross-connections | GENERAL | D2
+Which records show that a cross-connection program is working?
+= A list of assemblies with their yearly test results ~ Gaps in the list show where protection is missing.
+- The plant's turbidity charts for the past twelve months ~ They are about treatment.
+- The list of new meters ~ Meters don't stop backflow.
+- The number of hydrants ~ It doesn't show protection.
+
+? Supervision | GENERAL | D3
+A crew leader sees a worker in a 6-foot trench without protection. What has to happen?
+= Get the worker out at once ~ Then make the trench safe, and find out why it happened.
+- Let the worker finish the joint ~ A cave-in doesn't wait.
+- Write a note for the next meeting ~ It has to be stopped now.
+- Lower a hard hat ~ It doesn't help against tons of soil.
+
+? Supervision | GENERAL | D3
+What is the best way to hand work to a newer operator?
+= Explain the result you need and follow up ~ Check their understanding first. It builds skill without leaving them alone with a risk.
+- Give the job without a word ~ They may not know what matters.
+- Do it yourself every time ~ They will never learn.
+- Wait for a mistake and then explain what was wrong ~ That can be costly or dangerous.
+
+? Rates | GENERAL | D3
+Under which rate structure does each block of water cost more than the one before?
+= Increasing block ~ It rewards people who use less.
+- Flat rate ~ The bill is the same whatever the use.
+- Uniform rate ~ Each gallon costs the same.
+- Decreasing block ~ Large users pay less for each gallon.
+
+? Rates | GENERAL | D3
+A utility spends $2.1 million a year and sells 700 million gallons. Rates have to cover the costs. What does 1,000 gallons cost on average?
+= $3.00 ~ 2,100,000 ÷ 700,000 thousand gallons.
+- $0.33 ~ That is upside down.
+- $30.00 ~ That is ten times too much.
+- $0.003 ~ That is the cost of one gallon.
+
+? Asset management | GENERAL | D3
+What are the five core questions of asset management about?
+= What you own, its condition, service, risk and cost ~ They lead to a plan for what to repair or replace, and when.
+- Who works where, for how long, and under which supervisor ~ That is staffing.
+- Which brands are the best ~ That is purchasing.
+- How to raise the pressure ~ That is operations.
+
+? Water loss | GENERAL | D3
+Why do experts advise against judging water loss by percentage alone?
+= The percentage changes when customers use more or less ~ Gallons per connection per day show leaks better.
+- Percentages can't be calculated without special software ~ They are easy to work out.
+- The percentage is always 10 ~ It differs from system to system.
+- It is secret ~ It is often reported to the state.
+
+? Plans | GENERAL | D3
+What belongs in a contract's technical specifications?
+= The materials, methods and tests ~ They say how good the materials and the work must be, and which tests it has to pass. The drawings show where.
+- The contractor's bank account ~ It isn't technical.
+- The names of the customers ~ They don't belong there.
+- The weather forecast ~ It doesn't belong there.
+
+? Public notice | IN 28 | D3
+A system forgot to take its monthly coliform samples. What kind of public notice does this usually need?
+= Tier 3, within a year ~ A missed sample is a monitoring violation. Many systems put it into the consumer confidence report.
+- Tier 1, within 24 hours ~ That is for an immediate danger to health.
+- None ~ Customers have to be told.
+- A notice in every state ~ Only the system's own customers are told.
+
+? Emergency | GENERAL | D3
+The power is out in half of the city. Which step comes first for the water system?
+= Check tank levels and get generators to the key pumps ~ Then ask customers to save water, if storage won't last.
+- Start all pumps the moment the power returns ~ Starting them all at once can trip the power again and cause surges.
+- Open hydrants to lower the pressure ~ That wastes the stored water.
+- Send the staff home ~ They are needed.
+
+? Emergency | GENERAL | D3
+What is a mutual aid agreement such as WARN for?
+= Utilities lend each other crews and equipment in a disaster ~ It is signed ahead of time, so help comes quickly and payment is clear.
+- Customers help to read meters ~ That isn't it.
+- A utility buys insurance together with its customers ~ That isn't it.
+- Two utilities set the same rates ~ That isn't it.
+
+? Operations | GENERAL | D3
+Four operators cover a system day and night. What is the best way to pass on information at shift change?
+= Talk in person, with a written log ~ The log catches what gets forgotten in the talk.
+- Leave it to memory ~ Details get lost.
+- Use a shared password as a reminder ~ That doesn't pass on anything.
+- Call only if something burns ~ Small things turn into large ones.
+
+? Regulations | IN 12 | D3
+What is primacy under the Safe Drinking Water Act?
+= A state's authority to enforce the rules in place of EPA ~ Its rules must be at least as strict as the federal ones.
+- The right of the city with the oldest water right in the state ~ That is a matter of water law.
+- The first sample of the day ~ That is a first-draw sample.
+- The largest system in a state ~ Size has nothing to do with it.
+
+? Finance | GENERAL | D4
+A utility's reserve covers 20 days of operating costs. Why is this a concern?
+= A large break could leave it unable to pay its bills ~ So could a slow month. Many aim for 90 days or more.
+- Reserves are illegal ~ They are good practice.
+- It has too much money ~ It has very little.
+- It means that the rates are too high for most customers ~ It suggests the opposite.
+
+? Finance | GENERAL | D4
+A system needs $1.2 million for a main in 5 years. It has $200,000. How much must it save each year, without interest?
+= $200,000 ~ (1,200,000 - 200,000) ÷ 5.
+- $240,000 ~ That forgets what it already has.
+- $280,000 ~ That adds the $200,000 instead of taking it off.
+- $20,000 ~ That is ten times too little.
+
+? Finance | GENERAL | D4
+Conservation cuts sales by 8%, but the budget is short by almost the same amount. Why doesn't the cost fall with the sales?
+= Most of a utility's costs are fixed ~ Pipes, loans and staff cost the same. Rates have to be designed with this in mind.
+- Conservation makes water heavier ~ It doesn't.
+- Meters count more when less is used ~ They don't.
+- Chemicals get more expensive when less is bought ~ It is a small effect at most.
+
+? Management | GENERAL | D4
+An experienced operator retires in a year, and only she knows how the old wells behave. What should be done?
+= Have her train others and write it down, starting now ~ Knowledge that is only in one head leaves with that person.
+- Ask her to stay for good, with a raise and a new title ~ She has the right to retire.
+- Hope that nothing breaks ~ It will.
+- Turn off the old wells ~ They may be needed.
+
+? Management | GENERAL | D4
+A review finds that two workers skipped lockout on a pump. Both say that everybody does. What is the right response?
+= Correct them, and fix the habit in the whole crew ~ If it is common, then training and supervision failed too.
+- Fire the first one as an example for everybody else ~ It doesn't solve the cause.
+- Drop it, as nobody was hurt ~ Next time somebody may be.
+- Remove the lockout rule ~ It is the law, and it saves lives.
+
+? Planning | GENERAL | D4
+Which fact best supports asking the council for a rate increase?
+= A plan that shows what will fail, when, and what it costs ~ Councils and customers accept costs that they can understand.
+- The rate in the state next door, and when it was last raised ~ It may have different costs.
+- The manager's opinion ~ An opinion needs evidence.
+- The age of the office building ~ It says little about the water.
+
+? Risk | MIL 24 | D4
+How often must a system that serves more than 3,300 people review its risk assessment and emergency plan under federal law?
+= Every 5 years ~ America's Water Infrastructure Act also asks it to certify this to EPA.
+- Every 6 months ~ Plans should be looked at often, but the law says otherwise.
+- Every 20 years ~ That is far too long.
+- Never again after the first time ~ It has to be renewed.
+
+? Communication | GENERAL | D4
+During a boil water notice, rumors online say that the water is poisoned. What should the utility do?
+= Put out facts early and often through one spokesperson ~ Say what is known, what isn't and when the next update comes.
+- Say nothing until the event is over ~ Silence feeds rumors.
+- Let every worker post their own view of what happened ~ Mixed messages confuse people.
+- Argue with each comment ~ It takes time and spreads the rumor.
+
+? Legal | GENERAL | D4
+What is a utility's duty when it learns of a law or rule that it has broken?
+= Report it as required, correct it, and keep records ~ Hiding a violation can bring criminal charges, also for the operator.
+- Change the log so that it fits, and train the next shift ~ That is fraud.
+- Wait for the next inspection ~ Many violations have deadlines of hours or days.
+- Blame the last shift ~ It doesn't fix anything.
+
+? Safety program | GENERAL | D4
+Which number tells a manager most about whether a safety program prevents accidents?
+= Near misses that are reported and fixed ~ They show a problem before it hurts somebody.
+- Days since the last injury ~ It can come from luck, or from injuries that weren't reported.
+- The number of posters ~ Posters alone change little.
+- The cost of first aid kits ~ It shows nothing about prevention.
+
+? Projects | GENERAL | D4
+Bids for a main are $880,000, $905,000 and $540,000. What should happen with the lowest one?
+= Ask whether the bidder understood the whole job ~ A bid that is far below the others often has a mistake in it. Then follow the bidding law.
+- Accept it at once ~ It may lead to claims or poor work.
+- Throw it out without asking ~ The law usually requires a reason.
+- Raise it to the average of the three, so that it is fair ~ Bids can't be changed that way.
+
+? Small systems | WI 19 | S
+What does a small system have to send its customers every year?
+= A consumer confidence report ~ It lists the source, what was found in the water, and any violations.
+- A copy of the operator's license ~ That isn't required.
+- A list of all unpaid bills ~ That would be private.
+- A sample bottle for their own tests ~ The system does the testing.
+
+? Small systems | WI 9 | S
+A mobile home park has 30 homes on its own well. Is it a public water system under federal rules?
+= Yes, as it has at least 15 connections used all year ~ It is a community system, and has to test and report.
+- No, as only towns count ~ Parks, schools and camps can be public systems too.
+- No, as it is privately owned ~ The owner doesn't matter. Who gets the water does.
+- Only if it has more than 100 homes and is run by a town ~ The line is at 15 connections or 25 people.
+
+? Small systems | GENERAL | S
+An operator has to change the breaker in a damp pump house. What comes first?
+= Shut off and lock out the power, and test that it is dead ~ Wet floors make a shock far more dangerous.
+- Put on rubber gloves and boots, work quickly, and use one hand ~ Gloves don't replace a lockout.
+- Stand on a dry board ~ It isn't enough.
+- Ask somebody to hold the switch ~ A lock is safer than a hand.
+
+? Small systems | GENERAL | S
+Why should a small system put money aside each year?
+= Pumps, tanks and pipes wear out and cost a lot at once ~ A reserve avoids emergency loans and sudden rate jumps.
+- The state collects it ~ It stays with the system.
+- It has to be spent by December ~ A reserve is meant to grow.
+- It makes the water cleaner from the first day it is saved ~ It pays for repairs later.
+
+? Small systems | GENERAL | S
+The operator of a small system is away for two weeks. What does the system need?
+= A certified backup who knows the system ~ Water has to be checked every day, also on holidays.
+- A sign on the well house ~ It doesn't run the pumps.
+- A timer that turns off the chlorine ~ That makes the water less safe.
+- Nothing, if the weather is dry ~ Pumps fail in any weather.
+
+? Small systems | GENERAL | S
+Who has to be told first when a small system loses all of its pressure?
+= The state's drinking water office, and then the customers ~ It helps to decide on a boil notice. Keep its emergency number posted.
+- The pump's manufacturer ~ It can help later.
+- The electric company's billing office ~ It can't judge whether the water is safe.
+- Nobody, if the pressure returns in an hour ~ Dirt may have been drawn in during that hour.
+
+? Chemical safety | PA21 104 | T1
+Which chemical must never touch dry powdered activated carbon in storage?
+= A strong oxidant ~ The mix can catch fire or explode.
+- Sand ~ Sand doesn't react with it.
+- Water ~ Carbon is usually fed as a slurry in water.
+- Limestone ~ It doesn't react with carbon.
+
+? Chemical safety | GENERAL | T1
+What should be checked before a tank truck unloads a chemical?
+= That the papers, the product and the fill pipe all match ~ Bleach pumped into an acid tank makes chlorine gas. People have died this way.
+- That the driver is in a hurry and wants to unload quickly ~ Haste causes accidents.
+- That the tank is already full ~ Then it would overflow.
+- That all doors are closed ~ Good ventilation is wanted.
+
+? Chemical safety | AKG 87 | T1
+What is special about the danger of dry calcium hypochlorite?
+= It can start a fire when it touches oil or other organics ~ Keep it dry and apart from everything that burns, and from acids.
+- It freezes skin ~ It burns skin, but not by cold.
+- It gives off radiation ~ It doesn't.
+- It gets weaker when it is cool, so it must be kept warm and damp ~ Cool storage keeps it strong.
+
+? Chemical safety | GENERAL | T1
+Fluorosilicic acid is stored in an area with glass windows. Why do they turn cloudy?
+= Its fumes etch glass ~ They are also harmful to breathe, so the tank is vented to the outdoors.
+- It leaves a layer of salt ~ The glass itself is attacked.
+- It attracts dust ~ Dust could be wiped off.
+- It makes the glass warmer ~ Warmth doesn't cloud glass.
+
+? Chemical safety | TS 127 | T1
+What is the purpose of the wall around a chemical tank?
+= It holds the whole tank's contents if it leaks ~ Secondary containment keeps a spill out of drains and the river.
+- It keeps the tank warm ~ It isn't insulation.
+- It hides the tank from visitors and from the weather ~ Hiding isn't the point.
+- It holds up the roof ~ It is low and carries nothing.
+
+? Discharge | PA18 71 | T1
+Which permit covers a plant's discharge of backwash water to a river?
+= An NPDES permit ~ It sets limits for things like solids, pH and chlorine.
+- A building permit ~ That covers construction.
+- A well permit ~ That covers drilling a well.
+- A driver's permit ~ That covers people on the road.
+
+? Records | GENERAL | T1
+What goes into a treatment plant's daily log?
+= Flows, doses, residuals, turbidity and anything unusual ~ It helps the next shift and proves that the plant met the rules.
+- Only what went wrong ~ Normal values are needed for comparison.
+- Only the operator's hours, and the names of any visitors ~ That is the time sheet.
+- Only the customers' names ~ They are in the billing system.
+
+? Cyber security | GENERAL | T1
+Which step protects a plant's control system best?
+= Strong, separate passwords and no open link to the internet ~ Shared passwords and remote access left open have let strangers change chemical doses.
+- One easy password that the whole crew shares and never changes ~ Then nobody knows who did what.
+- A sign at the gate ~ It doesn't stop an attack over a network.
+- Turning off all alarms ~ Alarms help to notice an attack.
+
+? Process safety | PA1C 16 | T2
+Chlorine is stored in amounts above 2,500 pounds. Which EPA program applies?
+= Risk management planning ~ The plan covers a worst-case release, prevention and the emergency response. OSHA's process safety rule starts at 1,500 pounds.
+- The sole source aquifer program ~ That protects certain aquifers.
+- The consumer confidence rule ~ That is about yearly reports to customers.
+- The clean vessels program ~ That is about boats.
+
+? Chemical safety | PA21 104 | T2
+How far apart should acids and bleach be stored?
+= In separate areas, each with its own containment ~ If both leaked into the same basin, they would make chlorine gas.
+- On the same shelf, in closed bottles with clear labels ~ Bottles leak and break.
+- One above the other, acid on top ~ A leak would drip onto the bleach.
+- Side by side, if the labels face out ~ Labels don't stop a reaction.
+
+? Notification | PN | T2
+The filtered water of a surface water plant went above 1 NTU. Whom must the plant talk to quickly?
+= The state, within 24 hours ~ It decides with the plant whether the public needs an urgent notice.
+- Only the plant's own staff ~ The rule calls for contact with the state.
+- The chemical supplier, within a week ~ The supplier doesn't decide about public health.
+- Nobody, if it was under an hour ~ A short spike can carry germs as well.
+
+? Management | GENERAL | T2
+Why does a plant keep written standard operating procedures?
+= So everybody does a task the same safe way ~ They help new staff and stand-ins, and have to be kept up to date.
+- So nobody has to be trained ~ Procedures support training, but don't replace it.
+- So the plant never has to change the way it works ~ They are changed when the plant does.
+- So customers can run the plant ~ They aren't for customers.
+
+? Inventory | GENERAL | T2
+A plant uses 180 pounds of alum a day, and a delivery takes up to 14 days. At how many pounds should it reorder, with a 7-day reserve?
+= 3,780 pounds ~ 180 × (14 + 7).
+- 2,520 pounds ~ That has no reserve.
+- 1,260 pounds ~ That is the reserve only.
+- 5,400 pounds ~ That is a 30-day supply.
+
+? Management | GENERAL | T3
+An operator refuses to enter a tank because the air hasn't been tested. What should the supervisor do?
+= Stop the job and have the air tested ~ Workers have the right to refuse work that could kill them, and may not be punished for it.
+- Send in another operator ~ The danger is the same.
+- Write up the operator for refusing ~ That is illegal and wrong.
+- Let the operator go in with a dust mask ~ A dust mask doesn't supply oxygen.
+
+? Budget | GENERAL | T3
+What is the difference between an operating and a capital expense?
+= Operating covers daily costs, capital lasting things ~ Chemicals and power are operating. A new filter, which lasts for years, is capital.
+- Operating is paid by the state, capital by the customers ~ Customers usually pay for both.
+- Operating is for pumps, capital is for pipes ~ Both can be either.
+- There is none ~ They are planned and paid for differently.
+
+? Budget | NM 176 | T3
+Alum costs $0.28 a pound, and the plant feeds 22 mg/L into 6 MGD. What does the alum cost a day?
+= About $308 ~ 6 × 22 × 8.34 is 1,101 pounds. Times $0.28.
+- About $37 ~ That leaves out the 8.34.
+- About $1,101 ~ That is the number of pounds.
+- About $3,932 ~ That divides by the price instead of multiplying.
+
+? Budget | GENERAL | T3
+A plant's power bill was $9,600 in a month when it treated 120 million gallons. What was the power cost per million gallons?
+= $80 ~ 9,600 ÷ 120. Following this number over time shows waste early.
+- $0.08 ~ That is the cost of a thousand gallons.
+- $800 ~ That is ten times too much.
+- $1,152 ~ That doesn't follow from the numbers.
+
+? Emergency | NM 239 | T3
+Who runs the response to a large chemical release once the fire department arrives?
+= The incident commander ~ Everybody works under one command system, and the plant gives technical advice.
+- The operator who found the leak ~ The operator reports and advises.
+- The chemical's manufacturer ~ It can advise by phone.
+- The newspaper ~ The press only reports.
+
+? Projects | TS 85 | T3
+What should a plant get before it starts a pilot study of a new process?
+= The state's approval of the plan ~ The state may later need the results to approve the full-size process.
+- The customers' signatures ~ They don't approve pilot studies.
+- A loan for the whole plant ~ The study comes first.
+- A new name for the plant ~ That isn't needed.
+
+? Management | GENERAL | T4
+Two operators on a shift keep arguing and alarms are being missed. What should the supervisor do first?
+= Talk with each of them privately and soon ~ Listen, set clear expectations, and write it down.
+- Wait for it to blow over ~ Missed alarms can't wait.
+- Scold both of them in front of the whole crew ~ That usually makes it worse.
+- Turn off the alarms ~ That makes the plant unsafe.
+
+? Management | GENERAL | T4
+What should a performance review be based on?
+= Written standards and examples from the whole period ~ Nothing in it should come as a surprise.
+- The last week only ~ It may not be typical.
+- Rumors from other staff, as long as several people repeat them ~ They may be wrong and unfair.
+- The supervisor's mood ~ That isn't fair or useful.
+
+? Planning | GENERAL | T4
+What does a capital improvement plan list?
+= Large projects for the coming years, with costs and funding ~ It spreads big costs out and avoids sudden rate jumps.
+- The daily chemical doses ~ They are in the plant's log.
+- The names of retired staff ~ They don't belong there.
+- The results of last month's coliform tests and who took the samples ~ They go to the state.
+
+? Planning | GENERAL | T4
+How much does a $2.4 million loan cost each of 8,000 customers in the first year if the yearly payment is $192,000?
+= $24 ~ 192,000 ÷ 8,000, or $2 a month.
+- $300 ~ That divides the whole loan among the customers.
+- $12.50 ~ That divides the loan by the payment.
+- $240 ~ That is ten times too much.
+
+? Rules | GENERAL | T4
+A new process changes the finished water's pH for good. Why must the state hear of it first?
+= It can change the lead and copper that the pipes release ~ Long-term treatment changes need review under the lead and copper rule.
+- The state has to buy the chemicals ~ The utility buys them.
+- The state sets the plant's working hours according to its pH ~ It doesn't.
+- pH is a secret under federal law ~ It isn't.
+
+? Emergency | GENERAL | T4
+What is the best test of an emergency response plan?
+= An exercise with the outside agencies ~ It shows wrong phone numbers and unclear duties before a real emergency does.
+- Reading it once when it is written ~ That doesn't show what fails.
+- Keeping it in a locked safe ~ Nobody could use it.
+- Counting its pages ~ Length isn't quality.
+
+? Emergency | GENERAL | T4
+Someone broke into the clearwell area, and it isn't known if anything was added. What comes first?
+= Isolate the clearwell, and call the police and the state ~ Then sample and decide about a warning to the public. Don't touch possible evidence.
+- Pump the clearwell to the customers quickly, before they notice ~ That could spread a poison.
+- Clean up the area ~ That destroys evidence.
+- Wait to see if anybody gets sick ~ That puts people at risk.
+
+? Energy | GENERAL | T4
+Which plan lowers a plant's demand charge?
+= Running large loads at different times ~ The charge depends on the highest use in a short period, often 15 minutes.
+- Turning off one lamp ~ That saves a little energy but hardly any demand.
+- Starting all pumps together each morning ~ That makes the peak higher.
+- Paying the bill early ~ That doesn't change the peak.

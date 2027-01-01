@@ -1,21 +1,5 @@
 package io.github.ih8legal.waterprep.study
 
-/** How many of the 100 questions each area gets, and about how many of those are math. */
-enum class Outline(val label: String, val questions: Map<Area, Int>, val math: Map<Area, Int>) {
-    Edition2025(
-        "2025",
-        mapOf(Area.Components to 35, Area.Equipment to 30, Area.Quality to 15, Area.Safety to 20),
-        mapOf(Area.Components to 6, Area.Equipment to 3),
-    ),
-
-    /** The outline only gives the total of 8 math questions, so their areas are a guess. */
-    Edition2017(
-        "2017",
-        mapOf(Area.Components to 25, Area.Equipment to 24, Area.Quality to 27, Area.Safety to 24),
-        mapOf(Area.Components to 5, Area.Equipment to 3),
-    ),
-}
-
 enum class Uses {
     /** The state gives WPI's standardized exam. */
     Yes,
@@ -47,9 +31,9 @@ data class Place(
     val explanation: String
         get() =
             when (uses) {
-                Uses.Yes -> "$name uses the standardized national exam, so this app matches its topics. The mock exam follows the ${outline.label} outline."
+                Uses.Yes -> "$name uses the standardized national exams, so this app matches their topics. For Distribution Class I, the mock exam follows the ${outline.label} outline. The other exams follow the 2025 ones."
                 Uses.Own -> "$name gives its own exam. Most of what's here is the same trade knowledge, but the topics and the split of the mock exam may differ."
-                Uses.Unsure -> "It isn't clear from $name's public pages which exam it gives. Ask the certification office if it's the WPI (ABC) Water Distribution Class I exam."
+                Uses.Unsure -> "It isn't clear from $name's public pages which exam it gives. Ask the certification office if it's the WPI (ABC) exam."
             }
 
     companion object {
@@ -64,7 +48,7 @@ data class Place(
                 Place("AR", "Arkansas", Uses.Yes, outline = Outline.Edition2017, url = "https://healthy.arkansas.gov/programs-services/licensing-military-member-licensure-permits-plan-reviews/drinking-water-operator-certification/obtaining-a-license/"),
                 Place("CA", "California", Uses.Own),
                 Place("CO", "Colorado", Uses.Yes, outline = Outline.Edition2017, url = "https://cdphe.colorado.gov/ccwp-need-to-know-criteria-and-study-resources"),
-                Place("CT", "Connecticut", Uses.Yes, note = "Connecticut's Distribution Class I matches the national Class II, which is one level above this app.", url = "https://portal.ct.gov/dph/drinking-water/dws/operator-certification-examination-dates-applications-and-reference--materials"),
+                Place("CT", "Connecticut", Uses.Yes, note = "Connecticut's Distribution Class I matches the national Class II, so choose Distribution Class II here.", url = "https://portal.ct.gov/dph/drinking-water/dws/operator-certification-examination-dates-applications-and-reference--materials"),
                 Place("DE", "Delaware", Uses.Unsure),
                 Place("DC", "District of Columbia", Uses.Unsure),
                 Place("FL", "Florida", Uses.Unsure),
@@ -83,7 +67,7 @@ data class Place(
                 Place("MI", "Michigan", Uses.Own),
                 Place("MN", "Minnesota", Uses.Unsure),
                 Place("MS", "Mississippi", Uses.Unsure),
-                Place("MO", "Missouri", Uses.Yes, note = "Missouri switches to the national exams in January 2027. Its lowest level, Distribution System 1, matches the national Class 2, which is one level above this app.", url = "https://dnr.mo.gov/water/business-industry-other-entities/professional-certifications-training/drinking-wastewater-operator/exams"),
+                Place("MO", "Missouri", Uses.Yes, note = "Missouri switches to the national exams in January 2027. Its lowest level, Distribution System 1, matches the national Class II, so choose Distribution Class II here.", url = "https://dnr.mo.gov/water/business-industry-other-entities/professional-certifications-training/drinking-wastewater-operator/exams"),
                 Place("MT", "Montana", Uses.Yes, note = "Montana calls this level Class 3A.", url = "https://deq.mt.gov/water/programs/operator"),
                 Place("NE", "Nebraska", Uses.Own),
                 Place("NV", "Nevada", Uses.Unsure, url = "https://ndep.nv.gov/water/operator-certification/drinking-water"),

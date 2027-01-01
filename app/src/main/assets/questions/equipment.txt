@@ -620,3 +620,276 @@ Where should you stand when you open a fire hydrant?
 - Right in front of the largest nozzle cap ~ That is where a cap would hit you.
 - In the street behind the hydrant ~ This puts you in traffic.
 - On top of the hydrant ~ You could fall, and you can't turn the nut.
+
+? Main installation | GENERAL | D2
+Why is the trench kept dry while pipe is laid?
+= Muddy water can get into the pipe and weaken the bedding ~ It may also float an empty pipe.
+- Dry soil makes the pipe cooler ~ Temperature isn't the reason.
+- Pipe can't be lowered into water without special permits ~ It can, but it shouldn't.
+- Wet soil eats through the gasket ~ Gaskets withstand water.
+
+? Main installation | GENERAL | D2
+A 12-inch main passed its pressure test but lost 3 gallons in 2 hours. What decides if that is acceptable?
+= The allowance for its diameter, length and pressure ~ Standards such as AWWA C600 give a formula for ductile iron.
+- Nothing, as no loss of any amount is allowed at all ~ A small makeup allowance is normal for many joints.
+- The weather on the day of the test ~ It isn't part of the formula.
+- The color of the water ~ It isn't either.
+
+? Disinfection of mains | GENERAL | D2
+The first coliform sample from a new main comes back positive. What comes next?
+= Flush and sample again ~ Chlorinate again if it stays positive. The main stays out of service until the samples are good.
+- Put the main into service with more chlorine ~ That puts customers at risk.
+- Throw the sample away ~ The result has to be dealt with.
+- Replace the main ~ Cleaning nearly always solves it.
+
+? Disinfection of mains | GENERAL | D2
+How is heavily chlorinated water treated before it goes into a stream?
+= With a dechlorinating chemical ~ Sodium bisulfite and ascorbic acid are common. Even a little chlorine kills fish.
+- With lime ~ Lime raises the pH but doesn't remove chlorine.
+- With more water from a nearby hydrant ~ Diluting alone is rarely enough.
+- With copper sulfate ~ That is poisonous to fish as well.
+
+? Leaks | GENERAL | D2
+Two sensors on valves 600 feet apart hear the same leak. How does a leak correlator find the spot?
+= From the difference in the time that the sound arrives ~ It needs the exact distance, and the pipe's size and material.
+- From the color of the soil ~ The soil may be dry on top.
+- From the loudness that the louder one of them records ~ Loudness alone can mislead.
+- From the customers' bills ~ These show use and not the place of a leak.
+
+? Leaks | GENERAL | D2
+Flow into a small zone is 48 gpm at 3 a.m., when 15 gpm is normal. What should be done?
+= Search the zone for a leak ~ The extra 33 gpm adds up to nearly 50,000 gallons a day.
+- Raise the pressure in the zone ~ That makes a leak run faster.
+- Test the chlorine only ~ The chlorine doesn't explain the flow.
+- Wait for the summer ~ The loss goes on all the time.
+
+? Flushing | GENERAL | D2
+Why does unidirectional flushing clean better than opening hydrants at random?
+= It forces all of the flow through one pipe ~ Closed valves send it at high speed through one main at a time. It also uses less water, and dirt isn't pulled back into clean pipe.
+- It uses warmer water from the top of the tank ~ It uses the same water.
+- It adds soap ~ Nothing is added.
+- It needs no planning ~ It needs more planning.
+
+? Hydrants | PA8 24 | D2
+A hydrant's barrel is full of water in December, although the main valve is closed tightly. What is the risk, and what should be done?
+= It can freeze. Pump it out and fix the drain ~ It may also crack. A clogged drain or high groundwater holds the water there.
+- It can rust. Paint the inside ~ Paint doesn't get the water out.
+- It can leak chlorine. Call the state and close the road ~ It is ordinary water.
+- There is none. Leave it until spring ~ It may fail when a fire breaks out.
+
+? Tanks | GENERAL | D2
+What has to happen after a tank is drained, cleaned and painted inside?
+= Curing, disinfecting, filling, and passing tests ~ Solvents from paint that hasn't cured spoil the water.
+- Filling it the same day ~ The paint has to cure first.
+- Filling it with salt water for a week to draw out the smell ~ That isn't done.
+- Nothing, if it looks clean ~ A clean look doesn't show germs or solvents.
+
+? Pumps | GENERAL | D2
+A booster pump's check valve slams each time it stops. What can fix it?
+= A valve that closes before the flow reverses ~ A spring-loaded or cushioned check, or a slowly closing control valve, does it.
+- A larger motor ~ It doesn't change how the valve closes.
+- A higher suction lift ~ That harms the pump.
+- Less grease on the bearings of the pump and motor ~ That has no effect on the valve.
+
+? Corrosion | GENERAL | D2
+A copper service is connected straight to a ductile iron main, and the iron corrodes at the joint. What kind of corrosion is this?
+= Galvanic ~ The more active metal, iron, gives way. An insulating fitting or a dielectric union stops the current.
+- Microbial ~ Bacteria can cause corrosion too, but two different metals point to galvanic.
+- Erosion ~ That comes from fast or gritty water.
+- Solvent ~ Solvents attack plastic.
+
+? Service lines | GENERAL | D2
+Why is a service line tapped at 45 degrees above the side of the main rather than at the top?
+= It collects less air and less dirt ~ Air collects at the top and dirt at the bottom. It also lets the line bend as the soil settles.
+- It raises the pressure ~ The pressure is nearly the same.
+- It is the only angle a tapping machine allows ~ The machine can be set at any angle.
+- It needs no corporation stop ~ Every tap needs one.
+
+? Main breaks | GENERAL | D3
+Breaks on one 6-inch cast iron main have gone from 1 to 6 a year. What is the best basis for deciding on replacement?
+= Break history, the cost of repairs, and how critical the main is ~ Comparing these for all mains puts the money where it helps most.
+- The main's age alone ~ Some old mains are in good shape.
+- The number of complaints about taste ~ Taste doesn't show strength.
+- Whichever street has been waiting the longest to be repaved ~ Work before repaving saves money, not after.
+
+? Main breaks | GENERAL | D3
+A main lost all pressure during a break, and muddy trench water got in. What should follow the repair?
+= Disinfect, flush, and sample ~ The state may also require a boil notice. A loss of pressure with dirt getting in is the most serious kind of break.
+- Open the valves and tell nobody ~ That puts people at risk.
+- Flush for one minute ~ That isn't enough after contamination.
+- Raise the pressure to push out the dirt ~ It pushes the dirt to customers.
+
+? Trenchless | GENERAL | D3
+What is the advantage of pipe bursting over digging a new trench?
+= It breaks the old pipe and pulls in a new one ~ The new one can be the same size or larger. Only pits at the ends and at the services have to be dug.
+- It lines the old pipe with cement ~ That is cement-mortar lining, which makes it slightly smaller.
+- It needs no shutdown ~ Customers need a temporary line.
+- It works without knowing about other utilities ~ Bursting can damage nearby pipes.
+
+? Valves | GENERAL | D3
+A valve program turns 400 valves and finds 60 that don't work. What should be fixed first?
+= Valves that isolate hospitals, large mains and fire areas ~ Rank them by what a failed shutdown would do.
+- The ones with the newest paint, as they were serviced last ~ Paint doesn't show importance.
+- The ones closest to the shop ~ That is easy, but doesn't lower the risk most.
+- The ones that turn the easiest ~ These work.
+
+? Pumps | AKG 131 | D3
+A vertical turbine pump's flow has fallen and its motor draws less current than last year. What is the likely cause?
+= Worn impellers or bowls ~ Less water is being moved, so less power is used. Check the pumping level as well.
+- A motor that is overloaded ~ Then the current would be higher.
+- A discharge valve that was opened wider ~ That raises the flow.
+- A higher static water level ~ That raises the flow as well.
+
+? Pumps | PA8 35 | D3
+What does laser alignment prevent?
+= Early failure of couplings, seals and bearings ~ It has to be checked again once the pump is at its working temperature.
+- Corrosion of the discharge pipe and its fittings ~ It has no effect on that.
+- A loss of prime ~ Priming is about water in the suction.
+- A drop in voltage ~ It isn't electrical.
+
+? Motors | NM 103 | D3
+The three phases of a motor draw 41, 40 and 29 amps. What does this point to?
+= A voltage or connection problem on one phase ~ An imbalance heats the motor quickly. Check the supply, fuses and contacts.
+- A pump that runs perfectly at its rated flow ~ The three should be nearly equal.
+- Too much grease ~ That doesn't unbalance the phases.
+- A clogged strainer ~ That lowers all three.
+
+? Meters | GENERAL | D3
+A 4-inch turbine meter serves a school that is nearly empty at night. Why does the utility lose money?
+= Small flows pass without being counted ~ A compound or electromagnetic meter reads low flows as well.
+- The meter runs backward at night ~ It doesn't.
+- The water weighs less at night ~ It doesn't.
+- The school pays by the hour ~ It pays by volume.
+
+? Cathodic protection | GENERAL | D3
+The rectifier on a tank's cathodic protection shows zero amps. What does that mean for the steel?
+= It isn't protected, and may start to rust ~ Rust starts where the coating is bare. Check the power, wires and anodes soon.
+- It is protected better than ever ~ No current means no protection.
+- It is losing its paint because of the current ~ There is no current.
+- It is being magnetized ~ It isn't.
+
+? Pressure | GENERAL | D3
+How does lowering the pressure at night help an old system?
+= Leaks run slower and fewer mains break ~ It has to stay high enough for fires and tall buildings.
+- It makes the chlorine last longer ~ It hardly changes that.
+- It raises the revenue from large users ~ It doesn't.
+- It makes the meters more accurate ~ It doesn't.
+
+? Asset management | GENERAL | D4
+Mains have an average life of 80 years, and a system has 240 miles of them. How much should be replaced each year to keep up?
+= About 3 miles ~ 240 ÷ 80. Many systems replace less than half of what they should.
+- About 1 mile ~ At that pace, a main would have to last 240 years.
+- About 8 miles ~ That is a 30-year cycle.
+- About 20 miles ~ That is a 12-year cycle.
+
+? Asset management | GENERAL | D4
+How is the risk of a pipe usually scored?
+= The chance that it fails times the harm if it does ~ A weak pipe under a field may matter less than a fair one under a hospital.
+- Its length times its price ~ That is its cost.
+- Its age plus its diameter ~ These feed into the score, but don't make one.
+- The number of valves on it times the highest pressure ~ That doesn't describe risk.
+
+? Construction | GENERAL | D4
+A contractor proposes to cover the pipe before the inspector arrives. What should happen?
+= The work stops, or the pipe is uncovered for inspection ~ Joints, bedding and restraint can't be checked once they are buried.
+- The contractor signs a promise that the joints are good ~ A promise doesn't show the joints.
+- The inspector guesses from the trucks ~ That isn't an inspection.
+- Nothing, if it is late on Friday ~ The day doesn't matter.
+
+? Construction | GENERAL | D4
+What is a change order on a construction project?
+= A written change to the contract ~ It changes the work, the price or the time, and has to be approved before the work is done.
+- A new contractor ~ That would be a new contract.
+- The daily list of crew members ~ That belongs in the daily report.
+- A work order for an old pump ~ That is a maintenance document.
+
+? Pumps | GENERAL | D4
+A station pumps 2.0 million gallons against 210 feet of head with 70% wire-to-water efficiency. How many kWh does it use?
+= About 1,880 kWh ~ Each million gallons lifted 1 foot takes 3.14 kWh. 2.0 × 210 × 3.14 ÷ 0.70.
+- About 1,320 kWh ~ That leaves out the efficiency.
+- About 920 kWh ~ That multiplies by the efficiency instead of dividing.
+- About 420 kWh ~ That leaves out the 3.14 and the efficiency.
+
+? Pumps | GENERAL | D4
+A pump that is 62% efficient could be rebuilt to 78%. It uses 300,000 kWh a year at $0.09. What would be saved each year?
+= About $5,500 ~ The use falls to 300,000 × 62 ÷ 78, which is 238,500 kWh.
+- About $27,000 ~ That is the whole power bill.
+- About $4,300 ~ That takes off 16% instead of comparing the two.
+- About $21,500 ~ That is the new bill, not the saving.
+
+? Leaks | GENERAL | D4
+What is an economic level of leakage?
+= The point where finding more leaks costs more than the water is worth ~ Scarce or costly water moves that point lower.
+- Zero ~ No system is free of leaks.
+- 50% of production ~ That is far too much.
+- The amount that customers complain about in an average year ~ Most leaks are never noticed.
+
+? Tanks | GENERAL | D4
+A steel tank needs a new coat inside. Bids are $310,000 to recoat it, and a new concrete tank costs $1.4 million. What should the comparison use?
+= The cost of each over its whole life ~ It counts recoating every 15 to 20 years, inspections, and how long each tank lasts.
+- Only today's price ~ The cheaper choice now may cost more later.
+- The number of workers each job takes ~ It is part of the price.
+- The tank with the better view ~ Looks can matter, but don't settle the cost.
+
+? Emergency repair | GENERAL | D4
+Two large mains break at the same time and there is one crew. How do you decide which one comes first?
+= By the danger to people, and by who has lost water ~ A flooded road or a hospital without water goes ahead of property damage.
+- By which call came first ~ The first call may be less urgent.
+- By which main is newer ~ Age doesn't matter now.
+- By which one has the larger valves and the newer pipe ~ Valve size doesn't show who is in danger.
+
+? Quality of work | GENERAL | D4
+Service taps fail within a year on one project. Which step helps most to find out why?
+= Dig up a few and look for a common cause ~ The same crew, soil, saddle or torque may be behind it.
+- Replace them all with the same parts ~ They may fail again.
+- Blame the soil and close the file ~ That is only a guess.
+- Wait until all of them have failed ~ That is the most costly way.
+
+? Small systems | GENERAL | S
+How often should a small system's well house be checked?
+= Daily or several times a week ~ Write the readings down. Meter, pressure, chlorine and pump sounds show trouble early.
+- Once a year ~ A lot can go wrong in between.
+- Only when customers complain ~ That is too late.
+- Every 5 years ~ That is about how often the state visits.
+
+? Small systems | GENERAL | S
+What does an hour meter on a well pump show?
+= How long the pump has run ~ Longer hours for the same amount of water mean a worn pump, a falling well or a leak.
+- What time it is ~ It counts running hours only.
+- How much water was sold ~ The customers' meters show that.
+- How deep the water is ~ A level probe shows that.
+
+? Small systems | GENERAL | S
+A hypochlorite pump is wired to run only when the well pump runs. What is the reason?
+= So chlorine is fed only while water is flowing ~ Otherwise a strong slug would collect in the line.
+- So both pumps wear out together and are replaced at once ~ That isn't a goal.
+- So the chlorine stays warm ~ The pump doesn't heat it.
+- So the meter counts both ~ It counts water only.
+
+? Small systems | GENERAL | S
+White crystals form on a hypochlorite pump's fittings and its injection point. What helps?
+= Flushing with a weak acid after rinsing out the bleach ~ Rinse with water before and after, as bleach and acid make chlorine gas.
+- Mixing acid straight into the bleach tank while it runs ~ That makes deadly chlorine gas.
+- Covering them with grease ~ Grease and hypochlorite can react.
+- A stronger bleach ~ It makes more scale.
+
+? Small systems | WI 92 | S
+What should you look for when you inspect a wellhead?
+= A tight cap, a screened vent and no gaps around the casing ~ Insects, mice and flood water get in through small openings.
+- A wooden cover that lifts easily ~ It lets in dirt and animals.
+- A puddle around the casing that keeps it cool in the summer ~ Standing water is a danger to the well.
+- A hose left in the casing ~ That is an open path for contamination.
+
+? Small systems | GENERAL | S
+How is a well shocked with chlorine after a pump repair?
+= Add chlorine, run it to all taps, let it stand, then flush and sample ~ Test for coliform before people drink from it again.
+- Pour in a bucket of bleach and use the water at once ~ The chlorine would be far too strong, and the germs need time to die.
+- Drop in chlorine tablets and never flush ~ The water has to be flushed and tested.
+- Run hot water down the casing ~ It doesn't disinfect a well.
+
+? Small systems | GENERAL | S
+Before winter, a small system wants to drain a seasonal line. What is needed in spring?
+= Flush, disinfect and sample before opening ~ Seasonal systems must follow a start-up procedure approved by the state.
+- Nothing, as the line was empty for the whole winter ~ Insects and dirt get into empty lines.
+- A new pump ~ The old one will do if it works.
+- A higher rate ~ It doesn't make the line safe.

@@ -40,7 +40,7 @@ private fun Choose(model: StudyModel, onChosen: () -> Unit) {
         model.back()
     }
     Page("Where will you take the test?", if (model.saved.state == null) elsewhere else model::back) {
-        Text("This sets the mock exam's split and adds state rules where the app has them. You can change it later.")
+        Text("This sets the names of the exams and adds state rules where the app has them. You can change it later.")
         OutlinedTextField(search, { search = it }, Modifier.fillMaxWidth(), label = { Text("Search") }, singleLine = true)
         Panel {
             Place.all.filter { it.name.contains(search.trim(), ignoreCase = true) }.forEach { place ->
@@ -50,7 +50,7 @@ private fun Choose(model: StudyModel, onChosen: () -> Unit) {
                 }
                 HorizontalDivider()
             }
-            Line("Somewhere else, or not sure", "Uses the 2025 national outline", elsewhere)
+            Line("Somewhere else, or not sure", "Uses the 2025 national outlines", elsewhere)
         }
     }
 }

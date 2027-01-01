@@ -1,5 +1,6 @@
 package io.github.ih8legal.waterprep.data
 
+import io.github.ih8legal.waterprep.study.Cert
 import io.github.ih8legal.waterprep.study.Exam
 import io.github.ih8legal.waterprep.study.ExamResult
 import io.github.ih8legal.waterprep.study.Memory
@@ -23,6 +24,8 @@ data class Saved(
     val choicesOnly: Boolean = false,
     /** The code of the state where the test is taken, "" for elsewhere, or null if it wasn't asked yet. */
     val state: String? = null,
+    /** The exam that is studied for. What is known stays known when it changes. */
+    val cert: Cert = Cert.WDM1,
 )
 
 /** Keeps [Saved] in one JSON file, with the previous version beside it in case the newest can't be read. */

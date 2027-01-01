@@ -59,7 +59,7 @@ fun CardsScreen(model: StudyModel) {
 private fun EditCard(model: StudyModel, card: OwnCard?, onClose: () -> Unit) {
     var front by rememberSaveable { mutableStateOf(card?.front ?: "") }
     var back by rememberSaveable { mutableStateOf(card?.back ?: "") }
-    var area by rememberSaveable { mutableStateOf(card?.area ?: Area.Components) }
+    var area by rememberSaveable { mutableStateOf(card?.area ?: model.cert.areas.first()) }
     AlertDialog(
         onDismissRequest = onClose,
         title = { Text(if (card == null) "New card" else "Edit card") },
@@ -68,7 +68,7 @@ private fun EditCard(model: StudyModel, card: OwnCard?, onClose: () -> Unit) {
                 OutlinedTextField(front, { front = it }, Modifier.fillMaxWidth(), label = { Text("Question") })
                 OutlinedTextField(back, { back = it }, Modifier.fillMaxWidth(), label = { Text("Answer") })
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Area.entries.forEach { FilterChip(area == it, { area = it }, { Text(it.title) }) }
+                    (model.cert.areas + listOfNotNull(card?.area)).distinct().forEach { FilterChip(area == it, { area = it }, { Text(it.title) }) }
                 }
             }
         },
@@ -118,7 +118,7 @@ fun LinksScreen(model: StudyModel) {
             Triple("Official formula sheet", "The one that comes with the exam", FORMULA_SHEET),
             Triple("Exam outlines", "The Need-to-Know criteria, from WPI", "https://gowpi.org/services/2025-need-to-know-criteria"),
             Triple("WaterNuggets", "Practice tests and lessons", "https://waternuggets.com/"),
-            Triple("OpenExamPrep", "Free Distribution Class I questions", "https://open-exam-prep.com/practice/abc-water-distribution-class-1"),
+            Triple("OpenExamPrep", "Free practice questions", "https://open-exam-prep.com/practice/abc-water-distribution-class-1"),
         )
     Page("Links", model::back) {
         Panel {

@@ -1,5 +1,6 @@
 package io.github.ih8legal.waterprep.study
 
+import kotlin.math.roundToInt
 import kotlin.random.Random
 import kotlinx.serialization.Serializable
 
@@ -13,7 +14,7 @@ data class ExamQuestion(val id: String, val area: Area, val topic: String, val t
 
 /** A mock exam that is under way. It is saved after each answer, so it can be finished later. */
 @Serializable
-data class Exam(val questions: List<ExamQuestion>, val at: Int = 0) {
+data class Exam(val questions: List<ExamQuestion>, val at: Int = 0, val cert: Cert = Cert.WDM1) {
     val answered get() = questions.count { it.picked != null }
     val score get() = questions.count { it.right }
 
@@ -22,20 +23,27 @@ data class Exam(val questions: List<ExamQuestion>, val at: Int = 0) {
     fun go(to: Int) = copy(at = to.coerceIn(questions.indices))
 
     companion object {
-        /** 100 questions, split like the [outline]. One state's own rules aren't on the national exam. */
-        fun create(questions: List<Question>, math: List<MathItem>, outline: Outline = Outline.Edition2025, random: Random = Random.Default): Exam {
+        /** About how many come from the exam's own level. The rest are basics that it also asks. */
+        private const val OWN = 0.6
+
+        /** Split like the [outline]. One state's own rules aren't on a national exam. */
+        fun create(questions: List<Question>, math: List<MathItem>, cert: Cert = Cert.WDM1, outline: Outline = cert.outline(null), random: Random = Random.Default): Exam {
+            val asked = questions.filter { cert.asks(it) && (it.onlyIn == null || !cert.national) }
             val picked =
-                Area.entries.flatMap { area ->
-                    val sums = math.filter { it.area == area }.shuffled(random).take(outline.math[area] ?: 0)
-                    val rest = questions.filter { it.area == area && it.onlyIn == null }.shuffled(random).take(outline.questions.getValue(area) - sums.size)
-                    sums.map { of(it, random) } + rest.map { of(it, random) }
+                outline.questions.flatMap { (area, count) ->
+                    val sums = math.filter { it.areaFor(cert) == area }.shuffled(random).take(outline.math[area] ?: 0)
+                    val left = count - sums.size
+                    val (own, basic) = asked.filter { it.area == area }.shuffled(random).partition { cert.isOwn(it.levels) }
+                    val first = own.take((left * OWN).roundToInt())
+                    val rest = (basic + own.drop(first.size)).shuffled(random).take(left - first.size)
+                    sums.map { of(it, area, random) } + (first + rest).map { of(it, random) }
                 }
-            return Exam(picked.shuffled(random))
+            return Exam(picked.shuffled(random), cert = cert)
         }
 
-        private fun of(item: MathItem, random: Random): ExamQuestion {
+        private fun of(item: MathItem, area: Area, random: Random): ExamQuestion {
             val problem = item.problem(random)
-            return ExamQuestion(item.id, item.area, item.topic, problem.text, choices(problem.asChoices(), random))
+            return ExamQuestion(item.id, area, item.topic, problem.text, choices(problem.asChoices(), random))
         }
 
         private fun of(q: Question, random: Random) = ExamQuestion(q.id, q.area, q.topic, q.stem, choices(q.choices, random))
@@ -45,4 +53,4 @@ data class Exam(val questions: List<ExamQuestion>, val at: Int = 0) {
 }
 
 @Serializable
-data class ExamResult(val day: Long, val score: Int, val total: Int, val byArea: Map<Area, Int>)
+data class ExamResult(val day: Long, val score: Int, val total: Int, val byArea: Map<Area, Int>, val cert: Cert = Cert.WDM1)

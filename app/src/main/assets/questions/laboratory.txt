@@ -1,0 +1,335 @@
+? Sampling | WI 59 | T1
+Why does a bacteria sample bottle contain sodium thiosulfate?
+= It neutralizes chlorine ~ Otherwise the chlorine would keep killing germs on the way to the lab, and the result would look too good.
+- It feeds the bacteria ~ Food comes later, in the lab's test medium.
+- It keeps the sample from freezing ~ It has no such effect at this amount.
+- It colors the sample ~ It is colorless.
+
+? Sampling | IN 34 | T1
+What does it mean to take a grab sample?
+= One sample taken at one place and time ~ It is right for things that change quickly, such as chlorine, pH and bacteria.
+- Many small samples mixed together over a day ~ That is a composite sample.
+- A sample taken without a label ~ Every sample needs a label.
+- A sample taken by the lab's own staff ~ Who takes it doesn't matter.
+
+? Sampling | WI 60 | T1
+How soon after sampling must chlorine residual and pH be measured?
+= Within 15 minutes ~ Both change quickly once the water is in the bottle, so they are measured on the spot.
+- Within 24 hours ~ Most of the chlorine could be gone.
+- Within 30 hours ~ That is the limit for drinking water coliform samples.
+- Within 14 days ~ That is a holding time for some chemicals.
+
+? Sampling | AKG 150 | T1
+What is the longest time a drinking water coliform sample may wait before the lab starts the test?
+= 30 hours ~ Keep it cold on the way. After that, bacteria may have died or multiplied.
+- 30 minutes ~ That would be hard to meet and isn't required.
+- 6 days ~ The result would mean nothing.
+- 14 days ~ That is for some preserved chemical samples.
+
+? Sampling | IN 39 | T1
+What does a chain of custody form prove?
+= That nobody could have mixed up the sample ~ It shows who had the sample at each moment, from the tap to the lab.
+- That the bottle came from a certified supplier ~ The word chain isn't about hardware.
+- To order new bottles ~ That is an order form.
+- To record the plant's flow ~ That goes into the daily log.
+
+? Turbidity | AKG 205 | T1
+What does a turbidimeter measure?
+= Light that particles scatter to the side ~ The result is in NTU. More particles scatter more light.
+- The weight of the particles after they have been dried ~ That is total suspended solids.
+- The color of the water ~ Color is measured against standards after filtering.
+- The number of bacteria ~ Turbidity can hide germs, but it doesn't count them.
+
+? Turbidity | GENERAL | T1
+Which mistake makes a turbidity reading too high?
+= Fingerprints or scratches on the sample cell ~ They scatter light as well. Wipe the cell and handle it by the cap.
+- A cell that was wiped clean ~ That gives a good reading.
+- A sample that was measured right after it was taken ~ That is how it should be done.
+- A lid that was closed ~ The lid keeps out stray light.
+
+? Chlorine | AKG 86 | T1
+In the DPD test, what does a deeper pink color mean?
+= More chlorine ~ A meter turns the color into mg/L.
+- Less chlorine ~ No color means no residual.
+- A higher pH ~ pH has its own test.
+- More hardness ~ Hardness isn't measured with DPD.
+
+? Chlorine | GENERAL | T1
+A sample shows 0.4 mg/L of free chlorine and 1.0 mg/L of total chlorine. How much is combined?
+= 0.6 mg/L ~ Combined is total minus free.
+- 1.4 mg/L ~ That adds the two.
+- 0.4 mg/L ~ That is the free part.
+- 2.5 mg/L ~ That divides them.
+
+? pH | AKG 26 | T1
+Water has a pH of 7. What does that tell you?
+= The water is neutral ~ Below 7 is acidic, above 7 is basic.
+- The water is pure ~ Water at pH 7 can still hold contaminants.
+- The water is hard ~ Hardness isn't the same as pH.
+- The water has no alkalinity ~ Alkalinity is the power to resist a pH change.
+
+? pH | NM 140 | T1
+How much more acidic is water at pH 6 than at pH 7?
+= 10 times ~ Each whole step on the pH scale is a factor of ten.
+- 2 times ~ The scale isn't linear.
+- 7 times ~ The number itself isn't the factor.
+- 100 times ~ That takes two steps.
+
+? pH | PA31 14 | T1
+How is a pH meter calibrated?
+= With at least two fresh buffers ~ The expected pH should lie between them. For drinking water, pH 7 and pH 10 are common.
+- With tap water ~ Its pH isn't known exactly.
+- With distilled water that has stood overnight ~ It rinses the probe, but its pH drifts.
+- With a chlorine standard ~ That is for a chlorine meter.
+
+? Alkalinity | PA20 35 | T1
+What does the alkalinity of a water tell you?
+= How well it can neutralize acid ~ It comes mostly from bicarbonate, and keeps the pH steady when alum or chlorine is added.
+- A pH above 7 ~ Water below pH 7 can still have alkalinity.
+- The amount of salt in the water ~ That is dissolved solids.
+- How much calcium and magnesium it has ~ That is part of hardness.
+
+? Alkalinity | AK4 38 | T1
+In which units are hardness and alkalinity usually reported?
+= mg/L as calcium carbonate ~ One common yardstick lets you compare and add them up.
+- NTU ~ That is for turbidity.
+- CFU per 100 mL of sample ~ That is for bacteria.
+- psi ~ That is for pressure.
+
+? Bacteria | WI 58 | T1
+Why does a lab look for total coliform rather than for each disease germ?
+= Coliforms are easy to find and show that germs could get in ~ Testing for every disease germ would be slow and costly.
+- Coliforms cause most of the waterborne diseases in the country ~ Most of them are harmless.
+- Coliforms are the only bacteria in water ~ Many others live in water.
+- Coliforms can't be killed by chlorine ~ They are easily killed.
+
+? Bacteria | AKG 209 | T1
+What does E. coli in a sample mean?
+= Fresh contamination from sewage or animal waste ~ It is treated as an immediate danger to health.
+- Normal growth on the pipe wall during the warm months ~ Other bacteria grow there. E. coli comes from the gut.
+- Too much chlorine ~ Chlorine would have killed it.
+- A broken turbidimeter ~ That test doesn't detect bacteria.
+
+? Solids | GENERAL | T1
+A sample is filtered, and the filter is dried and weighed. What does this measure?
+= Total suspended solids ~ What passes through the filter is dissolved solids.
+- Total dissolved solids ~ Those are in the water that went through.
+- Settleable solids ~ Those are read in a cone after an hour.
+- Hardness ~ That takes a titration.
+
+? Metals | GENERAL | T1
+Iron in well water is measured right at the well and again the next day. Why can the second result be lower?
+= The iron turned solid and stuck to the bottle ~ Labs add acid to the bottle to keep metals dissolved.
+- The iron evaporated ~ Metals don't evaporate from water.
+- Bacteria turned the iron into chlorine during the night ~ That isn't possible.
+- The meter was colder ~ That would make only a tiny difference.
+
+? Metals | GENERAL | T1
+What is the health reason to keep manganese in drinking water low?
+= High levels may harm the nervous system ~ The risk is greatest for infants. It also stains at levels as low as 0.05 mg/L.
+- It causes tooth decay ~ It isn't linked to that.
+- It makes the water radioactive over the years ~ It isn't radioactive.
+- It uses up vitamins ~ It isn't known to.
+
+? Lab practice | DOE | T1
+How should acid and water be mixed?
+= Add the acid slowly to the water ~ Water poured into strong acid can boil and splash.
+- Add the water quickly to the acid ~ That can throw acid into your face.
+- Mix equal parts in a closed bottle ~ Heat and pressure could burst it.
+- Heat the acid first ~ Hot acid is even more dangerous.
+
+? Lab practice | PA29 27 | T1
+What is a standard in the lab?
+= A solution of known strength ~ It is used to check an instrument. If the meter reads the standard wrong, its other readings can't be trusted.
+- A rule about lab coats ~ That is a safety policy.
+- The average of all results ~ An average isn't a standard.
+- The cheapest grade of a chemical ~ Standards are made with great care.
+
+? Lab practice | PA31 9 | T1
+Water in a graduated cylinder has a curved surface, and you read the level at its lowest point. What is the curve called?
+= The meniscus ~ Read it at eye level, or the result will be off.
+- The titrant ~ That is the liquid added in a titration.
+- The endpoint ~ That is where a titration is finished.
+- The blank ~ That is a sample without the substance tested for.
+
+? Temperature | AK4 42 | T1
+Why does a plant record the water's temperature every day?
+= It changes settling, disinfection and the chemical doses ~ Cold water settles floc poorly and needs more contact time.
+- It decides the color of the water ~ It doesn't.
+- It shows whether the pumps run ~ Other gauges show that.
+- It is only for the comfort of customers who like cold water ~ It has real effects on treatment.
+
+? Color | PA23 20 | T1
+What is the difference between true color and apparent color?
+= True color is measured after the particles are filtered out ~ Apparent color still includes turbidity.
+- True color is measured at night, and apparent color in daylight ~ Light in the room isn't the difference.
+- Apparent color is always lower ~ It is the same or higher.
+- True color is only for wells ~ It is used for any water.
+
+? Chlorine | GENERAL | T2
+A sample with very high chlorine turns pink with DPD and then fades to clear. What should you do?
+= Dilute the sample and test again ~ Above the test's range, chlorine bleaches the color and the result looks far too low.
+- Report zero ~ That could hide a dangerous overdose.
+- Add twice the DPD and report that ~ The reading would still be outside the range.
+- Wait an hour and test again ~ Chlorine fades in the meantime.
+
+? Alkalinity | GENERAL | T2
+In an alkalinity titration to pH 4.5, 100 mL of sample takes 8.5 mL of 0.02 N sulfuric acid. What is the alkalinity?
+= 85 mg/L as calcium carbonate ~ With 0.02 N acid and 100 mL of sample, multiply the mL by 10.
+- 8.5 mg/L as calcium carbonate ~ That forgets the factor of 10.
+- 850 mg/L as calcium carbonate ~ That multiplies by 100.
+- 17 mg/L as calcium carbonate ~ That multiplies by 2.
+
+? Lab practice | GENERAL | T2
+What does a duplicate sample tell you?
+= How well your results repeat ~ Two results that are far apart point to a problem with sampling or the test.
+- Whether the water is safe ~ It checks your work, not the water.
+- Whether the bottle was clean ~ A blank shows that.
+- How much of the substance was lost ~ A spiked sample shows that.
+
+? Lab practice | GENERAL | T2
+A field blank comes back with a little iron in it. What does this suggest?
+= Something in the bottles or handling added iron ~ The blank was pure water, so the iron came from elsewhere, and the samples may have it too.
+- The well has more iron than thought ~ The blank never touched the well water.
+- The lab mixed up its numbers, so nothing is wrong ~ The cause has to be found.
+- The blank was kept too cold ~ Cold doesn't add iron.
+
+? Bacteria | AKG 209 | T2
+What does a heterotrophic plate count tell you?
+= How many bacteria of many kinds are growing in the water ~ A rise warns of stagnant water or a weak residual. Most of these bacteria are harmless.
+- How many viruses are present, and whether they are still alive ~ Viruses don't grow on these plates.
+- Whether sewage got in ~ E. coli is the sign for that.
+- How much chlorine is left ~ That takes a chlorine test.
+
+? Organics | PA14 8 | T2
+What does total organic carbon (TOC) warn a plant about?
+= How much byproduct could form with chlorine ~ Less TOC at the chlorine point means fewer trihalomethanes.
+- How much lead is in the pipes ~ Lead isn't organic.
+- How hard the water is ~ Hardness comes from minerals.
+- How much salt is in the source at each time of year ~ Conductivity shows that.
+
+? Conductivity | AKG 26 | T2
+A meter shows that conductivity jumped overnight. What does that point to?
+= More dissolved minerals in the water ~ A salt spill, seawater getting in or a change of wells can cause it.
+- More sand in the water ~ Particles barely change conductivity.
+- Less chlorine in the water than on the day before ~ Chlorine has little effect on it.
+- A colder laboratory ~ Meters correct for temperature, and cold would lower the reading.
+
+? Quality control | GENERAL | T3
+A spiked sample should read 5.0 mg/L but reads 3.5 mg/L. What is the percent recovery?
+= 70% ~ 3.5 ÷ 5.0. Labs usually want about 80 to 120%, so something in the water or the method interferes.
+- 143% ~ That is upside down.
+- 150% ~ That isn't the ratio of the two.
+- 30% ~ That is the part that is missing.
+
+? Quality control | GENERAL | T3
+On a control chart, seven results in a row lie on the same side of the average, but within the limits. What does it mean?
+= The method may be drifting ~ Chance alone rarely does this. Look for an aging standard or lamp.
+- Everything is perfect, as no limit was passed ~ The pattern itself is a warning.
+- The limits are too narrow ~ Then some results would fall outside them.
+- The chart must be started over each week ~ A longer chart shows trends better.
+
+? Algae | GENERAL | T3
+Why does a plant count and identify the algae in its reservoir?
+= Some kinds cause odors, toxins or clogged filters ~ Knowing the kind tells the operator what is coming and how to treat it.
+- Algae raise the fluoride level ~ They don't.
+- Each kind needs a different pump ~ Pumps don't care.
+- The count of algae replaces the monthly coliform test ~ It doesn't.
+
+? Algae | PA23 12 | T3
+Customers complain of an earthy, musty smell in late summer. Which substances are the usual cause?
+= Geosmin and MIB ~ Certain algae and bacteria make them. People can smell them at a few billionths of a gram per liter.
+- Chlorine and ammonia ~ These smell like a swimming pool.
+- Hydrogen sulfide and methane ~ The first smells of rotten eggs, the second of nothing.
+- Lead and copper ~ These have no earthy smell.
+
+? Protozoa | GENERAL | T3
+Why does Cryptosporidium worry plant operators so much?
+= Chlorine hardly harms it ~ It has to be filtered out, or inactivated with UV or ozone.
+- It grows in the distribution system ~ It doesn't multiply in pipes.
+- It can only be found in wells ~ It is mostly a problem of surface water.
+- It gives the water a red color ~ It can't be seen.
+
+? UV | PA26 46 | T3
+A UV system reads 75% transmittance, down from 92%. What does this mean for disinfection?
+= Less light gets through the water, so the dose drops ~ Color, iron or organics absorb the light. The lamps need more power or the flow has to fall.
+- More light reaches the germs, so the lamps can be dimmed ~ That would be a rise.
+- The lamps have been cleaned ~ Clean sleeves improve the intensity.
+- Chlorine is now too high ~ Transmittance isn't a chlorine test.
+
+? Jar tests | GENERAL | T3
+A jar test uses 2-liter jars and a 10 g/L alum solution. How many mL give a dose of 30 mg/L?
+= 6 mL ~ 30 mg/L × 2 L is 60 mg. 10 g/L is 10 mg per mL, so 60 ÷ 10.
+- 3 mL ~ That is the amount for 1 liter.
+- 60 mL ~ That is the weight in mg, not the volume.
+- 0.6 mL ~ That is ten times too little.
+
+? Fluoride | GENERAL | T3
+What should be added to samples before fluoride is measured with an electrode?
+= A buffer such as TISAB ~ It sets the pH and frees fluoride that is bound to aluminum, which is common after alum.
+- Strong bleach ~ It would disturb the electrode.
+- Sodium thiosulfate ~ That is for bacteria samples.
+- Nothing, as electrodes read only fluoride ~ pH and aluminum change the reading.
+
+? Dissolved solids | GENERAL | T3
+What does a plant learn from comparing conductivity before and after a reverse osmosis unit?
+= How much of the salt is held back ~ A rise afterward is the first sign of a torn membrane or a bad seal.
+- How much chlorine is left ~ RO feed water is usually free of chlorine.
+- How many bacteria got through ~ Conductivity doesn't show them.
+- How clean the intake screen is ~ That shows as head loss.
+
+? Compliance | TS 31 | T4
+Which trend calls for action first at a plant with chloramine?
+= Free ammonia rising and the residual falling ~ That feeds nitrifying bacteria. Check the chlorine to ammonia ratio.
+- Temperature falling slowly through autumn and winter ~ That is normal and slows nitrification.
+- pH steady at 8.3 ~ That is a good pH for chloramine.
+- Turbidity steady at 0.05 NTU ~ That is excellent.
+
+? Compliance | TS 30 | T4
+Which weight ratio of chlorine to ammonia-nitrogen do plants usually aim for when making chloramine?
+= Between 4.5 and 5 to 1 ~ Lower leaves free ammonia behind. Above 5 to 1, dichloramine forms, with tastes and odors.
+- Between 1 and 2 to 1 ~ That leaves a lot of free ammonia.
+- Between 7.6 and 10 to 1 ~ That is at or past the breakpoint, where the chloramine is destroyed.
+- Between 20 and 25 to 1 ~ That leaves free chlorine.
+
+? Compliance | EPA | T4
+Four quarterly TTHM averages at one location are 0.060, 0.072, 0.095 and 0.089 mg/L. Does the location meet the limit?
+= Yes, as the yearly average is 0.079 mg/L ~ The limit of 0.080 applies to the running yearly average at each location. It is very close.
+- No, as two quarters are above 0.080 mg/L ~ Single quarters don't decide it.
+- No, as the sum is 0.316 mg/L ~ They have to be averaged, not added up.
+- Yes, as the lowest quarter counts ~ All four count.
+
+? Particles | PA15 49 | T4
+What can a particle counter show that a turbidimeter may miss?
+= A small rise in particles the size of Cryptosporidium ~ It counts by size, and reacts before the turbidity changes.
+- The chlorine residual ~ It only sees particles.
+- The pH of the filtered water ~ That takes a pH probe.
+- Which kind of bacteria is present, and where it came from ~ It measures size, not kind.
+
+? Emerging contaminants | GENERAL | T4
+Why do PFAS samples need special care in the field?
+= Some clothing, tape and bottles contain PFAS themselves ~ They are measured in parts per trillion, so a trace from a rain jacket could spoil the result.
+- PFAS explode in sunlight ~ They are very stable.
+- PFAS evaporate within seconds ~ Most of them don't evaporate easily.
+- PFAS can only be sampled at night, when it is cool and dark ~ The time of day doesn't matter.
+
+? Coagulant control | GENERAL | T4
+Jar tests favor 20 mg/L, but the plant's settled water is still cloudy at 20. What should be checked first?
+= Whether the plant really feeds 20 mg/L ~ A wrong pump setting or a poor rapid mix is the usual reason that the plant and the jars disagree.
+- Whether the lab is warm enough to work in ~ Comfort isn't the issue.
+- Whether customers use less water ~ That would help settling.
+- Whether the alum supplier has changed its name ~ The name doesn't change the water.
+
+? Statistics | GENERAL | T4
+Five turbidity readings are 0.05, 0.06, 0.05, 0.07 and 0.52 NTU. Why is the median better than the average here?
+= One odd value pulls the average far up ~ The median is 0.06. The average is 0.15, which none of the normal readings are near.
+- The median is always lower ~ It can be higher.
+- The average can't be used for turbidity ~ It can, but it is sensitive to odd values.
+- The median includes the time of each reading ~ It doesn't.
+
+? Lead | AKG 143 | T4
+Why is the first liter drawn in the morning used for lead sampling at homes without a lead service line?
+= It has stood in the house plumbing for hours ~ It shows how much lead the pipes, solder and faucet give off.
+- It is the cleanest and freshest water of the whole day ~ It is usually the worst for lead.
+- It comes straight from the main ~ That water arrives only after the plumbing is flushed.
+- It is free of chlorine ~ That isn't why it is taken.

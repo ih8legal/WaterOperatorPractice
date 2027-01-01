@@ -319,3 +319,262 @@ Why is nitrate above 10 mg/L (as nitrogen) an urgent problem?
 - It makes water smell like chlorine ~ Nitrate has no smell.
 - It causes pipe leaks ~ It isn't a cause of leaks.
 - It turns water red ~ Nitrate has no color.
+
+? Chlorine | GENERAL | D2
+Free chlorine at the far end of town drops every August. What is the best first explanation?
+= Warm water uses up chlorine faster ~ Older water and more bacteria add to it. Flushing, fresher tanks or a booster can help.
+- The chlorine pump runs backward in summer ~ It doesn't.
+- Customers use less water in August ~ They usually use more.
+- Cold water holds less chlorine ~ August water is warm.
+
+? Chlorine | WI 103 | D2
+A chlorine test shows 0.1 mg/L free and 2.1 mg/L total in a system that uses free chlorine. What does this suggest?
+= Ammonia or organic nitrogen is tying up the chlorine ~ Nearly all of it is combined. Look for a new source of ammonia or a cross-connection.
+- The water is perfect ~ The free residual is very low.
+- The water has no chlorine ~ It has 2.1 mg/L in total.
+- The tester forgot to add water to the second tube ~ The numbers wouldn't look like this.
+
+? Nitrification | GENERAL | D2
+Which readings are early signs of nitrification in a chloraminated system?
+= Falling residual and rising nitrite ~ pH and alkalinity may drop as well, and bacteria counts rise.
+- Rising residual and falling temperature ~ Cold slows nitrification.
+- Rising hardness and rising iron ~ These don't come from nitrifying bacteria.
+- Falling turbidity and rising fluoride ~ These have nothing to do with it.
+
+? Nitrification | GENERAL | D2
+Why do some chloramine systems switch to free chlorine for a few weeks each year?
+= To kill the bacteria that live on ammonia ~ Customers, and above all dialysis clinics, have to be told ahead of time.
+- To use up old chlorine before it gets too weak to sell ~ That isn't the purpose.
+- To soften the water ~ Chlorine doesn't soften it.
+- To raise the fluoride ~ It has no link to it.
+
+? Coliform | RTCR2 | D2
+Under the federal coliform rule, when is a Level 2 assessment needed?
+= After an E. coli violation ~ Or after a second Level 1 trigger within 12 months. A qualified person outside the daily routine has to do it.
+- After every routine sample ~ Most samples need no assessment.
+- When a customer complains about taste ~ A complaint isn't a trigger.
+- Only when a new well is drilled ~ A new well has its own tests.
+
+? Coliform | AKG 147 | D2
+How does a system decide how many routine coliform samples it needs each month?
+= By the number of people it serves ~ A small system may need one, and a large city hundreds.
+- By the miles of its mains ~ Length isn't the rule's yardstick.
+- By the number of its wells ~ Wells have their own rule.
+- By the age of its operator ~ It doesn't matter.
+
+? Sampling | GENERAL | D2
+Where should disinfection byproduct samples be taken?
+= Where the water is likely to have the most byproducts ~ The sites are chosen in a monitoring plan, often at the oldest water.
+- Only at the plant's outlet, before the first customer ~ Byproducts keep growing in the pipes.
+- At the operator's house ~ The site has to fit the plan.
+- At any dry hydrant ~ Hydrants make poor sampling sites.
+
+? Corrosion | NM 21 | D2
+Why do some systems test for lead and copper at homes, and not at the plant?
+= These metals mostly come from service lines and house plumbing ~ The water usually leaves the plant with hardly any.
+- Homes are closer to the lab ~ Distance isn't the reason.
+- The plant's water is too hot ~ It isn't.
+- Plants aren't allowed to sample their own water for metals ~ They take many samples.
+
+? Complaints | GENERAL | D2
+Ten homes on one street report brown water an hour after a fire crew used a hydrant. What is the likely cause?
+= Fast flow stirred up rust and sediment in the main ~ Flush from the clean side, and tell people not to wash white laundry for now.
+- The fire crew's foam got into the main through the hydrant ~ It is possible if they drew water wrongly, but brown water points to rust.
+- The plant ran out of chlorine ~ That doesn't make water brown.
+- The meters are broken ~ A meter doesn't color the water.
+
+? Chemical dosing | GENERAL | D2
+A booster adds 0.6 mg/L of chlorine, and the residual right after it goes up by only 0.4. What happened to the rest?
+= It was used up by the water's demand ~ Dose equals demand plus residual.
+- It evaporated in the pipe ~ A full pipe has no air for it to go to.
+- It was turned into fluoride ~ That isn't possible.
+- It settled at the bottom ~ Dissolved chlorine doesn't settle.
+
+? Water age | GENERAL | D3
+Which plan lowers trihalomethanes at the far end of a system without touching the treatment?
+= Cutting water age by turning over tanks and flushing dead ends ~ Spraying water inside a tank to air it out also removes some.
+- Keeping all tanks as full as possible at all times of the year ~ Full tanks hold old water.
+- Adding chlorine at every booster ~ More chlorine makes more byproducts.
+- Lowering the pressure at the meters ~ It doesn't change the age much.
+
+? Water age | GENERAL | D3
+Haloacetic acids are lower at the far end of town than in the middle. How can that be?
+= Bacteria on the pipe walls can eat them ~ It happens where chlorine is low. So the highest HAA5 may be in the middle, and the highest TTHM at the end.
+- They evaporate from the pipes ~ They don't evaporate easily.
+- They turn into chlorine ~ They don't.
+- The far end has its own source and plant ~ It gets the same water, only later.
+
+? Corrosion | GENERAL | D3
+Lead at the tap rises after a main beside a lead service line is replaced. Why?
+= The work shakes loose scale and particles in the old line ~ Tell the customer to flush and use a filter, and plan to replace the lead line.
+- New mains are made of lead ~ They aren't.
+- The chlorine was turned off for good during the work ~ It wasn't.
+- The soil gives off lead ~ It isn't the usual cause.
+
+? Corrosion | GENERAL | D3
+Why is replacing only part of a lead service line no longer favored?
+= Cutting it can raise lead levels for weeks, and lead remains ~ New copper joined to old lead can also speed up corrosion.
+- It takes longer and costs more than replacing all of it at once ~ It is usually quicker.
+- It makes the pressure too high ~ The pressure hardly changes.
+- It makes the water too hard ~ It has no effect on hardness.
+
+? Coliform | AKG 148 | D3
+A routine sample is total coliform positive and E. coli negative. Three repeats are all negative. What now?
+= Record it, and go on with the normal schedule ~ The repeats show no lasting problem. Still, look for a reason, such as a dirty tap.
+- Issue a boil notice for a month and sample daily ~ Nothing calls for it.
+- Shut the system down ~ Nothing calls for it.
+- Throw away the first result ~ It counts and has to be reported.
+
+? Coliform | AKG 161 | D3
+A repeat sample comes back E. coli positive after a total coliform positive routine sample. What does this mean?
+= An E. coli violation, with a public notice within 24 hours ~ Call the state at once and tell people to boil their water.
+- A normal result in summer ~ It is never normal.
+- A reason to sample again next month at the same five taps ~ It can't wait.
+- A problem in only one house ~ Until it is proven otherwise, it is the system's problem.
+
+? Biofilm | GENERAL | D3
+What is biofilm?
+= A slimy layer of microbes on the pipe wall ~ It can shelter germs, use up chlorine and cause odors.
+- A plastic coating put in new pipe ~ That is a lining.
+- A film of oil on a tank ~ It isn't alive.
+- A layer of lime scale ~ Scale is a mineral.
+
+? Stability | GENERAL | D3
+Red water complaints begin after a system changes from hard well water to softer river water. What happened?
+= The new water dissolves old iron scale ~ The scale was in balance with the old water. Blend slowly and adjust the pH and alkalinity.
+- The river is full of rust ~ The plant removes iron.
+- The softeners in homes failed ~ They wouldn't make rust.
+- The mains are too new ~ Old iron mains are where this happens.
+
+? Monitoring | GENERAL | D3
+An online chlorine monitor in the system drops from 0.9 to 0.1 mg/L in ten minutes, and conductivity rises too. What should be suspected?
+= Something has got into the water ~ Two sensors changing together is a stronger sign than one. Sample, check the site and be ready to isolate the area.
+- The battery is low ~ That wouldn't fit both readings.
+- It is normal at night ~ Such a fast drop isn't.
+- The water got a little warmer during the afternoon ~ That works slowly.
+
+? Dosing | GENERAL | D3
+Residual at a booster station swings between 0.3 and 1.8 mg/L as the flow changes. What is the cure?
+= Pace the feed to the flow ~ A fixed feed overdoses at low flow and underdoses at high flow.
+- Use a larger chemical tank ~ It doesn't change the rate.
+- Turn the booster off at night ~ The night would then have no boost.
+- Use colder chlorine ~ It doesn't matter.
+
+? Rules | PA20 8 | D3
+What does a system have to do when its 90th percentile for lead is above the action level?
+= Treat for corrosion, educate the public, and replace lead lines ~ The action level isn't a limit for one home, but a trigger for the whole system.
+- Close the system ~ That isn't what the rule says.
+- Tell only the home with the highest result, and test it again soon ~ That home is told, and more has to follow.
+- Nothing, if the average is below it ~ The rule uses the 90th percentile.
+
+? Rules | IN 44 | D4
+Ten lead samples in ppb are 1, 1, 2, 2, 3, 4, 6, 9, 14 and 22. What is the 90th percentile?
+= 14 ppb ~ Sort them and take the 9th of 10.
+- 22 ppb ~ That is the highest one.
+- 6.4 ppb ~ That is the average.
+- 3.5 ppb ~ That is the median.
+
+? Rules | GENERAL | D4
+A state grants a system a variance. What does that mean?
+= It may exceed a limit, under conditions ~ Its source can't meet the limit even with the best treatment, and the state finds no unreasonable risk to health. An exemption gives more time instead.
+- It no longer has to test its water ~ Testing goes on.
+- It may sell its water to another state ~ That isn't what the word means.
+- It gets a new name ~ It doesn't.
+
+? Nitrification | GENERAL | D4
+Nitrification keeps coming back in one tank. Which set of steps attacks the cause?
+= Less free ammonia, shorter water age and a clean tank ~ Raising the chlorine to ammonia ratio at the plant starves the bacteria.
+- More ammonia and a fuller tank ~ That feeds them.
+- A new roof and a taller fence ~ These protect the tank, but not against this.
+- Less testing, so that the numbers look better for a while ~ That hides the problem.
+
+? Byproducts | SDWA | D4
+One of eight byproduct sites has a TTHM yearly average of 0.084 mg/L. The mean of all eight sites is 0.061. Is the system in compliance?
+= No, as each site has to meet 0.080 on its own ~ Older rules used the average of the whole system.
+- Yes, as the mean of all sites is below 0.080 ~ That was how it used to work.
+- Yes, if the other seven stay below 0.060 ~ Good sites can't make up for a bad one.
+- It can't be said without the chlorine dose ~ The dose isn't part of the rule.
+
+? Security | GENERAL | D4
+A customer reports a chemical smell, and the residual at that spot is zero. Lab results will take two days. What should the manager do?
+= Isolate the area and warn people now ~ It is better to warn without need than to wait for proof while people drink it.
+- Wait for the lab before saying anything ~ Two days is far too long.
+- Flush the whole system at once ~ It could spread the chemical.
+- Tell only the customer who called ~ The neighbors may be drinking it too.
+
+? Sampling | GENERAL | D4
+Why would a manager change a sampling plan after a new subdivision is connected?
+= The old sites may no longer represent the system ~ The plan has to cover each part that gets water from a different path.
+- New houses have to be sampled every day ~ The rule doesn't say that.
+- The number of samples goes down with growth ~ It goes up with the population.
+- The lab asks for new bottles ~ That isn't a reason.
+
+? Corrosion | GENERAL | D4
+Coupons in the system lose metal at 8 mils per year, and the goal is below 3. Which change is most likely to help?
+= Raise the pH and add a phosphate inhibitor ~ Then check again with coupons and tap samples for some months.
+- Lower the alkalinity ~ That makes the pH less stable.
+- Add more chlorine ~ It can speed up corrosion.
+- Raise the velocity in the pipes to scour them clean ~ Fast water can strip the protective layer.
+
+? Source change | GENERAL | D4
+A system plans to buy water from a neighbor that uses chloramine, while it uses free chlorine itself. What is the danger where the waters meet?
+= The mix can lose its residual and taste bad ~ Near the breakpoint, free chlorine and chloramine destroy each other. Converting one of them is the usual answer.
+- The mix explodes ~ It doesn't at these levels.
+- The mix turns into ozone ~ It can't.
+- The pipes carry only one of them ~ They carry whatever flows in.
+
+? Quality data | GENERAL | D4
+Turbidity at one reservoir outlet has crept from 0.1 to 0.6 NTU in six months. What should be done?
+= Inspect the tank for sediment or a hole in its roof ~ A slow trend is a warning that single readings don't give.
+- Wait until it passes 5 NTU ~ The cause may be a health risk already.
+- Change the alarm limit to 1 NTU ~ That hides the trend.
+- Average it with the other outlets until it goes back down ~ That hides it as well.
+
+? Emergency | GENERAL | D4
+How much 12.5% hypochlorite disinfects a 500,000-gallon tank at 10 mg/L?
+= About 40 gallons ~ 0.5 × 10 × 8.34 is 41.7 pounds of chlorine, and each gallon holds about 1.04 pounds.
+- About 5 gallons ~ That leaves out the strength of the product.
+- About 334 gallons ~ 334 is the weight of the product in pounds, not its volume.
+- About 400 gallons ~ That is ten times too much.
+
+? Small systems | GENERAL | S
+A small system mixes 2 gallons of 6% bleach with 18 gallons of water. How strong is the solution?
+= 0.6% ~ 2 of 20 gallons is a tenth, so the strength falls to a tenth.
+- 0.67% ~ That divides by 18 and forgets the bleach's own volume.
+- 3% ~ That is half the strength.
+- 54% ~ It can't get stronger.
+
+? Small systems | PADC1 76 | S
+A system that serves 120 people takes one coliform sample a month, and it is positive. What is next?
+= Three repeat samples within 24 hours ~ A groundwater system has to sample its well as well.
+- One more sample next month ~ That is far too late.
+- Nothing, if the chlorine was good ~ The repeats are required.
+- A new well ~ First find out what happened.
+
+? Small systems | GENERAL | S
+Why is the daily chlorine reading taken at a tap in the distribution system as well as at the well house?
+= It shows what the customers really get ~ The residual falls on its way through the pipes.
+- The well house has no water ~ It has.
+- The tap has a higher reading ~ It is usually lower.
+- The rules forbid sampling at the well house ~ They don't.
+
+? Small systems | GENERAL | S
+Nitrate in a small system's well has crept from 3 to 8 mg/L in six years. What should be done now?
+= Look for the source and plan ahead ~ Act before it passes 10. Septic systems, fertilizer and animals nearby are the usual suspects.
+- Nothing until it reaches the limit of 10 ~ By then there is no time to plan.
+- Boil the water ~ Boiling concentrates nitrate.
+- Add more chlorine ~ Chlorine doesn't remove nitrate.
+
+? Small systems | PA1C 14 | S
+What makes the water's pH important to a system that adds chlorine?
+= Chlorine works better at a lower pH ~ At pH 8.5, only about a tenth of it is in the strong form.
+- pH changes the color of the chlorine ~ That isn't the reason.
+- A low pH makes chlorine last forever ~ It doesn't.
+- It doesn't matter at all ~ It matters a lot.
+
+? Small systems | GENERAL | S
+A customer says that the water has looked cloudy since a pump was replaced, and a glass of it clears from the bottom up. What is it?
+= Air ~ Tiny bubbles rise and leave. Air may have been drawn in during the work.
+- Sand ~ Sand sinks, so the glass would clear from the top down.
+- Chlorine ~ Chlorine has no cloudiness.
+- Algae ~ They don't clear within a minute.

@@ -15,7 +15,9 @@ object Library {
         }
 
     /** What daily reviews are made of. Math is practiced apart, as the exam comes with a formula sheet. */
-    fun daily(questions: List<Question>, saved: Saved): List<Item> = questions.filter { it.onlyIn == null || it.onlyIn == saved.state } + saved.cards
+    fun daily(questions: List<Question>, saved: Saved): List<Item> =
+        questions.filter { saved.cert.asks(it) && (it.onlyIn == null || it.onlyIn == saved.state || !saved.cert.national) } +
+            saved.cards.filter { it.area in saved.cert.areas }
 
     fun store(context: Context) = Store(File(context.filesDir, "study"))
 }

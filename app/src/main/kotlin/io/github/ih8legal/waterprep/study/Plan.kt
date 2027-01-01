@@ -10,14 +10,15 @@ data class Plan(val due: List<Item>, val fresh: List<Item>) {
     fun mixed(random: Random = Random.Default): List<Item> = mix((due + fresh).shuffled(random))
 
     companion object {
-        fun of(items: List<Item>, memories: Map<String, Memory>, today: Long, testDay: Long?): Plan {
+        /** What's [first] is learned before the rest, in case the time doesn't last for everything. */
+        fun of(items: List<Item>, memories: Map<String, Memory>, today: Long, testDay: Long?, first: (Item) -> Boolean = { true }): Plan {
             val due = items.filter { item -> memories[item.id]?.let { it.due <= today } == true }
             val unseen = items.filter { it.id !in memories }
             val startedToday = items.count { memories[it.id]?.first == today }
             // Counted from this morning's number, so that the goal doesn't move while studying.
             val goal = Scheduler.newPerDay(unseen.size + startedToday, today, testDay)
             // The same order every time: a shuffle that depends only on the items.
-            val fresh = unseen.sortedBy { it.id.reversed().hashCode() }.take((goal - startedToday).coerceAtLeast(0))
+            val fresh = unseen.sortedWith(compareBy({ !first(it) }, { it.id.reversed().hashCode() })).take((goal - startedToday).coerceAtLeast(0))
             return Plan(due, fresh)
         }
 

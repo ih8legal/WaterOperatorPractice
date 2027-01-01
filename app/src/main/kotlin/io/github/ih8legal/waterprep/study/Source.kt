@@ -14,6 +14,7 @@ object Sources {
 
     private const val PA = "https://files.dep.state.pa.us/water/BSDW/OperatorCertification/TrainingModules"
     private const val AK = "https://dec.alaska.gov/media"
+    private const val DOH = "https://doh.wa.gov/sites/default/files"
 
     /** Free manuals that questions were compared with, page by page. */
     val manuals: Map<String, Source> =
@@ -32,6 +33,24 @@ object Sources {
             "AK3" to Source("Alaska Introduction to Small Water Systems, chapter 3", "$AK/11474/chapter-3-intro-to-water-sources.pdf", "Water sources"),
             "AKG" to Source("Alaska Operator's Guide for Small Systems", "$AK/cnvl0wlh/small-treated-untreated-manual.pdf", "Chlorine, pumps, motors"),
             "MIL" to Source("US military manual UFM 3-230-02, Water Supply Systems", "https://www.wbdg.org/FFC/DOD/UFC/ufm_3_230_02_2026.pdf", "Operation and maintenance"),
+            "PA14" to Source("Pennsylvania Module 14: Conventional Filtration", "$PA/dw-14_conv_filtration_wb_final.pdf", "Coagulation, settling, filters"),
+            "PA15" to Source("Pennsylvania Module 15: Direct Filtration", "$PA/dw-15_direct_fil_wb_final.pdf", "Mixing, filters, instruments"),
+            "PA16" to Source("Pennsylvania Module 16: Diatomaceous Earth Filtration", "$PA/dw-16_de_filtratrion_wb_final.pdf", "Pumps and speed control"),
+            "PA17" to Source("Pennsylvania Module 17: Slow Sand Filtration", "$PA/dw-17_slow_sand_wb.pdf", "The living layer on the sand"),
+            "PA18" to Source("Pennsylvania Module 18: Bag and Cartridge Filtration", "$PA/dw-18_bag_and_cart_wb.pdf", "Small filters and discharge permits"),
+            "PA19" to Source("Pennsylvania Module 19: Membrane Filtration", "$PA/dw-19_membrane_wb_10_07.pdf", "Fouling and integrity tests"),
+            "PA20" to Source("Pennsylvania Module 20: Corrosion Control", "$PA/dw-20_corrosion_control_and_sequestering_wb.pdf", "pH, phosphate, lead and copper"),
+            "PA21" to Source("Pennsylvania Module 21: Chemical Addition", "$PA/dw-21_chem_addition_wb.pdf", "Chemicals, feeders and storage"),
+            "PA22" to Source("Pennsylvania Module 22: Inorganics Removal", "$PA/dw-22_inorganics_wb.pdf", "Iron, manganese, softening"),
+            "PA23" to Source("Pennsylvania Module 23: Organics Removal", "$PA/dw-23_organics_wb.pdf", "Carbon, algae, taste and odor"),
+            "PA25" to Source("Pennsylvania Module 25: Hypochlorite", "$PA/dw-25_hypochlorite_wb.pdf", "Chlorine and contact time"),
+            "PA26" to Source("Pennsylvania Module 26: UV Disinfection", "$PA/dw-26_uv_wb.pdf", "UV dose and upkeep"),
+            "PA27" to Source("Pennsylvania Module 27: Ozone", "$PA/dw-27_ozone_wb.pdf", "Making and using ozone"),
+            "PA29" to Source("Pennsylvania Module 29: Chemistry", "$PA/both29_Chemistry_WB_Final_Updated042513.pdf", "Solutions and standards"),
+            "PA31" to Source("Pennsylvania Module 31: Laboratory Highlights", "$PA/both31_LabSupervisorHighlights_WB.pdf", "Lab practice"),
+            "AK4" to Source("Alaska Introduction to Small Water Systems, chapter 4", "$AK/11475/chapter-4-intro-to-water-treatment.pdf", "Treatment"),
+            "EPAX" to Source("EPA Cross-Connection Control Manual, 2003", "https://www.epa.gov/sites/default/files/2015-09/documents/epa816r03002_0.pdf", "Backflow, preventers and field tests"),
+            "CCG" to Source("Washington guide 331-234: Cross-Connection Control for Small Water Systems", "$DOH/2026-10/331-234.pdf", "How to run a program in Washington"),
             "TS" to Source("Ten States Standards for Water Works, 2012", "https://www.health.state.mn.us/communities/environment/water/docs/tenstates/waterrev2012.pdf", "Design rules for mains, tanks and pumps"),
         )
 
@@ -52,6 +71,20 @@ object Sources {
             "NFPA291" to Source("NFPA 291, as summarized by Pennsylvania DEP", "https://www.dep.state.pa.us/dep/deputate/waterops/redesign/TablesNFormulas/Pages/firehydrantcolor.htm", "Hydrant colors"),
             "WISHA" to Source("Washington rule WAC 296-155-657", "https://app.leg.wa.gov/WAC/default.aspx?cite=296-155-657", "Trench protection"),
             "WAC230" to Source("Washington rule WAC 246-290-230", "https://app.leg.wa.gov/WAC/default.aspx?cite=246-290-230", "Pressure and main sizes"),
+            "CCR" to Source("Washington publication 331-355: Cross-Connection Control Rules", "$DOH/legacy/Documents/Pubs/331-355.pdf", "WAC 246-290-490 and its definitions"),
+            "WAC292" to Source("Washington rule WAC 246-292, 2024 edition", "https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/pdf/WAC%20246%20-292%20%20CHAPTER/WAC%20246%20-292%20%20COMBINEDCHAPTER.pdf", "Operator certification"),
+            "WAC033" to Source("Washington rule WAC 246-292-033", "https://app.leg.wa.gov/WAC/default.aspx?cite=246-292-033", "Duties of a cross-connection specialist"),
+            "WAC034" to Source("Washington rule WAC 246-292-034", "https://app.leg.wa.gov/WAC/default.aspx?cite=246-292-034", "Duties of a backflow tester"),
+            "WAC036" to Source("Washington rule WAC 246-292-036", "https://app.leg.wa.gov/WAC/default.aspx?cite=246-292-036", "What a test report has to contain"),
+            "H2OPS" to Source("Washington H2Ops newsletter, May 2017", "$DOH/2025-08/H2Ops-5-2017.pdf", "Backflow basics and the specialist exam"),
+            "USC" to Source("USC field test procedures, 9th and 10th editions compared", "https://wcs.greenriver.edu/forms/bat/USC-Test-Procedure-Comparison.pdf", "The test that Washington's testers use"),
+            "BPAT" to Source("WPI outline for backflow assembly testers", "https://cdn.ymaws.com/www.gawp.org/resource/resmgr/backflow/wpi-bpat__ntk.pdf", "What the tester exam covers"),
+            "EPA-TURB" to Source("Turbidity limits, 40 CFR 141.173 and 141.174", "https://www.law.cornell.edu/cfr/text/40/141.173", "Filtered water at large conventional plants"),
+            "EPA-SWTR" to Source("EPA surface water treatment rules", "https://www.epa.gov/dwreginfo/surface-water-treatment-rules", "Giardia, viruses and Cryptosporidium"),
+            "LT2" to Source("Cryptosporidium bins, 40 CFR 141.710", "https://www.law.cornell.edu/cfr/text/40/141.710", "Extra treatment for some sources"),
+            "RTCR2" to Source("Coliform assessments, 40 CFR 141.859", "https://www.law.cornell.edu/cfr/text/40/141.859", "Level 1 and Level 2"),
+            "PN" to Source("Public notice, 40 CFR 141.203", "https://www.law.cornell.edu/cfr/text/40/141.203", "Tier 2 notices and calling the state"),
+            "PFAS" to Source("EPA on removing PFAS", "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies", "Carbon, ion exchange, membranes"),
             "WAC490" to Source("Washington rule WAC 246-290-490", "https://app.leg.wa.gov/WAC/default.aspx?cite=246-290-490", "Cross-connection control"),
         )
 
@@ -73,7 +106,7 @@ object Sources {
         )
 
     /** Rules of one state, which are only asked there. */
-    private val stateOnly = mapOf("WISHA" to "WA", "WAC230" to "WA", "WAC490" to "WA")
+    private val stateOnly = listOf("WISHA", "WAC230", "WAC490", "WAC033", "WAC034", "WAC292")
 
     /** Reads "IN 62", "RTCR" or "GENERAL", which gives null. */
     fun reference(code: String): Reference? {
@@ -84,5 +117,5 @@ object Sources {
         return Reference(source, parts.getOrNull(1)?.toInt())
     }
 
-    fun stateOf(code: String): String? = stateOnly[code]
+    fun stateOf(code: String): String? = WASHINGTON.takeIf { code.substringBefore(" ") in stateOnly }
 }

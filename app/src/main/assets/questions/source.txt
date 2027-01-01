@@ -1,0 +1,279 @@
+? Water cycle | WI 33 | T1
+What is an aquifer?
+= A layer of rock or soil that holds water ~ Sand, gravel and cracked rock make good ones.
+- A lake behind a dam ~ That is a reservoir.
+- A pipe that carries water to a city ~ That is an aqueduct.
+- A layer of thick clay that no water can pass through ~ That is a confining layer.
+
+? Water cycle | AKG 17 | T1
+What makes an aquifer a confined one?
+= It lies under a layer that water can hardly pass ~ It is under pressure, so the water rises in a well. It is often better protected from the surface.
+- One that is fenced in ~ Fences protect the wellhead.
+- Its top is the water table, which rises and falls with rain ~ That is an unconfined aquifer.
+- One that has run dry ~ It would then be a depleted aquifer.
+
+? Surface water | GENERAL | T1
+How does surface water usually differ from groundwater?
+= It has more turbidity and germs, and changes quickly ~ Rain, runoff and seasons affect it within hours.
+- It has more dissolved minerals, and stays the same all year ~ Groundwater usually has more, from its long contact with rock.
+- Its temperature never changes ~ That is closer to groundwater.
+- It needs no filtration ~ Nearly all surface water has to be filtered.
+
+? Surface water | AKG 157 | T1
+What is groundwater under the direct influence of surface water?
+= Groundwater that surface water reaches quickly ~ It can carry Giardia and other surface germs, so it is treated like surface water.
+- Groundwater that is pumped into a lake or river for storage ~ The influence goes the other way.
+- Water in any well deeper than 100 feet ~ Depth alone doesn't decide it.
+- Rain that falls on a well house ~ Rain has to get into the aquifer to matter.
+
+? Lakes | PA23 22 | T1
+What is thermal stratification of a lake?
+= Warm water floats on cold water in layers ~ The bottom layer can run out of oxygen and release iron, manganese and odors.
+- The whole lake freezes at once ~ It freezes from the top down.
+- The lake is the same temperature all through ~ That is what happens at turnover.
+- The lake is heated by a power plant ~ That isn't what the word means.
+
+? Lakes | NM 137 | T1
+Why does water quality often get worse in autumn at a lake intake?
+= The lake turns over and bottom water mixes in ~ As the surface cools, it sinks and stirs up what has collected below.
+- Fish leave the lake ~ They don't.
+- The water gets too warm ~ It cools in autumn.
+- Chlorine from the plant flows back to the lake ~ It doesn't.
+
+? Lakes | NM 138 | T1
+What is the benefit of an intake tower with gates at several depths?
+= The operator can choose the best water ~ Algae gather near the top, and iron and manganese near the bottom.
+- The tower makes electricity ~ That takes turbines.
+- All gates are kept open, for more flow ~ That would mix good and bad water.
+- Boats can tie up to it ~ Boats are kept away from intakes.
+
+? Algae | PA21 12 | T1
+What do heavy algae growths cause at a treatment plant?
+= Taste, odor and clogged filters ~ They also push the pH up in daytime and can use up oxygen at night.
+- Hard water ~ They don't add calcium.
+- High fluoride ~ Algae don't add it.
+- Less need for disinfection ~ Algae raise the chlorine demand.
+
+? Algae | GENERAL | T1
+Which two nutrients feed algae the most?
+= Phosphorus and nitrogen ~ They come from fertilizer, manure and sewage.
+- Iron and lead ~ Algae need a trace of iron, but not lead.
+- Chlorine and fluoride ~ Chlorine kills algae.
+- Calcium and sodium ~ These aren't what triggers a bloom.
+
+? Algae | PA23 23 | T1
+Which chemical has long been used to control algae in reservoirs?
+= Copper sulfate ~ Too much can harm fish, and dying algae can release toxins, so it is treated in sections and early.
+- Alum ~ It removes particles at the plant.
+- Sodium chloride ~ Salt would ruin the water.
+- Sodium thiosulfate ~ It removes chlorine.
+
+? Germs | AKG 32 | T1
+Which of these is a protozoan that forms tough cysts?
+= Giardia ~ Cryptosporidium is another one. Both come from animals and people.
+- E. coli ~ That is a bacterium.
+- Hepatitis A ~ That is a virus.
+- Legionella ~ That is a bacterium that grows in warm plumbing.
+
+? Germs | AKG 206 | T1
+Which germs are the smallest?
+= Viruses ~ They can slip through filters and even soil, so disinfection matters most for them.
+- Bacteria ~ They are about ten times larger.
+- Giardia cysts ~ They are about a thousandth of a centimeter, far larger.
+- Algae ~ Many can be seen in a simple microscope.
+
+? Wells | AK3 33 | T1
+What is the static water level of a well?
+= Its level when the pump has long been off ~ It shows how the aquifer is doing over the years.
+- Its level while the pump runs at its normal rate ~ That is the pumping level.
+- The depth of the pump ~ The pump hangs below the water.
+- The bottom of the well ~ That is the total depth.
+
+? Wells | MIL 29 | T1
+A well is pumped hard. What is the cone of depression around it?
+= The dip in the water table ~ If two cones overlap, the wells take water from each other.
+- The funnel used to pour in chlorine ~ Soil can sink after years of heavy pumping, but that is called subsidence.
+- The bottom of a settling basin ~ Some are cone-shaped, but that isn't it.
+- The collapsed soil at the surface ~ That is about pressure.
+
+? Wells | PADC1 31 | T1
+What does a well's grout seal do?
+= It keeps surface water out of the well ~ It fills the space between the casing and the hole, so water can't run down beside the casing.
+- It holds up the pump and its drop pipe ~ The drop pipe does.
+- It filters sand ~ The screen and gravel pack do.
+- It softens the water ~ It has no effect on hardness.
+
+? Wells | AKG 47 | T1
+What should the ground around a wellhead look like?
+= Sloped away from the casing ~ The casing should also end well above ground. Flood water and spills must not pond at the well.
+- Level with the casing, with plants for shade ~ Roots and ponding water are a risk.
+- Sloped toward the casing, to collect rain ~ That leads dirt to the well.
+- Covered with fertilizer ~ That is a source of nitrate.
+
+? Source protection | PADC1 18 | T1
+What is a wellhead protection area?
+= Land around a well where pollution could reach it ~ Septic systems, fuel tanks and farm chemicals there need special care.
+- The roof of the well house and the gutters that drain it ~ It protects the equipment.
+- The fence around the pump ~ It is only part of security.
+- The paint on the casing ~ It protects steel, not the aquifer.
+
+? Source protection | PA23 28 | T1
+Which source of pollution is a nonpoint source?
+= Runoff from farm fields ~ It comes from a wide area, which makes it hard to trace and control.
+- A factory's discharge pipe ~ That is a point source.
+- A sewage plant's outfall ~ That is a point source.
+- A leaking fuel tank ~ It can be traced to one spot.
+
+? Source protection | WI 63 | T1
+Why is nitrate in well water dangerous to babies?
+= It keeps their blood from carrying oxygen ~ This is called blue baby syndrome. Boiling makes it worse, as the nitrate gets concentrated.
+- It damages their teeth ~ That isn't what nitrate does.
+- It makes them allergic to milk ~ It doesn't.
+- It harms them only if they bathe in it ~ The danger is in drinking it.
+
+? Source protection | GENERAL | T1
+A tanker spills fuel into the river 5 miles above the intake. What should the plant do first?
+= Close the intake ~ Use stored water, find out when the spill will pass, and test before you open again.
+- Double the chlorine dose ~ Chlorine doesn't remove fuel.
+- Raise the intake flow to fill up quickly ~ That could draw the fuel in.
+- Wait for a smell at the tap ~ Then it is too late.
+
+? Chemistry | NM 27 | T2
+What makes rainwater pick up hardness as it passes through the ground?
+= It absorbs carbon dioxide and dissolves limestone ~ Carbon dioxide from the soil makes the water slightly acidic.
+- It gets warmer and boils ~ It doesn't get that warm.
+- It loses all of its oxygen ~ That helps iron dissolve, not limestone.
+- Clay filters minerals out of the air and into the water ~ Clay can hold some minerals back.
+
+? Chemistry | AKG 101 | T2
+Well water smells of rotten eggs. Which gas is in it?
+= Hydrogen sulfide ~ It is poisonous and corrosive as well. Aeration or an oxidant takes it out.
+- Methane ~ It has no smell, and can explode.
+- Carbon dioxide ~ It has no smell.
+- Radon ~ It has no smell, and is radioactive.
+
+? Chemistry | EPA | T2
+Which contaminant comes mainly from natural rock and has a limit of 0.010 mg/L?
+= Arsenic ~ It raises the risk of cancer over a lifetime and can't be seen or tasted.
+- Nitrate ~ Its limit is 10 mg/L, and it comes mostly from fertilizer and waste.
+- Chloramine ~ It is added as a disinfectant.
+- Trihalomethane ~ It forms during disinfection.
+
+? Lakes | GENERAL | T2
+In summer, a lake's pH rises from 7.8 in the morning to 9.2 in the afternoon. Why?
+= Algae use up carbon dioxide in sunlight ~ At night they give it off again and the pH falls. Coagulation has to follow these swings.
+- The sun evaporates the acids from its surface ~ That isn't how it works.
+- Boats stir up chlorine ~ Lakes have none.
+- Fish eat the alkalinity ~ They don't.
+
+? Lakes | GENERAL | T2
+Why might a utility blow air into the bottom of its reservoir?
+= To keep oxygen down there ~ Then iron and manganese stay solid. Mixing also breaks up the warm layer that some algae love.
+- To warm the water for winter ~ Air doesn't carry much heat.
+- To push water toward the intake ~ Gravity and pumps do that.
+- To remove hardness ~ Air doesn't do that.
+
+? Wells | GENERAL | T2
+A well's specific capacity has fallen from 20 to 12 gpm per foot, but the static level hasn't changed. What is likely?
+= The screen or gravel pack is clogging ~ Scale or iron bacteria make it harder for water to get in. Cleaning may bring it back.
+- The aquifer is drying up ~ Then the static level would have dropped too.
+- The pump has become stronger ~ A pump doesn't change the specific capacity.
+- It has rained too much ~ That would raise the static level.
+
+? Supply | PADC1 38 | T2
+What is the safe yield of a source?
+= The most that can be taken each year without running it down ~ Taking more lowers the water table or the reservoir over time.
+- The amount that can be pumped on the busiest day with all pumps running ~ That is a matter of pump size.
+- The amount that is free of germs ~ Yield is about quantity.
+- The amount that is left after a leak ~ That is about losses.
+
+? Watershed | GENERAL | T3
+A wildfire burned a third of a plant's watershed. What should the plant get ready for?
+= Muddy runoff with more organics after rain ~ It also brings metals and nutrients, and can go on for years. Plan for more coagulant, sludge and testing.
+- Clearer water, as fewer leaves fall into the river ~ Bare soil washes away.
+- Softer water that needs no alum ~ It usually needs more.
+- No change, as fire kills the germs ~ The problem is erosion.
+
+? Watershed | GENERAL | T3
+Which animals in a watershed are a known source of Giardia?
+= Beavers ~ People, dogs and cattle can carry it too.
+- Trout ~ Fish aren't known to spread it.
+- Honeybees ~ They don't carry it.
+- Earthworms ~ They don't.
+
+? Watershed | GENERAL | T3
+Invasive mussels are found at the lake where a plant has its intake. What is the danger?
+= They cover and clog screens, pipes and pumps ~ They multiply fast. Plants feed an oxidant at the intake to keep them from settling.
+- They make the water salty ~ They don't.
+- They eat through steel ~ They attach to it.
+- They add chlorine to the lake, which corrodes the pumps ~ They don't.
+
+? Watershed | GENERAL | T3
+Which land use upstream is most likely to bring Cryptosporidium?
+= Cattle and calf operations ~ Infected calves shed enormous numbers, and rain carries them to the river.
+- A solar farm ~ It has no animals.
+- A quarry ~ It brings turbidity rather than Cryptosporidium.
+- A forest without roads ~ Wildlife adds some, but far less.
+
+? Algae | GENERAL | T3
+A bloom of blue-green algae (cyanobacteria) covers the lake. Why isn't a large chlorine dose at the intake the best first answer?
+= It can burst the cells and release their toxins ~ Whole cells can be settled and filtered out. Dissolved toxin takes carbon or a strong oxidant after the filters.
+- Chlorine makes the algae grow faster ~ It kills them.
+- Chlorine doesn't dissolve in lake water ~ It does.
+- The algae would turn the chlorine into salt ~ That isn't the problem.
+
+? Supply | GENERAL | T3
+What does a rule curve tell the operator of a reservoir?
+= How much water to hold at each time of the year ~ It balances floods, droughts, fish and supply.
+- How much chlorine to add in each month of the year ~ Dose depends on the water.
+- How fast the pumps wear out ~ That is in the maintenance records.
+- How deep the intake pipe is ~ A drawing shows that.
+
+? Chemistry | GENERAL | T3
+Bromide in a river rises when the flow is low. Why should a plant that chlorinates care?
+= It makes more and heavier byproducts ~ Bromide turns into bromoform and its relatives, which weigh more and push TTHM up.
+- It makes the water too soft to treat in winter ~ It doesn't.
+- It uses up the fluoride ~ It doesn't.
+- It feeds Giardia ~ It doesn't.
+
+? Watershed | LT2 | T4
+How does EPA's LT2 rule decide whether a surface water plant needs extra treatment for Cryptosporidium?
+= By the average count in its source water ~ The results put it in one of four bins. Higher bins need more treatment.
+- By the age of its filters ~ Age isn't part of it.
+- By the number of its customers ~ Size decides the schedule, not the bin.
+- By the color of its water ~ Color isn't part of it.
+
+? Supply | GENERAL | T4
+A utility wants to add a well to its river supply. Why should the blend be studied first?
+= Mixing different waters can upset pipe scale and chemistry ~ Changed pH, alkalinity or chloride can release lead, copper or rusty water.
+- Well water can't flow in the same pipes as river water for long ~ It can.
+- Blends are forbidden ~ They are common.
+- The river would dry up ~ Using a well takes load off the river.
+
+? Supply | GENERAL | T4
+What is aquifer storage and recovery?
+= Putting treated water underground and pumping it back later ~ It stores water from wet months for dry ones.
+- Pumping an aquifer dry and then letting it rest for a few years ~ That can damage it for good.
+- Keeping spare pumps in a vault ~ That is an inventory.
+- Lining an aquifer with concrete ~ That isn't possible.
+
+? Watershed | GENERAL | T4
+Which step protects a source best over the long run?
+= Working with landowners upstream ~ Buffers, fencing and land purchases keep pollution out, which is cheaper than removing it.
+- Buying a bigger chlorinator ~ It treats the result and not the cause.
+- Testing the river once a year ~ Testing doesn't stop pollution.
+- Moving the office closer to the river ~ That protects nothing.
+
+? Chemistry | GENERAL | T4
+Snow melt drops a river's alkalinity from 60 to 12 mg/L within days. What should the plant prepare for?
+= Poor floc and a falling pH ~ Alum needs alkalinity to work, and the finished water gets more corrosive.
+- Heavy scale in the pipes ~ Soft water with low alkalinity doesn't leave scale.
+- More hardness ~ Snow melt is soft.
+- Less need for disinfection, as the water is so clean ~ Cold water needs more contact time.
+
+? Climate | GENERAL | T4
+Seawater is moving up an estuary toward the intake during a drought. Which measurement gives the first warning?
+= Conductivity ~ It rises at once with salt, and can be read online.
+- Turbidity ~ Salt is dissolved and doesn't scatter light.
+- Coliform ~ Salt doesn't bring coliform.
+- Color ~ Salt has no color.

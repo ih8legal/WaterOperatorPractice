@@ -29,7 +29,6 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.Screen
 import io.github.ih8legal.waterprep.StudyModel
-import io.github.ih8legal.waterprep.study.Area
 import io.github.ih8legal.waterprep.study.Uses
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -42,16 +41,17 @@ private const val DAY_MS = 86_400_000L
 fun HomeScreen(model: StudyModel) {
     var picking by rememberSaveable { mutableStateOf(false) }
     val saved = model.saved
-    Page("Distribution Class I", onBack = null) {
+    Page("Water operator practice", onBack = null) {
         TestDate(model) { picking = true }
         TestPlace(model)
+        TestCert(model)
         Today(model)
         ReminderPanel(model)
         ChoicesPanel(model)
 
         Text("What you'd remember today", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
         Panel {
-            Area.entries.forEach { area ->
+            model.cert.areas.forEach { area ->
                 val part = model.remembered(area)
                 Column(
                     Modifier.fillMaxWidth().clickable(onClickLabel = "Practice ${area.title}") { model.startArea(area) }.padding(vertical = 8.dp),
@@ -70,20 +70,24 @@ fun HomeScreen(model: StudyModel) {
         Text("More practice", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))
         Panel {
             val exam = saved.exam
-            val last = saved.results.lastOrNull()
+            val last = saved.results.lastOrNull { it.cert == model.cert }
+            val size = model.cert.outline(model.place).size
             Line(
-                "Mock exam",
+                if (exam != null && exam.cert != model.cert) "Mock exam, ${exam.cert.name(model.place)}" else "Mock exam",
                 when {
                     exam != null -> "${exam.answered} of ${exam.questions.size} answered. Tap to go on."
-                    last != null -> "100 questions. Last score: ${last.score}"
-                    model.place?.uses == Uses.Own -> "100 questions, split like the national exam"
-                    else -> "100 questions, split like the real one"
+                    last != null -> "$size questions. Last score: ${last.score * 100 / last.total}%"
+                    !model.cert.splitIsPublished -> "$size questions. The real split isn't published"
+                    model.place?.uses == Uses.Own -> "$size questions, split like the national exam"
+                    else -> "$size questions, split like the real one"
                 },
                 model::openExam,
             )
             HorizontalDivider()
-            Line("Math", "10 problems with the formula sheet at hand", model::startMath)
-            HorizontalDivider()
+            if (model.cert.hasMath) {
+                Line("Math", "10 problems with the formula sheet at hand", model::startMath)
+                HorizontalDivider()
+            }
             Line("My cards", if (saved.cards.isEmpty()) "Add questions that you missed elsewhere" else "${saved.cards.size} in your reviews") { model.open(Screen.Cards) }
             HorizontalDivider()
             Line("Flagged questions", if (saved.flagged.isEmpty()) "Ones that you think are wrong" else "${saved.flagged.size} to check") { model.open(Screen.Flagged) }
@@ -130,6 +134,18 @@ private fun TestPlace(model: StudyModel) {
             Text(place?.summary ?: "Using the national exam's outline", color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         TextButton({ model.open(Screen.Places) }) { Text(if (place == null) "Set state" else "Details") }
+    }
+}
+
+@Composable
+private fun TestCert(model: StudyModel) {
+    val cert = model.cert
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(cert.fullName(model.place), style = MaterialTheme.typography.titleMedium)
+            Text(cert.about, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        TextButton({ model.open(Screen.Certs) }) { Text("Change exam") }
     }
 }
 

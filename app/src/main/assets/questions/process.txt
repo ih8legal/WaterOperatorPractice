@@ -1,0 +1,566 @@
+? Treatment overview | PA14 11 | T1
+In which order does a conventional plant treat surface water?
+= Coagulation, flocculation, sedimentation, filtration, disinfection ~ Each step gets the water ready for the next one.
+- Filtration, coagulation, disinfection, sedimentation, flocculation ~ Unsettled floc would clog a filter that came first.
+- Flocculation, coagulation, filtration, sedimentation, disinfection ~ Floc can't form until the coagulant has been mixed in.
+- Disinfection, sedimentation, flocculation, coagulation, filtration ~ Settling works only after the particles have been made larger.
+
+? Treatment overview | NM 157 | T1
+What does direct filtration leave out?
+= Sedimentation ~ The floc goes straight to the filters, so it only suits raw water with low turbidity.
+- Coagulation ~ A coagulant is still needed so the filter can catch the particles.
+- Disinfection ~ All filtered surface water still has to be disinfected.
+- Backwashing ~ Direct filters need washing even more often, as they catch all of the solids.
+
+? Coagulation | NM 141 | T1
+Why don't the tiniest particles in raw water settle by themselves?
+= Their negative charges push each other apart ~ These colloids stay suspended until a coagulant cancels the charge.
+- They are lighter than air ~ They are heavier than water, but far too small to sink in useful time.
+- They dissolve as soon as the water moves ~ Dissolved matter isn't a particle any more.
+- Chlorine holds them up ~ They stay suspended with or without chlorine.
+
+? Coagulation | PA15 26 | T1
+What is the purpose of the rapid mix?
+= To spread the coagulant quickly and evenly ~ The coagulant reacts within seconds, so it has to be everywhere at once.
+- To build large floc ~ Fast mixing would tear large floc apart. Building it takes slow stirring.
+- To add oxygen to the water before it gets to the filters ~ Aeration does that.
+- To settle out sand and grit ~ Settling takes still water.
+
+? Coagulation | PA14 31 | T1
+What happens in the flocculation basin?
+= Slow stirring makes small particles bump together and grow ~ The speed has to be gentle enough not to break the floc.
+- Violent mixing breaks the particles up ~ That is the opposite of what is wanted.
+- Chlorine gas is dissolved into the water by slowly turning paddles ~ That happens at the chlorinator.
+- Water passes down through sand ~ That is filtration.
+
+? Coagulation | PA15 35 | T1
+What is alum?
+= Aluminum sulfate, a common coagulant ~ It forms a sticky floc that gathers particles, and it uses up some alkalinity.
+- Calcium hypochlorite, a dry disinfectant ~ That is a chlorine product.
+- Sodium fluoride, added for teeth ~ That is a fluoride product.
+- Calcium hydroxide, used to raise pH ~ That is hydrated lime.
+
+? Coagulation | PA14 26 | T1
+What does alum do to the pH and the alkalinity of the water?
+= It lowers both ~ Alum uses up about half a milligram of alkalinity for each milligram added. With too little alkalinity, no good floc forms.
+- It raises both ~ Lime and soda ash do that.
+- It raises the pH and lowers the alkalinity ~ The two fall together.
+- It changes neither ~ Alum acts as an acid in water.
+
+? Coagulation | PA14 89 | T1
+What is a jar test for?
+= To find the coagulant dose that works best now ~ Several doses are tried side by side, and the clearest jar wins.
+- To find the chlorine residual ~ That takes a DPD test.
+- To count bacteria ~ That takes a coliform test.
+- To check the plant's flow meter against a known volume ~ A jar test doesn't measure the plant's flow.
+
+? Coagulation | PA14 98 | T1
+The raw water turns muddy after a storm. What should the operator do first about the coagulant?
+= Run a jar test and adjust the dose ~ Turbidity, pH and temperature all changed, so yesterday's dose no longer fits.
+- Double the dose and leave it there ~ Too much coagulant can make things worse.
+- Turn it off until the water clears ~ Then the filters would have to take the mud untreated.
+- Keep the same dose, as the plant was designed for it ~ The dose depends on the water, not on the plant.
+
+? Coagulation | PA14 24 | T1
+How does very cold water affect coagulation and settling?
+= Floc forms slowly and settles poorly ~ Cold water is thicker and its reactions are slower. A polymer or a different dose can help.
+- Floc forms faster and sinks faster ~ That is the opposite.
+- It has no effect, as alum works the same at any temperature ~ Alum is known for its trouble in cold water.
+- The water needs no coagulant in winter ~ Particles are still there.
+
+? Sedimentation | NM 155 | T1
+What makes floc settle in a sedimentation basin?
+= Gravity pulls the floc down in slow-moving water ~ Floc settles only where the water is slow. Anything that stirs the basin spoils this.
+- Air bubbles attach to the floc and carry it down to the floor ~ Bubbles carry floc up, which is how dissolved air flotation works.
+- Chlorine makes the floc heavier ~ Chlorine doesn't add weight.
+- The filter pulls the floc out ~ The filter comes afterward.
+
+? Sedimentation | PA14 34 | T1
+What is short-circuiting in a basin?
+= Part of the water rushes through faster than it should ~ Wind, temperature layers or poor baffles cause it, and floc gets carried out.
+- An electrical fault in the motor of the sludge collector ~ The word means something else here.
+- A basin that is drained too quickly ~ Draining isn't short-circuiting.
+- Sludge that turns black from lack of air ~ That is septic sludge.
+
+? Sedimentation | MIL 159 | T1
+Why must sludge be removed from a sedimentation basin regularly?
+= It can rot, release gas and rise, and it takes up room ~ A full basin settles worse, and septic sludge gives the water tastes and odors.
+- It makes the water too soft ~ Sludge doesn't change hardness that way.
+- It raises the chlorine residual ~ Sludge uses up chlorine.
+- It raises the water's pH above 10 and softens it too much ~ It doesn't.
+
+? Filtration | NM 147 | T1
+What does a granular filter mainly remove?
+= Fine particles and floc that didn't settle ~ It also takes out many of the germs that stick to them.
+- Dissolved salt ~ That takes reverse osmosis or a similar process.
+- Hardness ~ That takes softening.
+- Dissolved chlorine and its disinfection byproducts ~ A sand filter isn't for that.
+
+? Filtration | PA22 81 | T1
+When is it time to backwash a filter?
+= When head loss, turbidity or run time reaches its limit ~ Whichever comes first decides.
+- Once a year, in spring ~ Most rapid filters need it every day or few days.
+- Only when the filter stops completely and no water comes out ~ By then, turbidity has long broken through.
+- Whenever the raw water is clear ~ Clear raw water makes runs longer.
+
+? Filtration | PA22 81 | T1
+What does a rising head loss across a filter tell you?
+= The filter is filling up with particles ~ The water has to push harder to get through the clogged media.
+- The filter media has been washed away ~ Then the head loss would fall.
+- The chlorine dose is too low ~ Chlorine has nothing to do with head loss.
+- The clearwell is empty ~ The clearwell level doesn't show clogging.
+
+? Filtration | PA14 67 | T1
+What is turbidity breakthrough?
+= Particles start to pass through the filter ~ It calls for a backwash at once, even if the head loss is still low.
+- A filter cracks its concrete wall ~ The word is about water quality, not the structure.
+- The raw water clears up after a storm ~ That is good news for the plant.
+- The backwash water turns clear ~ That shows the filter is clean.
+
+? Filtration | NM 161 | T1
+What should the media do during a good backwash?
+= Lift and expand, so that the grains rub each other clean ~ Too little flow leaves dirt behind. Too much washes the media away.
+- Stay packed tightly, so that the water jets through its gaps ~ Packed media doesn't get clean.
+- Wash out into the trough ~ Lost media has to be replaced.
+- Turn over so that the gravel is on top ~ Disturbed gravel ruins the filter.
+
+? Filtration | PA14 75 | T1
+Why is the first water after a backwash sent to waste?
+= Turbidity is high until the filter settles down ~ This ripening period can last several minutes to half an hour.
+- It has too much chlorine for the pipes ~ Backwashing doesn't add that much.
+- It is too cold to drink ~ Its temperature hardly changes.
+- It would overfill the clearwell ~ Level isn't the reason.
+
+? Filtration | AK4 30 | T1
+What are mudballs?
+= Lumps of dirt and media from poor backwashing ~ They grow, sink and block parts of the filter.
+- Balls of clay that are added as a coagulant aid ~ Clay can be an aid, but it isn't added as balls.
+- Lime deposits in the chemical feeder ~ Those are scale.
+- Air pockets under the filter ~ That is air binding.
+
+? Filtration | PA17 17 | T1
+What does most of the cleaning in a slow sand filter?
+= A living layer on top of the sand, called the schmutzdecke ~ It takes weeks to grow. That is why the filter is scraped now and then instead of backwashed.
+- A coagulant that is added just ahead of the sand every few hours ~ Slow sand filters run without a coagulant.
+- A layer of carbon under the sand ~ The cleaning happens at the top.
+- Strong backwashing every day ~ They aren't backwashed.
+
+? Disinfection | AK4 17 | T1
+What is the goal of disinfection?
+= To kill or inactivate disease-causing germs ~ It doesn't have to sterilize the water, which would mean killing everything.
+- To remove all of the minerals and dissolved gases ~ That is demineralization.
+- To make the water sterile ~ Drinking water isn't sterile.
+- To clear up muddy water ~ That is for coagulation and filtration.
+
+? Disinfection | PA25 60 | T1
+In CT, what do the C and the T stand for?
+= Disinfectant residual and contact time ~ Multiply mg/L by minutes. A lower residual can be made up for by more time.
+- Chlorine dose and temperature of the water ~ The residual counts, not the dose. Temperature decides how much CT is needed.
+- Coagulant and turbidity ~ These belong to other steps.
+- Coliform count and tests ~ CT isn't about counting.
+
+? Disinfection | AKG 84 | T1
+At which pH does free chlorine kill germs best?
+= At a pH below 7.5 ~ More of it is hypochlorous acid then, which is far stronger than hypochlorite ion.
+- At a pH above 9 ~ Nearly all of it is the weaker hypochlorite ion there.
+- At a pH of exactly 8.3 ~ 8.3 is a mark for alkalinity tests.
+- pH makes no difference ~ It makes a big difference for free chlorine.
+
+? Disinfection | AKG 85 | T1
+What is the main drawback of ultraviolet light as the only disinfectant?
+= It leaves no residual to protect the pipes ~ So chlorine or chloramine is usually added afterward.
+- It makes the water salty ~ UV adds nothing to the water.
+- It doesn't work on Cryptosporidium ~ That is one of its greatest strengths.
+- It needs hours of contact ~ The exposure takes only seconds.
+
+? Disinfection | PA27 9 | T1
+Why must ozone be made at the plant?
+= It falls apart within minutes and can't be stored ~ It is made from air or oxygen with an electric discharge.
+- It is too heavy to ship ~ It is a gas, and weight isn't the problem.
+- It freezes in cylinders ~ Stability is the issue, not freezing.
+- It is only allowed in summer, when algae are in season ~ It is used all year.
+
+? Iron and manganese | AK4 35 | T1
+Well water is clear at the tap but turns rusty after it stands. What does it contain?
+= Dissolved iron that turns solid in air ~ Aeration or an oxidant does this on purpose at the plant, and a filter takes the particles out.
+- Chlorine that evaporates ~ Chlorine leaves without a color.
+- Fluoride that settles out ~ Fluoride stays dissolved.
+- Algae that grow overnight ~ Algae need light and time, and aren't rust-colored.
+
+? Iron and manganese | AKG 45 | T1
+Customers find black specks and stains on their laundry. Which metal is the likely cause?
+= Manganese ~ Iron stains are red or brown.
+- Calcium ~ Calcium leaves white scale.
+- Copper ~ Copper leaves blue or green stains.
+- Aluminum ~ Aluminum can make the water cloudy, but it doesn't stain black.
+
+? Iron and manganese | PA22 53 | T1
+What does a sequestering agent such as polyphosphate do for iron?
+= It holds the iron in solution so it doesn't stain ~ The iron stays in the water, so this only suits low levels.
+- It removes the iron as sludge ~ Oxidation and filtration remove it.
+- It turns the iron into chlorine, which then disinfects the water ~ That isn't possible.
+- It kills iron bacteria ~ That takes a disinfectant.
+
+? Softening | AKG 212 | T1
+Which two minerals cause most of the hardness in water?
+= Calcium and magnesium ~ They form scale and keep soap from lathering.
+- Sodium and potassium ~ Softened water has more sodium, and isn't hard.
+- Iron and chlorine ~ Iron stains, and chlorine isn't a mineral.
+- Fluoride and nitrate ~ Neither causes hardness.
+
+? Softening | AKG 74 | T1
+How does an ion exchange softener work?
+= Its resin trades sodium for calcium and magnesium ~ When the resin is used up, it is rinsed with strong salt water.
+- It settles the hardness out with lime ~ That is lime softening.
+- It strains the hardness out with a deep bed of very fine sand ~ Dissolved minerals pass through sand.
+- It boils the hardness off ~ Boiling leaves minerals behind.
+
+? Fluoride | GENERAL | T1
+What fluoride level does the US Public Health Service recommend for drinking water?
+= 0.7 mg/L ~ It helps prevent tooth decay with little risk of spots on the teeth.
+- 4.0 mg/L ~ That is EPA's enforceable limit, far above the recommended level.
+- 0.07 mg/L ~ That is too little to help.
+- 7.0 mg/L ~ That is far above the limit and harmful.
+
+? Taste and odor | PA23 54 | T1
+What is powdered activated carbon used for at a treatment plant?
+= To soak up chemicals that cause taste and odor ~ It is often added at the intake or rapid mix, and comes out with the sludge.
+- To raise the chlorine residual before the water leaves ~ Carbon removes chlorine.
+- To soften the water ~ Hardness isn't removed by carbon.
+- To raise the water's pH ~ Lime or soda ash does that.
+
+? Aeration | AK4 35 | T1
+Which problem can aeration help with?
+= Gases such as hydrogen sulfide, and dissolved iron ~ Air drives out the gas, and its oxygen turns the iron solid.
+- Hardness ~ Calcium and magnesium don't leave with air.
+- Nitrate ~ It stays dissolved.
+- Cryptosporidium, and other germs that chlorine can't kill ~ Air doesn't kill it.
+
+? Corrosion control | PA20 5 | T1
+Which chemical raises the pH of corrosive water?
+= Soda ash ~ Lime and caustic soda do as well. Less corrosive water dissolves less lead and copper.
+- Alum ~ It lowers the pH.
+- Carbon dioxide ~ It forms a weak acid.
+- Chlorine gas ~ It forms acids in water and lowers the pH.
+
+? Membranes | NM 203 | T1
+Which membrane process can take dissolved salt out of water?
+= Reverse osmosis ~ It pushes water through a membrane so tight that most dissolved minerals stay behind.
+- Microfiltration ~ Its pores are far too large to hold back salt.
+- Ultrafiltration ~ It stops viruses, but not salt.
+- A cartridge filter ~ It strains out particles only.
+
+? Coagulation | PA21 60 | T2
+What does a polymer do as a coagulant aid?
+= It ties small floc together into larger, tougher floc ~ Its long chains form bridges. A little goes a long way, and too much clogs the filters.
+- It raises the alkalinity ~ Lime, soda ash or bicarbonate does.
+- It oxidizes iron and manganese so that they turn solid ~ That takes an oxidant.
+- It replaces the disinfectant ~ A polymer doesn't kill germs.
+
+? Coagulation | PA14 26 | T2
+Raw water has 12 mg/L of alkalinity, and the plant feeds 30 mg/L of alum. Floc is weak and the pH keeps dropping. What is the best fix?
+= Add lime or soda ash for alkalinity ~ 30 mg/L of alum uses up about 15 mg/L of alkalinity, which is more than the water has.
+- Add more alum ~ That uses up even more alkalinity.
+- Slow down the rapid mix ~ Slow mixing makes coagulation worse and adds no alkalinity.
+- Add chlorine gas ~ It would lower the pH even more.
+
+? Coagulation | PA14 37 | T2
+How does ferric chloride compare with alum?
+= It works over a wider pH range and makes heavier floc ~ It is also more corrosive, and stains whatever it touches.
+- It works only at a pH above 11 ~ It works well from about 4 to 9.
+- It needs no mixing ~ All coagulants need a good rapid mix.
+- It raises the water's alkalinity, so no lime is ever needed ~ It uses alkalinity up, as alum does.
+
+? Sedimentation | PA14 49 | T2
+What do tube settlers or inclined plates do for a basin?
+= They shorten the distance that floc has to fall ~ The floc only has to reach the nearest surface, so the same basin can treat more water.
+- They heat the water a little to speed up the settling ~ They have no heater.
+- They mix the chemicals more evenly ~ They would fill up if mixed.
+- They replace the sludge collector ~ The sludge still has to be removed.
+
+? Sedimentation | PA14 55 | T2
+Floc is pulled up and over the outlet weirs, although the rest of the basin looks clear. What is the likely reason?
+= The flow over each foot of weir is too high ~ Fast water at the weirs lifts settled floc. More weir length or less flow helps.
+- The weirs are too long ~ Longer weirs make the flow gentler.
+- The sludge blanket is too thin to hold on to the floc ~ A thin blanket isn't easily lifted.
+- The coagulant is too dilute ~ That would show in the whole basin.
+
+? Filtration | PA14 68 | T2
+What is air binding in a filter?
+= Gas bubbles come out of the water and block the media ~ It happens when the pressure inside the bed falls below that of the air, often from running with too little water on top.
+- Air is trapped in the backwash pump and it loses its prime ~ That is a pump problem.
+- The air scour runs too long ~ Air scour is done during washing.
+- The filter dries out between uses ~ A dry bed can crack, but this is something else.
+
+? Filtration | NM 162 | T2
+In a dual media filter, why does the anthracite stay on top of the sand after a backwash?
+= Its grains are larger but lighter ~ They settle last. The coarse layer on top stores dirt and makes runs longer.
+- It floats on the water ~ It sinks, only more slowly.
+- It is glued to a screen ~ The layers are loose.
+- It is added again after each wash ~ It sorts itself out.
+
+? Filtration | PA15 47 | T2
+What does a unit filter run volume of 8,000 gal/ft² describe?
+= How much water each square foot treated between washes ~ It lets you compare runs at different flow rates.
+- How fast the filter is washed ~ That is the backwash rate, in gpm/ft².
+- How much water the filter box can hold when it is full to the top ~ That is its volume.
+- How much media was lost ~ Media loss is measured in inches.
+
+? Disinfection | NM 40 | T2
+What happens when chlorination passes the breakpoint?
+= Ammonia is used up, and added chlorine stays free ~ Before that point, chlorine turns into combined forms and then destroys them.
+- The chlorine turns into salt and hydrochloric acid at once ~ It doesn't.
+- The chlorine gas cylinder is empty ~ Breakpoint is about the water, not the cylinder.
+- The water begins to soften ~ Chlorine doesn't soften water.
+
+? Disinfection | AK4 4 | T2
+What do chlorine and natural organic matter form together?
+= Trihalomethanes and haloacetic acids ~ These byproducts grow with more organics, more chlorine and more time.
+- Chloramines ~ Those come from chlorine and ammonia.
+- Calcium carbonate and magnesium hydroxide ~ That is scale from hard water.
+- Ozone ~ Ozone is made from oxygen.
+
+? Disinfection | EPA | T2
+What is EPA's limit for the yearly average of total trihalomethanes?
+= 0.080 mg/L ~ The limit for five haloacetic acids is 0.060 mg/L.
+- 0.010 mg/L ~ That is the limit for arsenic.
+- 4.0 mg/L ~ That is the limit for fluoride, and for the chlorine residual as a yearly average.
+- 10 mg/L ~ That is the limit for nitrate as nitrogen.
+
+? Disinfection | GENERAL | T2
+Water gets colder in December. What happens to the CT that is needed with chlorine?
+= It goes up ~ Chlorine works more slowly in cold water, so it needs more residual or more time.
+- It goes down ~ Cold makes disinfection harder.
+- It stays the same, as CT has no link to temperature ~ The CT tables are sorted by temperature.
+- It no longer applies below 5°C ~ The tables go down to 0.5°C.
+
+? Membranes | PA19 67 | T2
+The pressure across a membrane unit climbs while its flow stays the same. What is happening?
+= The membranes are fouling ~ A backwash may bring the pressure down. If it doesn't, a chemical cleaning is due.
+- The membranes have torn ~ Then the pressure would fall and the turbidity would rise.
+- The water is getting warmer ~ Warm water passes more easily.
+- The feed pump has stopped ~ Then there would be no flow.
+
+? Residuals | GENERAL | T2
+What may the clear water from a backwash lagoon need before it goes into a river?
+= A discharge permit, and testing ~ Chlorine, solids and metals can harm fish, so the permit sets limits.
+- Nothing, because it came from the river ~ The plant has concentrated its solids and added chemicals.
+- Extra chlorine ~ Chlorine is toxic to fish and often has to be removed.
+- A new well ~ A well has nothing to do with it.
+
+? Coagulation | GENERAL | T3
+What is sweep coagulation?
+= A high dose forms a solid that traps particles as it falls ~ It works at a pH near 6 to 8 with alum, and makes more sludge than charge neutralization.
+- A low dose cancels the particles' charge so they can stick together ~ That is charge neutralization.
+- A machine sweeps the basin's floor ~ That is a sludge collector.
+- A polymer replaces all of the alum ~ That can be done, but it isn't the meaning.
+
+? Coagulation | PA14 47 | T3
+Jar tests show turbidity falling up to 25 mg/L of alum and rising again at 40 mg/L. What does the rise suggest?
+= The charge was reversed by too much coagulant ~ The particles became positive and push each other apart again.
+- The jars were stirred for too long at too high a speed ~ All of the jars are stirred alike.
+- The sand in the jars was dirty ~ There is no sand in a jar test.
+- Alum only works above 50 mg/L ~ It worked well at 25.
+
+? Coagulation | PA23 13 | T3
+How does enhanced coagulation take out more organic matter?
+= With more coagulant and a lower pH ~ Organic matter comes out best at about pH 5.5 to 6.5 with alum. That leaves less to form byproducts.
+- With less coagulant and a higher pH ~ That removes less.
+- With faster stirring in the flocculator ~ That breaks the floc.
+- With chlorine ahead of the coagulant ~ That forms more byproducts.
+
+? Coagulation | GENERAL | T3
+What does the G value describe?
+= How strongly the water is mixed ~ Rapid mixing uses a G of several hundred or more, flocculation about 10 to 100.
+- How clear the filtered water is ~ That is turbidity.
+- How deep the gravel layer is ~ That is a depth in inches.
+- How many grains of hardness there are ~ Grains per gallon is a hardness unit.
+
+? Coagulation | PA14 33 | T3
+Why do many flocculators turn more slowly from one stage to the next?
+= Floc gets larger and breaks more easily as it grows ~ This is called tapered flocculation.
+- The motors overheat in the later stages if they run at full speed ~ Speed is chosen for the floc.
+- The water gets colder on its way ~ It hardly changes.
+- The alkalinity is used up by then ~ That doesn't decide the speed.
+
+? Filtration | PA14 64 | T3
+What does a low uniformity coefficient say about filter media?
+= Its grains are nearly the same size ~ It expands evenly and lets dirt in deeper, so runs are longer.
+- Its grains are very dark ~ Color has nothing to do with it.
+- It has many different sizes ~ That is a high coefficient.
+- It wears out quickly ~ That is about hardness.
+
+? Filtration | EPA-TURB | T3
+In a conventional plant, what must the combined filter effluent be in 95% of each month's readings?
+= 0.3 NTU or less ~ It may never go above 1 NTU.
+- 5 NTU or less ~ That is an old limit for unfiltered water.
+- 1.0 NTU or less ~ 1 NTU is the most that is ever allowed, not the 95% mark.
+- 0.01 NTU or less ~ Hardly any meter can read that low.
+
+? Filtration | EPA-TURB | T3
+How often must each filter's turbidity be recorded at a conventional plant?
+= Every 15 minutes ~ One bad filter can hide in the combined flow, so each has its own meter.
+- Every 4 hours ~ That is for the combined effluent.
+- Once a day ~ A breakthrough lasts minutes to hours, and would be missed.
+- Once a week ~ That is far too seldom.
+
+? Filtration | GENERAL | T3
+Sand is found in the clearwell after a hard backwash. What should be checked first?
+= The filter's underdrain and gravel ~ Media in the clearwell has passed through the support layers, so something below is broken or has shifted.
+- The height of the wash troughs ~ Media lost over the troughs goes to waste, not to the clearwell.
+- The turbidity meter ~ A meter doesn't let sand through.
+- The coagulant pump ~ It can't move sand.
+
+? Disinfection | GENERAL | T3
+Why is T10 used for CT, and not the average detention time?
+= It is the time by which only the first 10% has left ~ So at least 90% of the water gets that much contact, even with short-circuiting.
+- It is the time at 10°C ~ The T doesn't stand for temperature.
+- It is always 10 minutes ~ It depends on the tank and the flow.
+- It is ten times the average time that the water stays there ~ It is shorter than the average.
+
+? Disinfection | GENERAL | T3
+A clearwell holds 200,000 gallons, and its baffling factor is 0.5. At 2,000 gpm, what is the contact time for CT?
+= 50 minutes ~ 200,000 ÷ 2,000 is 100 minutes, times 0.5.
+- 100 minutes ~ That leaves out the baffling factor.
+- 200 minutes ~ That divides by the factor instead of multiplying.
+- 25 minutes ~ That counts the factor twice.
+
+? Disinfection | EPA-SWTR | T3
+How much reduction of Giardia must a surface water plant achieve by filtration and disinfection together?
+= 3-log, or 99.9% ~ For viruses it is 4-log, or 99.99%. Good filters earn part of the credit.
+- 1-log, or 90% ~ That is far too little.
+- 2-log, or 99% ~ 2-log is the least for Cryptosporidium.
+- 6-log, or 99.9999% ~ The rule doesn't ask for that.
+
+? Softening | PA22 52 | T3
+What does lime do in lime softening?
+= It raises the pH so calcium drops out as calcium carbonate ~ Above about pH 11, magnesium drops out as well.
+- It trades sodium for calcium ~ That is ion exchange.
+- It lowers the pH so that the calcium scale dissolves and washes out ~ That is the opposite.
+- It strains the calcium out ~ Nothing is strained here.
+
+? Softening | NM 146 | T3
+Why is carbon dioxide added after lime softening?
+= To bring the pH down and keep scale off the filters ~ This is called recarbonation.
+- To add fizz for taste ~ The dose is small and doesn't bubble.
+- To make the floc heavier ~ It comes after the floc has settled.
+- To kill the germs that are left after the softening step ~ It isn't a disinfectant.
+
+? Corrosion control | AK4 42 | T3
+What does a Langelier index of -1.5 say about the water?
+= It tends to dissolve scale and may be corrosive ~ A positive index means it tends to leave scale. Zero is balanced.
+- It leaves a thick scale ~ That would be a positive index.
+- It is safe from bacteria, and may need no chlorine at all ~ The index isn't about germs.
+- It is too soft to treat ~ The index isn't a limit on treatment.
+
+? Corrosion control | PA20 33 | T3
+How does orthophosphate protect lead pipe?
+= It forms a thin layer on the pipe that barely dissolves ~ It works best at a steady dose and a pH of about 7.2 to 7.8.
+- It soaks the lead up and carries it to a filter at the tap ~ It works in the pipe, not in a filter.
+- It raises the pH above 10 ~ It hardly changes the pH.
+- It turns lead into copper ~ That isn't possible.
+
+? Ozone | PA26 13 | T3
+Water with bromide is treated with ozone. Which regulated byproduct can form?
+= Bromate ~ Its limit is 0.010 mg/L. A lower ozone dose or pH keeps it down.
+- Chlorite ~ It comes from chlorine dioxide.
+- Nitrate ~ It comes from fertilizer, sewage or nitrification.
+- Fluoride ~ Ozone doesn't make fluoride.
+
+? Coagulation | PA15 29 | T4
+What does a streaming current monitor let a plant do?
+= Adjust the coagulant as the water's charge changes ~ It reads the leftover charge on the particles within minutes of dosing.
+- Measure the flow into the plant ~ That is a flow meter's job.
+- Count the floc that reaches the filters ~ A particle counter does that.
+- Find the electric current that a pump draws ~ That takes an ammeter.
+
+? Coagulation | GENERAL | T4
+The zeta potential after the rapid mix reads -22 mV. What does that mean?
+= The dose is too low ~ The particles are still negative and repel each other. Good coagulation is usually near zero.
+- The dose is too high ~ Then the reading would be positive.
+- The dose is right ~ Right would be close to zero.
+- The water is frozen ~ The reading is an electrical charge, not a temperature.
+
+? Coagulation | PA23 19 | T4
+Raw water has a SUVA of 4.5 L/mg-m. What does that say about its organic matter?
+= It is mostly humic and comes out well with a coagulant ~ With a SUVA below about 2, coagulation removes little of it.
+- It is mostly algae toxins ~ SUVA doesn't single out toxins.
+- There is none ~ SUVA is high here, not zero.
+- It can only be removed with a high dose of chlorine and time ~ Chlorine would turn it into byproducts.
+
+? Filtration | PA14 75 | T4
+One filter shows a turbidity spike of 0.5 NTU for 40 minutes after each wash. Which change is most likely to help?
+= End the wash at a low rate and filter to waste ~ A gentle finish leaves enough particles to help the bed ripen, and the rest goes to waste.
+- Wash for twice as long ~ A bed that is washed too clean takes longer to ripen.
+- Raise the flow through the filter right after the wash ~ A sudden jump pushes particles through.
+- Turn off the turbidity meter ~ That hides the problem.
+
+? Filtration | GENERAL | T4
+A filter has 48 inches of media with a 1.2 mm effective size. What is its L/d ratio?
+= About 1,000 ~ 48 inches is 1,219 mm, and 1,219 ÷ 1.2 is about 1,016. About 1,000 or more is a common target.
+- About 40 ~ That divides inches by millimeters.
+- About 1,460 ~ That multiplies instead of dividing.
+- About 100 ~ That is ten times too small.
+
+? Disinfection | EPA-SWTR | T4
+A plant wants to move its chlorine point from ahead of the basins to after the filters, to lower byproducts. What has to be checked first?
+= Whether it still gets enough CT ~ Losing the basins' contact time can drop the plant below the required log inactivation.
+- Whether the filters will stay cold ~ Temperature won't change.
+- Whether customers will use more water ~ Demand isn't affected.
+- Whether the alum can be turned off ~ Coagulation is still needed.
+
+? Disinfection | GENERAL | T4
+A plant needs a CT of 90 mg/L-min and has a T10 of 60 minutes. What is the lowest residual it can run with?
+= 1.5 mg/L ~ 90 ÷ 60. The CT that you get has to be at least the CT that you need.
+- 0.67 mg/L ~ That is 60 ÷ 90.
+- 5,400 mg/L ~ That multiplies instead of dividing.
+- 30 mg/L ~ That subtracts.
+
+? Disinfection | EPA | T4
+Which byproduct has to be watched when chlorine dioxide is used?
+= Chlorite ~ Its limit is 1.0 mg/L. It forms when chlorine dioxide reacts.
+- Bromate ~ It comes from ozone and bromide.
+- Nitrite ~ It comes from nitrification, often with chloramines.
+- Radium ~ It comes from rock, not from treatment.
+
+? Advanced treatment | PA23 65 | T4
+What is the empty bed contact time of a carbon contactor?
+= The volume of the bed divided by the flow ~ It tells how long the water would take to pass if there were no carbon in the way.
+- The time it takes to empty the vessel ~ The name sounds like it, but it is about flow.
+- The time between changes of the carbon ~ That is the life of the bed.
+- The time the carbon dries in the open ~ Carbon is kept wet.
+
+? Advanced treatment | PFAS | T4
+Which treatments remove PFAS from drinking water?
+= Granular carbon, ion exchange and reverse osmosis ~ Ordinary coagulation, filtration and chlorine hardly touch them.
+- Coagulation, settling, sand filters and free chlorine ~ PFAS are dissolved and pass through.
+- Chlorine, chloramine and UV ~ These don't break their strong bonds.
+- Aeration and lime ~ PFAS don't evaporate easily or settle out.
+
+? Advanced treatment | GENERAL | T4
+A reverse osmosis unit takes in 500 gpm and makes 375 gpm of product. What is its recovery?
+= 75% ~ 375 ÷ 500. The other 125 gpm is concentrate that has to go somewhere.
+- 25% ~ That is the share that is rejected.
+- 133% ~ That is upside down. Recovery can't pass 100%.
+- 125% ~ That mixes up the 125 gpm of concentrate with a percentage.
+
+? Advanced treatment | PA19 42 | T4
+What does a pressure decay test show on a membrane unit?
+= Whether fibers are broken ~ Air pressure is put on one side. If it falls too fast, air escapes through a hole that germs could use.
+- How dirty the feed water is ~ Turbidity shows that.
+- How much salt is left in the product ~ Conductivity shows that.
+- How old the membranes are ~ The records show that.
+
+? Lead and copper | GENERAL | T4
+A system plans to switch from free chlorine to chloramine. Why should it study its lead pipes first?
+= The change can dissolve the old scale and release lead ~ Washington, DC, found very high lead levels after such a switch.
+- Chloramine turns lead into gas ~ It doesn't.
+- Chloramine can't flow through lead ~ It flows like any water.
+- Lead pipes must be painted beforehand with a special coating ~ Paint can't be put inside them in service.
+
+? Optimization | GENERAL | T4
+Which goal do many well-run plants set for each filter, below the legal limit?
+= 0.10 NTU or less in 95% of readings ~ The closer to zero, the less room there is for Cryptosporidium to slip through.
+- 0.50 NTU or less in 95% of readings ~ That is above the legal limit for the combined flow.
+- 1.0 NTU at all times ~ That is the most that the rule ever allows.
+- 5.0 NTU after each wash ~ That would be a serious spike.

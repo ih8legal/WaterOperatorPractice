@@ -10,6 +10,7 @@ import io.github.ih8legal.waterprep.data.Library
 import io.github.ih8legal.waterprep.data.Saved
 import io.github.ih8legal.waterprep.study.Area
 import io.github.ih8legal.waterprep.study.OwnCard
+import io.github.ih8legal.waterprep.study.Cert
 import io.github.ih8legal.waterprep.study.Choice
 import io.github.ih8legal.waterprep.study.Exam
 import io.github.ih8legal.waterprep.study.ExamResult
@@ -17,7 +18,6 @@ import io.github.ih8legal.waterprep.study.Grade
 import io.github.ih8legal.waterprep.study.Item
 import io.github.ih8legal.waterprep.study.MathItem
 import io.github.ih8legal.waterprep.study.MathProblems
-import io.github.ih8legal.waterprep.study.Outline
 import io.github.ih8legal.waterprep.study.Place
 import io.github.ih8legal.waterprep.study.Plan
 import io.github.ih8legal.waterprep.study.Problem
@@ -27,7 +27,7 @@ import io.github.ih8legal.waterprep.study.Session
 import java.time.LocalDate
 import java.util.UUID
 
-enum class Screen { Home, Study, Exam, ExamResult, Cards, Flagged, Links, About, Places }
+enum class Screen { Home, Study, Exam, ExamResult, Cards, Flagged, Links, About, Places, Certs }
 
 /** One item on screen, from the question to its explanation. */
 sealed interface Showing {
@@ -62,8 +62,8 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     var today by mutableStateOf(LocalDate.now().toEpochDay())
         private set
 
-    /** The state is asked for when the app is first opened. */
-    private val stack = mutableStateListOf(Screen.Home).apply { if (saved.state == null) add(Screen.Places) }
+    /** The state and then the exam are asked for when the app is first opened. */
+    private val stack = mutableStateListOf(Screen.Home).apply { if (saved.state == null) addAll(listOf(Screen.Certs, Screen.Places)) }
     val screen get() = stack.last()
 
     var showing by mutableStateOf<Showing?>(null)
@@ -74,7 +74,8 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
 
     val items: List<Item> get() = Library.daily(questions, saved)
     val place: Place? get() = Place.of(saved.state)
-    val plan: Plan get() = Plan.of(items, saved.memories, today, saved.testDay)
+    val cert: Cert get() = saved.cert
+    val plan: Plan get() = Plan.of(items, saved.memories, today, saved.testDay) { it !is Question || cert.isOwn(it.levels) }
 
     var remindersAllowed by mutableStateOf(true)
         private set
@@ -89,6 +90,11 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
 
     /** An exam that is under way keeps its questions. */
     fun setPlace(code: String) = change { copy(state = code) }
+
+    fun setCert(cert: Cert) = change { copy(cert = cert) }
+
+    /** How many questions an exam has here, not counting math. */
+    fun sizeOf(cert: Cert) = Library.daily(questions, saved.copy(cert = cert, cards = emptyList())).size
 
     fun setChoicesOnly(on: Boolean) = change { copy(choicesOnly = on) }
 
@@ -114,8 +120,8 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
 
     fun startDaily() = start(plan.mixed())
 
-    /** Ten kinds of problems, the least practiced and weakest first. */
-    fun startMath() = start(MathProblems.all.shuffled().sortedBy { item -> saved.memories[item.id]?.let { Scheduler.recall(it, today + 1) } ?: 0.0 }.take(MATH))
+    /** Ten kinds of problems from this exam, the least practiced and weakest first. */
+    fun startMath() = start(MathProblems.all.filter { it.areaFor(cert) != null }.shuffled().sortedBy { item -> saved.memories[item.id]?.let { Scheduler.recall(it, today + 1) } ?: 0.0 }.take(MATH))
 
     /** More of what's most likely to be forgotten, once today's plan is done. */
     fun startExtra() = start(Plan.mix(items.sortedBy { item -> saved.memories[item.id]?.let { Scheduler.recall(it, today + 1) } ?: 1.0 }.take(EXTRA)))
@@ -209,7 +215,7 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     // Mock exam
 
     fun openExam() {
-        if (saved.exam == null) change { copy(exam = Exam.create(questions, MathProblems.all, place?.outline ?: Outline.Edition2025)) }
+        if (saved.exam == null) change { copy(exam = Exam.create(questions, MathProblems.all, cert, cert.outline(place))) }
         open(Screen.Exam)
     }
 
@@ -224,11 +230,11 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
         val exam = saved.exam ?: return
         finished = exam
         change {
-            val byArea = Area.entries.associateWith { area -> exam.questions.count { it.area == area && it.right } }
+            val byArea = exam.questions.groupBy { it.area }.mapValues { (_, all) -> all.count { it.right } }
             // What was missed goes into the review schedule. Lucky guesses are possible, so a right answer counts as unsure.
             exam.questions.filter { it.picked != null }
                 .fold(this) { saved, q -> saved.graded(q.id, if (q.right) Grade.Unsure else Grade.Missed) }
-                .copy(exam = null, results = results + ExamResult(today, exam.score, exam.questions.size, byArea))
+                .copy(exam = null, results = results + ExamResult(today, exam.score, exam.questions.size, byArea, exam.cert))
         }
         back()
         open(Screen.ExamResult)
@@ -262,7 +268,7 @@ class StudyModel(app: Application) : AndroidViewModel(app) {
     /** How much of an area would be remembered today, counting what hasn't been seen as nothing. */
     fun remembered(area: Area): Float {
         val all = items.filter { it.area == area }
-        return (all.sumOf { item -> saved.memories[item.id]?.let { Scheduler.recall(it, today) } ?: 0.0 } / all.size).toFloat()
+        return (all.sumOf { item -> saved.memories[item.id]?.let { Scheduler.recall(it, today) } ?: 0.0 } / all.size.coerceAtLeast(1)).toFloat()
     }
 
     private companion object {

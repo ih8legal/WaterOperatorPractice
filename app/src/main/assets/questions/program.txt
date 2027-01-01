@@ -1,0 +1,286 @@
+? Who is responsible | CCR 5 | C WA
+Where does a Washington purveyor's responsibility for cross-connection control end?
+= Where the water is delivered to the customer's system ~ That is the downstream end of the service connection or meter.
+- At the kitchen tap of each customer ~ Plumbing inside the property falls under the plumbing code.
+- At the outlet of the treatment plant ~ It also covers storage and distribution.
+- At the last valve or fire hydrant on each street in its area ~ Service lines up to the delivery point count as well.
+
+? Who is responsible | CCR 5 | C WA
+Who is responsible for cross-connections inside a customer's property lines in Washington?
+= The authority that enforces the plumbing code ~ Usually that is the city or county building department.
+- The purveyor ~ The purveyor protects the public system up to the point of delivery.
+- The US Environmental Protection Agency ~ EPA doesn't inspect plumbing in buildings.
+- The backflow assembly tester ~ A tester tests assemblies but doesn't enforce the code.
+
+? Who is responsible | CCR 8 | C WA
+What does Washington's rule say about the people who run a cross-connection program?
+= At least one of them must be a certified CCS ~ The CCS may be on staff or under contract.
+- All of them must be licensed plumbers ~ A plumbing license isn't required for the program.
+- One of them must be an engineer ~ Engineers aren't required for this.
+- They need no certificate in a small system ~ Small community systems need a CCS too.
+
+? Who is responsible | CCR 5 | C WA
+Which water systems have to follow all of Washington's cross-connection rule?
+= All community water systems ~ Noncommunity systems apply its principles as they fit.
+- Only systems with more than 1,000 connections ~ Size doesn't exempt a community system.
+- Only systems that use surface water ~ The kind of source doesn't matter.
+- Only systems that have had a backflow ~ The rule is there to prevent the first one.
+
+? Who is responsible | WAC033 | C
+Which task belongs to the CCS and not to the tester?
+= Reviewing test reports and following up on bad ones ~ The CCS has to deal with incomplete, wrong or fraudulent reports.
+- Hooking up the gauge to the test cocks ~ That takes a certified tester.
+- Cleaning the check valves ~ Testers or plumbers do that.
+- Recording the opening point of the relief valve on the form ~ The tester reads and records it.
+
+? Who is responsible | CCG 27 | C WA
+Which Washington agency handles plumber certification and contractor registration?
+= The Department of Labor and Industries ~ The Department of Health handles drinking water and certifies the CCS and BAT.
+- The Department of Ecology and its regional offices ~ Ecology looks after water rights and the environment.
+- The Department of Health ~ It certifies waterworks operators, not plumbers.
+- The Building Code Council ~ The council adopts the plumbing code but doesn't certify plumbers.
+
+? Who is responsible | CCR 6 | C
+A small system has no CCS on staff. What may it do?
+= Contract with another agency or person for one ~ The state keeps a public list of specialists for hire.
+- Skip the program until it grows ~ Every community system needs a program.
+- Let its billing clerk assess the hazards ~ The assessment has to be made by a certified CCS.
+- Ask customers to assess themselves ~ A questionnaire can help, but a CCS has to judge the answers.
+
+? Program elements | CCR 7 | C WA
+What is the first element of Washington's cross-connection program?
+= A written legal authority, such as an ordinance or bylaw ~ Without it, the purveyor can't require a preventer or shut off service.
+- A list of approved testers that is sent to each customer ~ That helps with quality, but comes later.
+- A backflow incident plan ~ That is element 7.
+- A yearly report ~ Reports come after the program is running.
+
+? Program elements | CCR 7 | C
+What must the program's legal instrument describe besides the purveyor's authority?
+= Its policies and what happens when a customer doesn't comply ~ Customers need to know the steps, up to shutoff.
+- The names of all customers with hazards ~ That belongs in the records.
+- The price of each brand of assembly ~ Prices change and aren't part of it.
+- The training plan for the plumbers and testers who work in the town ~ Training plumbers isn't part of the program.
+
+? Program elements | CCR 8 | C WA
+When must the hazard of a new service connection be assessed in Washington?
+= Before water service begins ~ Protection is easiest to get before the water is turned on.
+- Within 90 days after service begins ~ 90 days is for adding protection at an existing high hazard.
+- At the first yearly test ~ By then the system would have been at risk for a year.
+- When the customer first complains ~ A complaint may come after the contamination.
+
+? Program elements | CCR 8 | C
+A clothing shop in a strip mall becomes a dental clinic. What should the purveyor do?
+= Assess the hazard again ~ A change of use calls for a new look. Dental clinics are on the state's high hazard list.
+- Wait for the next periodic survey ~ The rule calls for a new look whenever the use changes.
+- Nothing, as the plumbing is the same ~ The clinic adds equipment, and its use is what matters.
+- Remove the assembly to help the clinic's water pressure ~ That takes away protection just when it is needed.
+
+? Program elements | CCR 8 | C
+What should be tried first when a cross-connection is found?
+= Removing it ~ The rule says to eliminate it where possible, and only then to control it with a preventer.
+- Installing a double check valve ~ A preventer is the second choice.
+- Testing the water every week ~ Tests find contamination but don't prevent it.
+- Adding chlorine at the service ~ Chlorine can't deal with chemicals or a large dose of germs.
+
+? Program elements | CCR 8 | C
+What does the program's testing quality assurance have to cover?
+= Testers' certificates, gauge calibration, and reports ~ It makes sure that each test result can be trusted.
+- The brands, colors and prices of all assemblies in the area ~ None of these shows that a test was good.
+- The chlorine level at each assembly ~ That is a water quality task.
+- The customers' payment history ~ Billing isn't part of it.
+
+? Program elements | CCR 8 | C
+How can a purveyor meet the program's public education element?
+= With bill inserts, pamphlets or its consumer confidence report ~ The rule names these as examples.
+- With a yearly exam for its customers ~ Customers don't take exams.
+- Only with a television campaign ~ Small systems can do it with simple mailings.
+- By posting each customer's latest test results on the front door ~ That embarrasses customers and teaches them little.
+
+? Program elements | CCR 5 | C WA
+May a Washington purveyor's own rules be stricter than the state's?
+= Yes, through an ordinance, bylaw or similar rule ~ The state sets the minimum.
+- No, all programs must be identical ~ Programs differ in type and detail.
+- Only if it has more than 10,000 customers ~ There is no size limit.
+- Only with permission from EPA ~ EPA has no part in this.
+
+? Program types | CCR 4 | C
+What does premises isolation protect?
+= The public water system, by a preventer at or near the service ~ It doesn't protect people inside the building from each other's hazards.
+- The people who drink inside the building, from each other's hazards ~ That is what in-premises protection does.
+- The customer's water heater ~ An isolated service can even need extra relief for the heater.
+- The water meter from freezing ~ It has nothing to do with freezing.
+
+? Program types | CCR 3 | C
+What is in-premises protection?
+= A preventer at the fixture or machine that is the hazard ~ It protects the people on the property, and the public system only indirectly.
+- A preventer at the property line, just after the water meter ~ That is premises isolation.
+- A fence around the water meter ~ It has nothing to do with security.
+- A spare well for emergencies ~ An unapproved extra supply is a hazard in itself.
+
+? Program types | CCR 7 | C
+A purveyor wants to rely on in-premises protection for some customers. What does it need from them?
+= Reasonable access to inspect the plumbing ~ Without a look now and then, it can't know whether the protection still fits.
+- A copy of the building's deed ~ Ownership papers don't show the plumbing.
+- A higher water use ~ Water use has nothing to do with it.
+- A promise to never change tenants or remodel the building ~ Changes are allowed, but call for a new assessment.
+
+? Enforcement | CCR 7 | C WA
+A customer refuses to install a required assembly. Which step does Washington's rule allow?
+= Shutting off service until the hazard is controlled ~ The purveyor may also install a preventer itself.
+- Adding dye to the customer's water ~ That would contaminate the supply.
+- Removing the customer's plumbing ~ The purveyor has no right to do that.
+- Waiting until a backflow has been proven in a laboratory ~ The rule calls for action when the hazard isn't controlled.
+
+? Enforcement | CCR 7 | C
+Whom must a purveyor notify before shutting off a customer over a cross-connection, except in an emergency?
+= The authority having jurisdiction ~ A building without water may be unfit to occupy, so the building officials need to know.
+- The US Environmental Protection Agency ~ EPA has no part in a single shutoff.
+- The assembly's manufacturer ~ The manufacturer isn't involved.
+- All of the customer's neighbors ~ They don't have to be told.
+
+? Enforcement | CCR 14 | C WA
+How long does an existing high hazard customer normally have to get protection in Washington?
+= 90 days from the notice ~ The purveyor may accept another schedule. The same 90 days apply to fire systems with chemicals.
+- 24 hours from the notice ~ An immediate danger calls for a shutoff, not for this schedule.
+- 2 years from the notice ~ That is far longer than the rule's normal limit.
+- Until the property is sold ~ A hazard can't wait for a sale.
+
+? Enforcement | CCR 14 | C
+By when must protection be installed for an existing low hazard?
+= On a schedule that the purveyor accepts ~ The fixed 90 days are for high health hazards.
+- Within 90 days in every case ~ That is the rule for high health hazards.
+- Before the end of the business day ~ That is the deadline for reporting a backflow, one day later.
+- Never, as low hazards are exempt ~ Low hazards have to be controlled too.
+
+? Enforcement | CCR 10 | C
+A dental office on the high hazard list turns out to have no plumbed equipment at all. What may happen?
+= The purveyor may grant an exception and document why ~ The CCS has to find that no hazard exists, and the reasons go into the annual report.
+- Nothing, as the list has no exceptions of any kind for anybody ~ The rule allows exceptions case by case.
+- The office may decide for itself ~ Only the purveyor can grant an exception, based on its CCS's finding.
+- The tester may waive the assembly ~ A tester can't waive a requirement.
+
+? Records and reports | CCR 16 | C
+A purveyor learns that a backflow contaminated its mains. By when must it notify the state?
+= By the end of the next business day ~ As soon as possible, and no later than that. The local health and plumbing authorities have to be told as well.
+- Within 30 days ~ By then many people could have been harmed.
+- In the next annual report ~ The incident goes in there too, but the notice comes first.
+- Only if somebody gets sick and a doctor confirms it ~ Contamination alone calls for notice.
+
+? Records and reports | CCR 16 | C WA
+How long must a purveyor keep the test records of an assembly in Washington?
+= Up to 5 years ~ Or for the assembly's life, if that is shorter. Incident reports and annual summaries are kept for 5 years as well.
+- 1 year ~ That covers only a single test.
+- 30 days ~ That isn't long enough to compare two tests.
+- 50 years ~ Nobody has to keep them that long.
+
+? Records and reports | CCR 16 | C
+How long does a premises stay on the purveyor's master list of hazards?
+= As long as it poses a hazard ~ There is no fixed number of years for this list.
+- 5 years, then it comes off ~ 5 years is for inventory, incidents and summaries.
+- Until the first passed test ~ A passed test shows the protection works, but the hazard remains.
+- Until the owner asks to be removed ~ The owner can't end the hazard by asking.
+
+? Records and reports | CCR 16 | C WA
+How often does a Washington purveyor complete the cross-connection program summary report?
+= Every year ~ It shows the program's status, and covers any incidents and exceptions.
+- Every month ~ Monthly reports cover things like chlorine readings.
+- Every 3 years ~ That is the length of an operator's professional growth period.
+- Only when the state asks for it ~ It has to be completed yearly in any case.
+
+? Records and reports | CCR 9 | C
+Which details about an assembly belong in the purveyor's inventory?
+= Location, type, maker, model, size and serial number ~ The hazard, the installation date and the test history belong there too.
+- Price, color and weight ~ None of these helps to protect the system.
+- The license, insurance and phone number of the plumber ~ These may be useful to the customer, but aren't part of the inventory.
+- The customer's monthly water use ~ That is in the billing records.
+
+? Incidents | CCG 205 | C
+What should happen first when a backflow into the main is suspected?
+= Isolate the area and stop more people from drinking it ~ Close valves, warn the customers and call the health officials. The cause can wait a few minutes.
+- Flush every hydrant in town at once to get it out quickly ~ Flushing at random can spread the contaminant or pull in more.
+- Raise the chlorine and say nothing ~ Chlorine doesn't remove chemicals, and people have to be warned.
+- Wait for the laboratory's results ~ Results can take days.
+
+? Incidents | CCG 205 | C
+Customers on one block report water that smells of pesticide. Which question helps most to find the source?
+= Who on that block uses pumps, tanks or sprayers ~ The source is often close to the first complaints.
+- Who has the newest water meter ~ A meter doesn't cause such a smell.
+- Who on that block pays the highest water bill in summer ~ High use alone isn't a clue.
+- Who has lived there the longest ~ Time of residence doesn't matter.
+
+? Incidents | CCG 43 | C
+Why can a chemical backflow be harder to clean up than a bacterial one?
+= Some chemicals cling to pipe walls ~ Chlorine doesn't destroy them either. Mains or plumbing may even have to be replaced.
+- Chemicals always float to the high points ~ Some sink, some dissolve, and some float.
+- Chemicals make the water too heavy to flush ~ Water with chemicals still flushes.
+- Bacteria leave by themselves in a day ~ Bacteria need flushing and disinfection.
+
+? Incidents | CCR 15 | C
+An assembly was in place when a backflow happened. What does the rule call for?
+= A new inspection or test of that assembly ~ It may have failed, or may have been the wrong kind for the hazard.
+- Its removal from the approved list ~ One incident doesn't decide that.
+- A new assembly of a larger size ~ Size isn't the question.
+- Nothing until the next yearly test ~ The rule asks for a test after an incident.
+
+? Certification | WAC292 22 | C
+How much training does a CCS need in each professional growth period of at least 3 years?
+= 3 continuing education units ~ Or 3 college credits. The training has to be relevant to water systems.
+- A new exam every year ~ Testers, not specialists, renew by exam.
+- 40 hours of classes each month ~ That would be a full-time course.
+- None, once certified ~ All waterworks operators need professional growth.
+
+? Certification | WAC292 23 | C B WA
+How does a Washington backflow assembly tester show professional growth?
+= By passing a professional growth exam each period ~ Hands-on skill fades, so it is checked again.
+- By collecting 3 continuing education units ~ That is for the CCS and other operators.
+- By testing at least 100 assemblies ~ A count doesn't show that they were tested well.
+- By buying a new test kit ~ The kit needs calibration, but that isn't professional growth.
+
+? Certification | CCR 3 | C WA
+Which certificate lets a person develop a purveyor's cross-connection program in Washington?
+= Cross-connection control specialist ~ CCS for the program, BAT for the tests. Many people hold both.
+- Backflow assembly tester ~ A BAT may test, inspect and repair.
+- Water distribution manager ~ A WDM runs the distribution system, but needs the CCS for this duty.
+- Journey-level plumber ~ A plumber installs, under another agency's license.
+
+? Surveys | EPAX 38 | C B
+During a survey, what is the best way to find cross-connections in a factory?
+= Follow each pipe from where the water enters ~ Go on to each place where it is used. Every outlet, tank and machine gets looked at, including the forgotten ones.
+- Ask the front desk for a list ~ Few people know where all the pipes go.
+- Measure the chlorine at the meter and at the last tap ~ A normal reading there doesn't show a hazard inside.
+- Look only at the newest equipment ~ Old, abandoned pipes are often the worst.
+
+? Surveys | CCG 98 | C
+Many small systems start with a mailed questionnaire. What is its weak point?
+= Customers may not recognize their own hazards ~ That is why the answers are followed up by visits, most urgent first.
+- It can't be used for houses ~ Houses are where it is used most.
+- It costs more than visiting everybody ~ It is much cheaper.
+- It isn't allowed in Washington ~ The state's own guide describes it.
+
+? Surveys | CCG 99 | C
+A purveyor has 400 unassessed connections. Which should come first?
+= Those on the state's list of high hazard premises ~ Hospitals, plating shops and the like could do the most harm.
+- Those closest to the office ~ Short drives don't lower the risk.
+- Those with the largest water bills over the past few years ~ A large user may be harmless.
+- Those in alphabetical order ~ The order should follow the danger.
+
+? Surveys | GENERAL | C
+Which hazard is most often found at ordinary houses?
+= Hoses and lawn sprinkler systems ~ They are everywhere, and they reach pools, soil and chemicals.
+- Steam boilers ~ Few houses have them today.
+- X-ray film processors ~ These are found at clinics, and get rarer.
+- Commercial dishwashers ~ These are in restaurants.
+
+? Federal and state | CCG 23 | C B
+What does federal law say about cross-connection control?
+= It leaves most of the program to the states ~ EPA sets the drinking water limits. That is why programs differ from state to state.
+- Every building needs a federal inspector ~ There is no such inspector.
+- It bans all double check valves ~ They are widely used for low hazards.
+- It sets the fee for each test ~ Testers and utilities set their own.
+
+? Federal and state | CCG 48 | C
+Why does a cross-connection program also protect the purveyor in court?
+= It shows that reasonable steps were taken ~ A purveyor can be held liable when its water harms people.
+- It moves all liability to the customer's plumber ~ The purveyor stays responsible for its own system.
+- It makes lawsuits about water illegal ~ People can still sue.
+- It replaces liability insurance ~ It lowers the risk but doesn't insure it.

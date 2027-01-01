@@ -1,0 +1,384 @@
+? Intakes | AKG 41 | T1
+Why does a river intake have bar racks and screens?
+= To keep out logs, leaves and fish ~ They protect the pumps and keep pipes from clogging.
+- To take out dissolved iron ~ Dissolved matter passes through any screen.
+- To kill bacteria ~ Screens don't disinfect.
+- To raise the water's pressure ~ That is the pump's job.
+
+? Intakes | GENERAL | T1
+The water level drops sharply from one side of an intake screen to the other. What does the operator do?
+= Clean the screen ~ The difference in level shows that it is clogged. A badly clogged screen can collapse.
+- Open more filters ~ The water can't even reach the plant.
+- Raise the chlorine dose ~ Chlorine doesn't clear debris.
+- Nothing, as a big difference is normal ~ It should be small.
+
+? Mixers | GENERAL | T1
+What does a static mixer use to mix chemicals?
+= Fixed blades in the pipe and the flow itself ~ It has no moving parts, but mixes poorly at low flow.
+- A motor with a propeller ~ That is a mechanical mixer.
+- Compressed air ~ That is air mixing.
+- A magnet in the pipe wall that pulls the chemical along ~ That belongs to one type of flow meter.
+
+? Chemical feed | PA21 83 | T1
+How does a diaphragm metering pump deliver an exact dose?
+= Each stroke pushes out the same small volume ~ The dose is set by the length and speed of the stroke.
+- It lets chemical drip by gravity ~ Gravity feed is far less exact.
+- It spins an impeller at high speed, like other pumps do ~ That is a centrifugal pump, whose flow changes with pressure.
+- It weighs each drop ~ It measures by volume.
+
+? Chemical feed | GENERAL | T1
+A hypochlorite pump runs, but no chemical comes out. What is the most common reason?
+= Gas or air is trapped in the pump head ~ Bleach gives off gas as it breaks down. Bleed the head and check the suction line.
+- The chemical has frozen solid in the suction line ~ Bleach freezes far below the temperature of a normal plant.
+- The pump is too large ~ Size doesn't stop the flow.
+- The water main is empty ~ An empty main would make it easier to feed.
+
+? Chemical feed | GENERAL | T1
+How is the output of a chemical feed pump checked?
+= By timing how fast it empties a calibration column ~ The mL per minute is then compared with what the dose needs.
+- By listening to its motor and counting the strokes by ear ~ Sound can hint at trouble, but doesn't give a rate.
+- By reading the label ~ The label gives the maximum only.
+- By weighing the pump ~ The chemical can be weighed, not the pump.
+
+? Chemical feed | PA20 69 | T1
+What does an anti-siphon valve on a chemical line prevent?
+= The tank draining into the water when the pump is off ~ A siphon could cause a dangerous overdose.
+- The chemical getting too cold ~ It has no heater.
+- The pump running too fast ~ The controller sets the speed.
+- Sunlight reaching the chemical and making it weaker ~ A dark tank does that.
+
+? Chlorination | PA27 33 | T1
+Where does a chlorine gas feeder get its vacuum?
+= From an injector ~ Water rushes through its narrow throat and pulls the gas in. If the vacuum is lost, the gas shuts off, which makes this design safer.
+- From a vacuum truck ~ The plant makes its own vacuum.
+- From the chlorine cylinder ~ The cylinder is under pressure.
+- From the clearwell's vent ~ A vent only lets air in and out.
+
+? Chlorination | GENERAL | T1
+What is the best way to find out how much chlorine is left in a ton container?
+= Weigh it ~ The pressure stays the same until the liquid is gone, so a gauge can't tell.
+- Read its pressure gauge ~ The pressure depends on temperature, not on how full it is.
+- Tap on its side ~ That is unsafe and unreliable.
+- Count the days since it was changed ~ The use changes from day to day.
+
+? Chlorination | NM 43 | T1
+Frost forms on a chlorine cylinder. What is the reason?
+= Gas is being drawn off too fast ~ Evaporation cools the liquid. Connect more cylinders instead of heating one.
+- The cylinder is empty ~ An empty cylinder stays at room temperature.
+- The room is too humid to use chlorine ~ Humidity makes the frost visible, but the cold comes from the draw.
+- The valve is made of brass ~ The metal doesn't matter.
+
+? Pumps | MIL 76 | T1
+What does priming a centrifugal pump mean?
+= Filling its casing and suction line with water ~ It can't pull air, and running it dry ruins the seals.
+- Painting its casing ~ That is a different kind of primer.
+- Running it backward to clean out what has collected inside ~ That can unscrew the impeller.
+- Oiling its bearings ~ That is lubrication.
+
+? Pumps | MIL 75 | T1
+A centrifugal pump sounds as if it is pumping gravel. What is wrong?
+= It is cavitating ~ Vapor bubbles form at low suction pressure and collapse on the impeller. Look for a clogged suction or a low water level.
+- It is fully primed ~ A primed pump runs smoothly.
+- Its motor is too strong ~ A strong motor doesn't make this noise.
+- Its discharge pressure is normal ~ Normal pressure doesn't sound like gravel.
+
+? Pumps | NM 108 | T1
+How much should the packing of a pump drip while it runs?
+= A steady drip ~ About 20 to 60 drops a minute. The water cools and lubricates the packing.
+- None at all ~ Dry packing burns and scores the shaft.
+- A strong stream ~ That wastes water and means that it needs adjusting.
+- Only when the pump is off ~ It needs water while the shaft turns.
+
+? Pumps | GENERAL | T1
+What must never be done with a positive displacement pump?
+= Running it against a closed discharge valve ~ The pressure climbs until something breaks. It needs a relief valve.
+- Running it below full speed ~ Lower speeds are normal.
+- Using it for thick chemicals ~ It is well suited for them.
+- Running it with a full suction line ~ That is how it should run.
+
+? Valves | NM 84 | T1
+Which valve is the better choice for adjusting flow?
+= A butterfly valve ~ It can be held partly open. A gate valve that is partly open vibrates and wears out its seat.
+- A gate valve ~ It should be either fully open or fully closed.
+- A swing check valve ~ It opens and closes by itself.
+- An air release valve ~ It lets out air, not water.
+
+? Motors | GENERAL | T1
+A motor trips its breaker each time it starts. What should you do?
+= Find the cause before you reset it again ~ Repeated resets can burn up the motor or start a fire.
+- Put in a larger breaker ~ That removes the protection.
+- Hold the breaker in by hand ~ That is very dangerous.
+- Start it with the pump's valves closed tightly ~ That doesn't find the fault.
+
+? Motors | GENERAL | T1
+What is the main enemy of an electric motor's windings?
+= Heat ~ Running 10°C too hot can halve the life of the insulation. Keep vents clean and don't overload it.
+- Silence ~ A quiet motor is a healthy one.
+- Daylight ~ Most motors stand indoors, and light does little.
+- Steady running ~ Frequent starts are harder on it.
+
+? Maintenance | NM 107 | T1
+Which work counts as preventive maintenance?
+= Work done on a schedule ~ Greasing, oil changes and inspections cost less than a breakdown.
+- Repair after a breakdown ~ That is corrective maintenance.
+- Replacing a machine once it is old ~ That is renewal.
+- Watching for trends, such as rising vibration ~ That is predictive maintenance.
+
+? Maintenance | GENERAL | T1
+What belongs on a completed work order?
+= What was done, when, by whom and with which parts ~ The history shows which machines cause trouble.
+- Only the name of the machine and the date of the next visit ~ That doesn't help the next person.
+- Only the total cost ~ Costs matter, but so does the work.
+- The weather on that day ~ It rarely matters.
+
+? Instruments | GENERAL | T1
+The online chlorine analyzer shows 1.2 mg/L, and your hand test shows 0.7 mg/L. What comes first?
+= Repeat the hand test, then clean and calibrate the analyzer ~ Don't change the dose until you know which one is right.
+- Lower the chlorine dose until the analyzer shows the normal value ~ If the hand test is right, that would be a mistake.
+- Use the average of the two ~ One of them is wrong, so the average is as well.
+- Trust the analyzer, as it is newer ~ Instruments drift.
+
+? Instruments | GENERAL | T1
+What does SCADA let an operator do?
+= See and control equipment from a screen ~ It also records data and sends alarms. Walk through the plant anyway, as sensors can fail.
+- Repair pumps from home ~ Repairs still take hands.
+- Skip the daily lab tests and walks through the plant ~ Online meters have to be checked against lab tests.
+- Make chemicals on site ~ It only controls.
+
+? Instruments | GENERAL | T1
+What is a PLC in a treatment plant?
+= A small computer that runs equipment ~ It keeps going even if the operator's screen is down.
+- A kind of plastic pipe for chemicals ~ That would be PVC.
+- A lab test for lead ~ That isn't what it stands for.
+- A permit for discharge ~ That is an NPDES permit.
+
+? Air systems | GENERAL | T1
+Why is water drained from a compressor's tank every day?
+= It rusts the tank and gets into the air lines ~ Compressed air gives off its moisture as it cools.
+- It makes the compressor too quiet ~ It doesn't change the noise.
+- It lowers the electric bill as soon as it is done ~ The saving is small.
+- It is used as drinking water ~ It is dirty and oily.
+
+? Power | GENERAL | T1
+How should a standby generator be tested?
+= Regularly, and with the plant's real load on it ~ Running without load doesn't show whether it can carry the plant, and harms a diesel engine.
+- Only during a power failure ~ Then it is too late to learn that it won't start.
+- Once every 5 years ~ Batteries and fuel go bad long before that.
+- By checking the fuel gauge and the battery's date only ~ A full tank doesn't prove that it runs.
+
+? Power | GENERAL | T1
+What does a transfer switch keep from happening?
+= The generator feeding power back into the utility's lines ~ That could kill a line worker.
+- The generator running out of fuel in the middle of the night ~ That takes a fuel gauge.
+- The pumps turning backward ~ Check valves and wiring take care of that.
+- The lights from flickering ~ They may flicker during the switch.
+
+? Filters | PA14 62 | T1
+What does a rate-of-flow controller on a filter do?
+= It keeps the flow steady as the filter clogs ~ It opens slowly to make up for the rising head loss.
+- It adds chlorine in step with the flow ~ That is a pacing controller.
+- It measures the turbidity ~ A turbidimeter does.
+- It starts a backwash by itself ~ That is the backwash control.
+
+? Storage | NM 86 | T1
+Why must a clearwell's vent have a screen?
+= To keep out insects, birds and debris ~ The vent lets the tank breathe as the level changes.
+- To keep chlorine gas in ~ The vent is open to the air.
+- To stop the water from spilling ~ The overflow deals with that.
+- To warm the water ~ It doesn't.
+
+? Flow meters | GENERAL | T1
+Which flow meter has no parts in the water's path?
+= A magnetic meter ~ It reads the voltage that the moving water makes in a magnetic field.
+- A propeller meter ~ Its propeller sits in the flow.
+- An orifice plate ~ The plate narrows the pipe.
+- A turbine meter ~ Its rotor sits in the flow.
+
+? Chemical feed | GENERAL | T2
+Dry chemical hangs up in the hopper and the feeder runs empty. What is this called, and what helps?
+= Bridging. A vibrator or dry storage helps ~ Moist powder sticks together and forms an arch over the outlet.
+- Cavitation. More suction pressure helps ~ Cavitation happens in pumps.
+- Short-circuiting. Baffles help ~ That happens in basins.
+- Scaling. Acid washing helps ~ Scale is a hard deposit in pipes.
+
+? Chlorination | TS 130 | T2
+A chlorinator's vacuum gauge drops to zero while the cylinders are full. What should be checked first?
+= The injector and its water supply ~ A clogged throat or low water pressure is the usual cause.
+- The plant's turbidity meter and its recorder ~ It has no link to the vacuum.
+- The cylinders' paint ~ That has no effect.
+- The clearwell's level ~ It doesn't make the vacuum.
+
+? Pumps | GENERAL | T2
+Two identical centrifugal pumps run in parallel. What changes compared with one pump?
+= The flow goes up, but to less than twice as much ~ More flow means more friction in the pipe, which both pumps then have to overcome.
+- The flow stays the same and the pressure doubles ~ That is closer to pumps in series.
+- The flow is exactly twice as much ~ That would need a system without friction.
+- Both pumps use half of the power ~ Each still does its own work.
+
+? Pumps | GENERAL | T2
+A pump's speed is raised by 10%. What happens to its flow and its power?
+= The flow rises by 10%, and the power by about 33% ~ Power goes up with the cube of the speed: 1.1 × 1.1 × 1.1 is 1.33.
+- Both rise by 10% ~ Power rises much faster than flow.
+- The flow rises by 33% and the power by 10% ~ That is the wrong way round.
+- The flow stays the same and the power rises by 21% ~ 21% is the rise in head.
+
+? Motors | PA16 46 | T2
+What does a variable frequency drive do for a pump?
+= It changes the motor's speed to match the demand ~ It saves energy, starts softly and avoids water hammer.
+- It changes the size of the impeller ~ That takes a machine shop.
+- It keeps the motor at one fixed speed, whatever the demand ~ That is what happens without one.
+- It stores power for a blackout ~ A battery or generator does that.
+
+? Motors | GENERAL | T2
+A megohmmeter reading on a motor has dropped steadily for three years. What does it warn of?
+= Insulation that is breaking down ~ Dirt, moisture or heat is wearing it out. Plan the repair before it fails.
+- Bearings that have too much grease ~ The test doesn't measure bearings.
+- A pump that is too small ~ The test has nothing to do with the pump.
+- A voltage that is too high ~ That is read with a voltmeter.
+
+? Maintenance | GENERAL | T2
+Vibration on a pump has doubled since last month. What is a likely cause?
+= The pump and motor are out of line ~ Worn bearings and a damaged impeller do it too. Find out before the coupling fails.
+- The water is softer than before ~ Hardness doesn't cause vibration.
+- The flow meter was calibrated ~ A meter doesn't shake a pump.
+- The paint has dried ~ It doesn't matter.
+
+? UV | PA26 53 | T2
+What is the regular upkeep of a UV reactor?
+= Cleaning the quartz sleeves and replacing the lamps ~ Scale on the sleeves blocks the light, and lamps fade with age.
+- Filling it with fresh salt and rinsing it out every month ~ It uses no salt.
+- Backwashing it with air ~ It has no media to wash.
+- Changing its resin ~ Resin is for ion exchange.
+
+? Filters | NM 160 | T2
+A backwash pump is meant to give 15 gpm/ft² but gives only 9. What will happen to the filter over time?
+= Dirt stays in the media and mudballs form ~ The bed doesn't expand enough to get clean.
+- The media washes out into the trough ~ That comes from too high a rate.
+- The underdrain breaks at once ~ A low rate doesn't harm it.
+- The filter runs get longer ~ They get shorter.
+
+? Instruments | GENERAL | T2
+An online turbidimeter reads exactly 0.04 NTU for six hours without a flicker. What should you suspect?
+= No sample is flowing through it ~ A live reading always moves a little. Check the sample line for a clog.
+- The filter works perfectly ~ Even a perfect filter shows small changes.
+- The raw water has been shut off ~ Then the alarm for flow would sound.
+- The chlorine is too low ~ It has no effect on turbidity.
+
+? Pumps | NM 101 | T3
+What does NPSH describe?
+= The pressure at the pump's suction that keeps water from boiling ~ The system has to offer more than the pump needs, or it cavitates.
+- The most pressure that the discharge pipe can take before it bursts ~ That is the pipe's rating.
+- The power that the motor draws ~ That is measured in kilowatts.
+- The height of the pump above sea level ~ Altitude matters, but that isn't the meaning.
+
+? Pumps | NM 176 | T3
+A pump delivers 800 gpm at 180 feet of head and draws 50 brake horsepower. What is its efficiency?
+= 73% ~ Water horsepower is 800 × 180 ÷ 3,960, or 36.4. Divided by 50 that is 0.73.
+- 137% ~ That is upside down. No pump passes 100%.
+- 36% ~ 36.4 is the water horsepower, not the efficiency.
+- 50% ~ 50 is the brake horsepower.
+
+? Pumps | GENERAL | T3
+What does it mean when a pump runs far to the right on its curve?
+= It moves too much water at too little head ~ It can overload the motor and cavitate. Throttle the discharge a little.
+- It is running backward ~ The curve doesn't show direction.
+- It is almost shut off ~ That is the far left of the curve.
+- It is at its best efficiency and should be left alone ~ That point is near the middle.
+
+? Pumps | AKG 100 | T3
+A field test shows a pump 15% below its original curve at every flow. What is the most likely reason?
+= Worn wear rings or impeller ~ Water slips back from the discharge to the suction side.
+- A closed suction valve ~ Then it would pump almost nothing.
+- A new motor of the same speed ~ It wouldn't change the curve.
+- A cleaner discharge pipe ~ That changes the system curve, not the pump's.
+
+? Electrical | NM 103 | T3
+A three-phase motor hums but doesn't turn. What is the likely fault?
+= One phase is missing ~ A blown fuse or bad contact leaves it on two legs. Shut it off quickly, as it overheats.
+- It has too much grease ~ That makes it run hot but doesn't stop it.
+- Its speed is set too high ~ Then it would turn fast.
+- It is wired to run backward ~ Then it would turn the wrong way.
+
+? Electrical | GENERAL | T3
+Why do plants try to raise their power factor?
+= A low one draws extra current and costs penalties ~ Capacitors or well-sized motors raise it.
+- A high one makes the lights brighter and the motors louder ~ It doesn't change them noticeably.
+- It decides which phase is used ~ It doesn't.
+- It makes water flow faster ~ It has no effect on the flow.
+
+? Membranes | GENERAL | T3
+Which order is right when a membrane's pressure stays high after a backwash?
+= Chemical clean, integrity test, back into service ~ The test makes sure that no fibers broke before the water is used.
+- Back into service, and clean it next year ~ Fouling gets harder to remove with time.
+- Raise the pressure until it clears ~ That can tear fibers.
+- Replace all membranes at once ~ Cleaning usually restores them.
+
+? Filters | MIL 166 | T3
+How is it checked whether a filter bed expands enough during a backwash?
+= With a marked pole or disc held in the bed ~ Most filters need about 20 to 30% expansion.
+- With a chlorine test of the wash water as it leaves ~ Chlorine doesn't show expansion.
+- By the sound of the pump ~ Sound doesn't give a height.
+- By reading the finished water's pH ~ It has no link to the bed.
+
+? Asset management | GENERAL | T3
+A pump costs $4,000 a year in repairs and could be replaced for $30,000. What else matters for the decision?
+= Its energy use, its importance, and the age of its parts ~ The cost over its whole life counts, not only the price.
+- Only the price of the new pump ~ A cheap pump can cost more to run.
+- The color of the new pump ~ It doesn't matter.
+- Nothing, as old pumps should always be kept as long as they turn ~ Sometimes replacing one is cheaper.
+
+? Chemical feed | GENERAL | T4
+A plant switches from 12.5% to 15% hypochlorite without changing the pump. What happens to the dose?
+= It rises by about 20% ~ 15 ÷ 12.5 is 1.2. The pump has to be slowed to match.
+- It falls by about 20% ~ A stronger product raises the dose.
+- It stays the same ~ The pump delivers volume, and each mL now holds more chlorine.
+- It doubles ~ That would take twice the strength.
+
+? Pumps | GENERAL | T4
+A plant can shave its peak by pumping at night. What should it check before changing the schedule?
+= Storage, pressure and water age ~ Savings on power aren't worth low pressure for a fire, or stale water.
+- Only the price of electricity ~ That ignores the customers.
+- Only whether the night shift agrees ~ Staff matter, but so does the water.
+- Whether the pumps are painted for night use ~ They need no such paint.
+
+? Pumps | NM 177 | T4
+A 75-hp pump motor runs 20 hours a day at full load with 92% efficiency. Power costs $0.10 per kWh. What does it cost a day?
+= About $122 ~ 75 × 0.746 ÷ 0.92 is 60.8 kW. Times 20 hours is 1,216 kWh.
+- About $112 ~ That leaves out the motor's efficiency.
+- About $103 ~ That multiplies by the efficiency instead of dividing.
+- About $150 ~ That counts a horsepower as a whole kilowatt.
+
+? Reliability | GENERAL | T4
+Which pumps should get the most costly kind of monitoring?
+= Those whose failure would stop the plant ~ Spend where a failure would hurt most.
+- All pumps equally ~ Small spare pumps don't justify it.
+- The oldest ones, whatever they do ~ Age alone doesn't show importance.
+- The ones nearest to the control room ~ Location doesn't matter.
+
+? Instruments | GENERAL | T4
+What is the danger of tuning a chlorine control loop too aggressively?
+= The residual swings up and down without settling ~ The chlorine takes time to reach the analyzer, so the controller keeps overcorrecting.
+- The analyzer wears out its lamp ~ Tuning doesn't affect the lamp.
+- The chlorine turns into ammonia ~ It can't.
+- The pump delivers no chemical at all for hours at a time ~ It delivers too much and then too little.
+
+? Ozone | TS 100 | T4
+Why does an ozone system need an off-gas destruct unit?
+= Ozone that doesn't dissolve is harmful to breathe ~ Heat or a catalyst turns it back into oxygen.
+- It makes more ozone from the gas that would be wasted ~ It destroys it.
+- It cools the generator ~ Cooling water does that.
+- It removes chlorine from the air ~ Ozone systems don't give off chlorine.
+
+? Backwash | GENERAL | T4
+Why should a backwash end by lowering the flow slowly?
+= The media layers settle back in order ~ A sudden stop traps fine grains and dirt, and the next run starts with a spike.
+- The pump's bearings need to cool ~ That isn't the reason.
+- The wash water tank would overflow ~ It is being emptied.
+- The operator has time to take samples ~ That isn't the purpose.
+
+? Commissioning | GENERAL | T4
+A new filter has just been filled with media. What has to happen before it makes drinking water?
+= Wash out the fines, disinfect it, and pass a bacteria test ~ New media is dusty and not sterile.
+- Run it to the customers for a day and watch closely for complaints ~ The customers aren't a test.
+- Let it dry for a month ~ Media has to stay wet.
+- Coat the media with grease ~ That would ruin it.

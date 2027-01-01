@@ -1,0 +1,195 @@
+? Backflow basics | CCR 2 | C B
+What counts as a cross-connection?
+= An actual or potential link between drinking water and something nonpotable ~ Potential counts too: a hose that could end up in a bucket is enough.
+- A tee that joins two drinking water mains which belong to different pressure zones ~ Joining two potable mains isn't a cross-connection, because both carry drinking water.
+- The unwanted reversal of flow in a pipe ~ That is backflow. The cross-connection is the link it can travel through.
+- A valve that links two pressure zones ~ That is an ordinary part of a distribution system.
+
+? Backflow basics | H2OPS 7 | C B
+Which three things must happen together for backflow to contaminate the water?
+= A cross-connection, a backflow condition, and missing or failed protection ~ Take away any one of the three and the water stays safe.
+- High pressure, high flow, and an open hydrant ~ These can change pressures, but without a cross-connection nothing gets in.
+- A leak, a closed valve, and an old main ~ None of these is a link to a nonpotable source by itself.
+- A pump, a boiler, and an unprotected hose ~ These are examples of equipment, not the three conditions.
+
+? Backflow basics | CCR 2 | C B
+What does backpressure backflow mean?
+= Flow reversed because the customer's pressure is higher than the supply ~ Pumps, boilers and elevated tanks on the customer's side can cause it.
+- Flow reversed because the supply pressure fell below zero during a main break ~ That is backsiphonage.
+- Pressure lost to friction on the way to the customer ~ Friction lowers pressure but doesn't reverse flow.
+- Pressure that builds up in a main when a valve slams ~ That is water hammer.
+
+? Backflow basics | CCR 2 | C B
+What causes backsiphonage?
+= A drop in pressure in the supply piping ~ The low or negative pressure pulls water backward, like drinking through a straw.
+- A pump on the customer's side that beats the supply pressure ~ That is backpressure.
+- Water that expands as a heater warms it ~ Thermal expansion raises the customer's pressure, so it can cause backpressure.
+- An elevated tank on the customer's roof ~ The tank's height pushes water back, which is backpressure.
+
+? Backflow basics | CCG 17 | C B
+A fire crew opens a hydrant and a nearby building's water runs backward into the main. The building has no pump. What happened?
+= Backsiphonage ~ The heavy draw dropped the main's pressure below the building's, and water was pulled back.
+- Thermal expansion ~ Nothing was being heated in a closed system here.
+- Backpressure from a boiler ~ The pressure in the main fell. Nothing in the building raised its own.
+- Water hammer ~ Hammer is a short pressure spike from a sudden stop.
+
+? Backflow basics | H2OPS 7 | C B
+Which spot in a distribution system is most likely to see negative pressure during a main break?
+= A high point in the system ~ Height takes away 0.433 psi per foot, so the highest spots lose pressure first.
+- The lowest valley ~ Low spots have the most pressure from the water above them.
+- Right beside the storage tank ~ Water from the tank keeps its surroundings under pressure the longest.
+- A dead end at the same elevation as the tank outlet ~ A dead end has water quality problems, but elevation decides the pressure.
+
+? Backflow basics | EPAX 19 | C B
+What is the atmospheric pressure at sea level?
+= 14.7 psia ~ It falls with altitude. It is what pushes water toward a vacuum.
+- 2.31 psia ~ 2.31 is the feet of water that make 1 psi.
+- 33.9 psia ~ 33.9 is the height in feet of a water column that the atmosphere can hold up.
+- 62.4 psia ~ 62.4 is the weight in pounds of a cubic foot of water.
+
+? Backflow basics | EPAX 19 | C B
+About how high can a full vacuum at sea level lift water?
+= 34 feet ~ 14.7 psi × 2.31 feet per psi is about 33.9 feet.
+- 14.7 feet ~ That number is the pressure in psi, not the height.
+- 62 feet ~ This mixes in the weight of a cubic foot of water.
+- 100 feet ~ The atmosphere isn't heavy enough to hold up a column this tall.
+
+? Backflow basics | EPAX 11 | C B
+Why can a hose aspirator used to spray garden chemicals cause backflow?
+= The fast water makes low pressure that draws the chemical in ~ Pressure falls where water speeds up through a narrow throat. That is how the sprayer works, and how chemicals reach the plumbing.
+- The chemical is heavier and sinks back into the pipe ~ Density isn't what moves the chemical here.
+- The hose warms up in the sun and builds pressure ~ Warming is slow and minor compared with the suction of the sprayer.
+- The spray nozzle doubles the pressure in the house ~ A nozzle raises speed, not the pressure in the plumbing.
+
+? Backflow basics | EPAX 45 | C B
+Why should a booster pump on a customer's line have a low-pressure cutoff?
+= So that it can't pull the supply main down to a vacuum ~ Without a cutoff, a strong pump can suck the pressure out of the main and cause backsiphonage next door.
+- So that it runs only at night, when electricity is at its cheapest ~ That would be a timer.
+- So that it never pumps against a closed valve ~ That calls for protection on the discharge side.
+- So that the customer's meter reads correctly ~ The cutoff has nothing to do with metering.
+
+? Degree of hazard | CCR 3 | C B
+Which cross-connection is a high health hazard?
+= A boiler fed with corrosion-control chemicals ~ The chemicals could cause injury, poisoning or illness, so it is a health hazard.
+- Cold water that has gone stale and tastes flat ~ It is only unpleasant, which makes it a low hazard.
+- A food-grade syrup line in a cafe ~ Food-grade syrup harms the taste, not people's health.
+- Warm water from a tap that runs off a tempering valve ~ Warm drinking water affects comfort, not health.
+
+? Degree of hazard | CCR 3 | C B
+What makes a cross-connection a low hazard?
+= It could spoil taste, odor or color, but not health ~ The rule calls this an unreasonable effect on the water's aesthetic qualities.
+- It is found in a house and not in a business ~ Homes can have high hazards, such as a well tied into the plumbing.
+- It happens through a pipe smaller than 1 inch ~ Pipe size doesn't decide the hazard. The substance does.
+- It has never caused a backflow so far ~ The hazard is about what could get in, not about the past.
+
+? Degree of hazard | CCR 4 | C WA
+Which place is a severe health hazard under Washington's rule?
+= A wastewater treatment plant ~ Severe means radioactive material plants, nuclear reactors and wastewater treatment plants.
+- A hospital ~ A hospital is a high health hazard, one step below severe.
+- A car wash ~ A car wash is on the list of high health hazards.
+- A dairy farm ~ Farms and dairies are on the list of high health hazards.
+
+? Degree of hazard | CCR 9 | C WA
+In Washington, who decides how dangerous a customer's plumbing is to the public system?
+= The purveyor's cross-connection control specialist ~ The rule gives the assessment, and the choice of protection, to a certified CCS.
+- The backflow assembly tester ~ A tester checks that assemblies work. Assessing the hazard is the CCS's job.
+- The customer's plumber ~ A plumber installs, but doesn't decide for the purveyor.
+- The county building inspector who approved the plumbing ~ The inspector looks after plumbing inside the property under the plumbing code.
+
+? Degree of hazard | CCR 4 | C B
+A customer has an old well that is piped into the house plumbing along with city water. Why is this a high hazard?
+= The well is an unapproved supply that could be pumped into the main ~ Nobody checks the well's quality, and its pump can push water back.
+- Well water is always full of bacteria ~ Many wells are clean. The point is that this one isn't approved or monitored.
+- The customer might use too little city water and let it go stale in the main ~ That is a billing question, not a health one.
+- Two supplies always cause water hammer ~ Having two supplies doesn't make valves slam.
+
+? Degree of hazard | CCR 11 | C
+A business won't let the purveyor look at its plumbing. What should the purveyor assume?
+= A high health hazard that needs premises isolation ~ "Survey access denied or restricted" is on the state's list of premises that need an air gap or RPBA.
+- A low hazard, until something shows otherwise ~ Without a look, the purveyor has to assume the worse case.
+- No hazard, if the business has no complaints ~ A lack of complaints says nothing about the plumbing.
+- A plumbing code matter that the purveyor can ignore ~ The purveyor still has to protect its own system.
+
+? Degree of hazard | CCR 11 | C B WA
+Which of these premises is on Washington's list for mandatory premises isolation?
+= A commercial laundry or dry cleaner ~ Laundries use hot water, chemicals and pumps, so they are on the list.
+- A bookstore with one restroom ~ An ordinary shop isn't on the list. It is assessed like any other connection.
+- A single-family house with a garden hose ~ Houses are handled separately and may rely on protection at the point of hazard.
+- A church with a small kitchen ~ It isn't on the list, though the CCS still assesses it.
+
+? Degree of hazard | CCR 11 | C WA
+When is a park's separate irrigation service on Washington's list of high hazards?
+= When chemicals are added to the irrigation water ~ The list names separate irrigation systems with chemical addition, such as those at parks and golf courses.
+- Whenever it has more than ten sprinklers and its own meter ~ The number of sprinklers isn't in the rule.
+- Only when it is used at night ~ The time of use doesn't change the hazard.
+- Only when it has its own meter ~ A separate meter is normal for irrigation and isn't the concern.
+
+? Real hazards | EPAX 46 | C B
+Why is a steam boiler's make-up water line a classic backpressure hazard?
+= The boiler can run at a higher pressure than the supply ~ When the boiler's pressure beats the main's, treated boiler water is pushed back.
+- The boiler sits lower than the main ~ Being lower would help the main push water in, not out.
+- Boiler water is too hot to flow ~ Hot water flows easily.
+- Boilers always have two shutoff valves, and one of them is open ~ Shutoff valves don't cause backpressure.
+
+? Real hazards | CCG 42 | C B
+Why is a carbonated drink machine dangerous if it isn't protected?
+= Carbon dioxide can flow back into copper pipe and dissolve copper ~ Carbonated water is acidic. People have been poisoned by copper from drink machines.
+- The sugar in the syrup feeds bacteria in the main ~ The bigger and well-known danger is copper.
+- The machine's gas cylinder raises the pressure of the whole street ~ Its small gas cylinder can't do that.
+- The ice maker may freeze the supply line ~ Freezing isn't a cross-connection hazard.
+
+? Real hazards | EPAX 17 | C B
+What makes an ordinary garden hose the most common cross-connection?
+= Its end can lie in a pool, tank or bucket of chemicals ~ If the pressure drops, whatever the end is lying in gets siphoned into the house.
+- It is made of rubber, which gives off a taste when it gets hot ~ Taste from a hose is minor. The danger is what it is dipped into.
+- It leaks at the coupling when it gets old ~ A leak to the outside isn't a cross-connection by itself.
+- It uses more water than an indoor tap ~ How much it uses isn't the hazard.
+
+? Real hazards | CCG 251 | C B
+What is the best protection when a contractor fills a tank truck from a hydrant?
+= An air gap at the truck, or an RPBA ~ The truck may have held anything, so it has to be treated as a high hazard.
+- A hose bibb vacuum breaker on the hydrant ~ It isn't made for hydrants or for a high hazard fill under pressure.
+- Opening the hydrant only halfway ~ That washes out the hydrant's base and gives no backflow protection.
+- A single check valve in the hose ~ A single check can't be tested and can stick open.
+
+? Real hazards | H2OPS 7 | C
+How can a utility's own main flushing cause backflow at customers?
+= The high flow can pull the pressure down at high points ~ A flushing crew should watch pressures so it doesn't create backsiphonage.
+- The flushed water is too clean for old pipes ~ Clean water doesn't reverse the flow.
+- Flushing raises the pressure above 100 psi ~ Flushing lowers the pressure nearby.
+- The hydrant adds chlorine gas to the main ~ A hydrant adds nothing to the water.
+
+? Real hazards | CCG 110 | C B
+Which of these is a cross-connection inside the utility's own treatment plant?
+= A chemical tank filled by a hose that reaches below the rim ~ The purveyor's responsibility covers its own plant, tanks and mains too.
+- A sample tap that drips into an open sink with a drain in the floor ~ The open drop to the sink is an air gap.
+- A clearwell with a screened vent ~ A screened vent lets the tank breathe and isn't a link to a nonpotable liquid.
+- A pressure gauge on the discharge header ~ A gauge isn't a source of contamination.
+
+? Real hazards | CCG 109 | C B
+A new backflow preventer is put on a house service and the water heater's relief valve starts dripping. Why?
+= Heated water can no longer expand back into the main ~ The preventer closes the system, so the customer needs an expansion tank or another safe outlet.
+- The preventer raises the street pressure ~ It lowers the pressure a little as water passes through.
+- The preventer lets air into the heater ~ Air isn't what opens a temperature and pressure relief valve.
+- The heater's thermostat was set too low by the backflow tester ~ A backflow tester doesn't touch the water heater.
+
+? Real hazards | EPAX 44 | C B
+Why does a laboratory sink with a hose on its faucet need a vacuum breaker?
+= The hose end can sit in chemicals or cultures in the sink ~ If pressure drops, the contents of the sink could be siphoned into the building's water.
+- Lab staff need softer water so that their glassware dries clean ~ A vacuum breaker doesn't soften water.
+- The hose makes the faucet run too fast ~ Speed isn't the problem.
+- The sink drains too slowly without one ~ A vacuum breaker has no effect on the drain.
+
+? Real hazards | CCR 4 | C
+Why does a property with both reclaimed and potable water need premises isolation?
+= The two systems could be joined by mistake ~ Reclaimed water comes from sewage. It is treated, but it isn't drinking water.
+- Reclaimed water is always under a vacuum ~ It is usually delivered under pressure, which makes it more likely to be pushed back.
+- Reclaimed water can't be measured by a meter ~ It can be metered like any other water.
+- Potable water would spoil the reclaimed water ~ The concern runs the other way.
+
+? Real hazards | CCR 7 | C WA
+A factory cools a machine with city water and wants to send the clean, warm water back into the main. What does Washington's rule say?
+= It is prohibited, because it is used water ~ Water that has left the purveyor's control may not be returned on purpose, even if it looks clean.
+- It is allowed through a double check valve ~ No assembly makes the return of used water acceptable.
+- It is allowed if the water is below 100°F ~ The rule has no temperature that makes it acceptable.
+- It is allowed if the factory pays for a test ~ A test doesn't change the prohibition.

@@ -1,0 +1,244 @@
+? Air gap | CCR 1 | C B
+How big must an air gap be for a 2-inch supply pipe that is away from any wall?
+= 4 inches ~ Twice the pipe's diameter, and never less than 1 inch.
+- 1 inch ~ 1 inch is the smallest gap allowed for any size. A 2-inch pipe needs more.
+- 2 inches ~ One diameter isn't enough. It takes two.
+- 12 inches ~ 12 inches is a height used when installing some assemblies, not the gap for this pipe.
+
+? Air gap | CCR 1 | C B WA
+A supply pipe ends right beside a tank wall. How does that change the air gap in Washington?
+= It must be three pipe diameters and at least 1½ inches ~ A nearby wall can guide water back toward the pipe, so the gap has to be larger.
+- It may be one pipe diameter ~ A wall calls for a larger gap, not a smaller one.
+- It stays at two pipe diameters and at least 1 inch ~ That is the rule for a pipe away from walls.
+- It is no longer allowed at all ~ It is allowed, as long as it is big enough.
+
+? Air gap | EPAX 23 | C B
+What is the main drawback of an air gap on a service line?
+= All the supply pressure is lost ~ Water falls into an open tank, so it has to be pumped again and can pick up dirt from the air.
+- It protects only against low hazards ~ An air gap is the best protection there is, for any hazard.
+- It can't stop backpressure ~ With no pipe connected, nothing can be pushed back.
+- It needs a spring replaced each year ~ An air gap has no moving parts.
+
+? Air gap | EPAX 22 | C B
+Which backflow preventer has no moving parts and protects against every degree of hazard?
+= An air gap ~ It is a physical separation. It only fails if somebody gets around it, for example with a hose.
+- A reduced pressure assembly ~ It suits high hazards, but it has checks and a relief valve that can wear out.
+- A double check valve assembly ~ It has two moving checks and is for low hazards.
+- An atmospheric vacuum breaker ~ It has a moving float and can't stop backpressure.
+
+? Vacuum breakers | PA9 36 | C B
+Why must an atmospheric vacuum breaker never have a shutoff valve downstream?
+= Constant pressure can make its float stick shut ~ It has to drain after each use. Held under pressure, the float may not drop when it is needed.
+- The valve would let in too much air ~ The problem is that no air gets in, because the float stays stuck.
+- The valve would raise the critical level of the breaker ~ A valve doesn't change the heights.
+- The water would become too warm ~ Temperature isn't the issue.
+
+? Vacuum breakers | PA9 36 | C B
+How high above the highest outlet downstream must an atmospheric vacuum breaker be?
+= At least 6 inches ~ Any lower, and head from the outlet could put backpressure on the breaker.
+- At least 1 inch ~ 1 inch is the smallest air gap, not the height for a vacuum breaker.
+- At least 12 inches ~ 12 inches is the height for a pressure vacuum breaker.
+- At least 36 inches ~ More height does no harm, but the rule is much lower.
+
+? Vacuum breakers | EPAX 25 | C B
+How high above the highest outlet downstream must a pressure vacuum breaker be?
+= At least 12 inches ~ It can't stop backpressure, so it must sit above every sprinkler head and pipe it serves.
+- At least 6 inches ~ 6 inches is for the atmospheric kind.
+- Level with the highest outlet ~ Then the slightest head would put backpressure on it.
+- At least 5 feet ~ That is the top of the usual height for reaching an assembly to test it, not this rule.
+
+? Vacuum breakers | EPAX 24 | C B
+What can a pressure vacuum breaker do that an atmospheric one can't?
+= Stay under constant pressure and be tested in place ~ A spring opens its air inlet, and it has test cocks and shutoff valves.
+- Protect against backpressure ~ Neither kind stops backpressure.
+- Be installed below the sprinkler heads, out of the way of mowers ~ Both must be above every outlet downstream.
+- Protect a fire line with antifreeze ~ That is a high hazard with possible backpressure, which calls for an RPBA.
+
+? Vacuum breakers | CCR 11 | C B
+A lawn sprinkler system has a pump that injects fertilizer. Why is a pressure vacuum breaker the wrong choice?
+= The pump can cause backpressure, which it can't stop ~ Chemical injection is a high hazard with possible backpressure, so it takes an RPBA.
+- The fertilizer would rust its spring within a season or two ~ Corrosion is possible, but it isn't the reason.
+- It can't be used outdoors ~ Most of them are outdoors.
+- It wastes too much fertilizer ~ A vacuum breaker doesn't discharge fertilizer in normal use.
+
+? Vacuum breakers | GENERAL | C B
+What is a spill-resistant vacuum breaker (SVBA) made for?
+= Indoor spots where a regular one's spray would do damage ~ Its air inlet seals before the check opens, so it hardly spills when it is turned on.
+- Lines with constant backpressure from a pump or a boiler ~ Like the other vacuum breakers, it only stops backsiphonage.
+- Fire lines larger than 4 inches ~ It is made in small sizes for plumbing.
+- Places below ground ~ It has to be above the outlets that it protects.
+
+? Vacuum breakers | EPAX 24 | C B
+What does a hose connection vacuum breaker do?
+= It lets air in so a garden hose can't siphon ~ It screws onto the outside faucet and breaks the vacuum if the supply pressure drops.
+- It reduces the pressure in the hose to 20 psi ~ It isn't a pressure reducer.
+- It filters the water that leaves the hose ~ It has no filter.
+- It stops backpressure from a pump on the hose ~ It isn't meant for constant or high backpressure.
+
+? Double check | EPAX 25 | C B
+What is a double check valve assembly approved for?
+= Low hazards, against backpressure and backsiphonage ~ It works both ways, but it gives no sign of failure, so it isn't for health hazards.
+- High hazards, against backsiphonage only ~ It isn't accepted for high health hazards.
+- Low hazards, against backsiphonage only ~ It handles backpressure as well.
+- Any hazard, if it is tested each year ~ Testing doesn't make it suitable for a health hazard.
+
+? Double check | EPAX 25 | C B
+Which parts make up a double check valve assembly?
+= Two independent check valves, two shutoff valves and four test cocks ~ The shutoffs and test cocks are what make it testable, which two plain checks aren't.
+- Two check valves, with a relief valve and one test cock between them ~ That describes a reduced pressure assembly.
+- One check valve and an air inlet valve ~ That describes a pressure vacuum breaker.
+- Two check valves and a strainer ~ It needs shutoffs and test cocks. A strainer is optional.
+
+? Double check | EPAX 25 | C B
+Why isn't a pair of ordinary check valves accepted instead of a double check valve assembly?
+= They can't be tested in place ~ Without test cocks and tight shutoffs, nobody can tell whether the checks still hold.
+- They let too little water through ~ Flow isn't the reason.
+- They cost more to buy ~ Plain check valves are cheaper.
+- They only work lying flat ~ Position isn't the main problem.
+
+? Double check | EPAX 26 | C B
+What is the bypass with a small meter on a double check detector assembly for?
+= To show leaks or water theft on a fire line ~ Small flows go through the metered bypass, so an unexpected reading gives them away.
+- To let a large fire flow go around the checks ~ Large flows pass through the main checks.
+- To keep the line in service during a test ~ The bypass isn't there for continuous service.
+- To measure the pressure across the checks ~ That is done at the test cocks with a gauge.
+
+? Reduced pressure | EPAX 28 | C B
+How does a reduced pressure assembly work in normal use?
+= The zone between its checks stays at a lower pressure than the supply ~ If that difference shrinks too much, the relief valve opens and dumps the zone.
+- The relief valve stays open to let in air ~ In normal use it is closed and dry.
+- The zone between its checks stays at a higher pressure than the supply ~ Then water would be on its way backward.
+- Both checks stay closed until a pump starts ~ They open whenever water is used.
+
+? Reduced pressure | EPAX 28 | C B
+Why is a reduced pressure assembly accepted for high health hazards?
+= A failed check makes it dump water, not pass it back ~ It fails in a safe and visible way.
+- It has three check valves instead of two, so one can fail ~ It has two checks and a relief valve.
+- It can be installed under water ~ It must never be submerged.
+- It needs no yearly test ~ It has to be tested at least once a year.
+
+? Reduced pressure | EPAX 28 | C B
+Where is the relief valve on a reduced pressure assembly?
+= Between the two check valves ~ It sits at the lowest point of the zone, so it can drain it completely.
+- Ahead of the first shutoff valve ~ There it would drain the supply line.
+- After the second check valve ~ There it would drain the customer's plumbing.
+- On top of the first test cock ~ Test cocks are for testing and carry no relief valve.
+
+? Reduced pressure | CCG 96 | C B
+Why shouldn't a reduced pressure assembly be put in a pit that can flood?
+= Dirty water could enter through the relief port ~ A flooded relief port is a cross-connection itself, at the very device that should prevent one.
+- The check valves would rust shut within days ~ Corrosion is slower, and isn't the main reason.
+- The flooding would raise the supply pressure ~ A flooded pit has no effect on the main's pressure.
+- The assembly would freeze more easily ~ Pits freeze less easily. The danger is flooding.
+
+? Reduced pressure | EPAX 29 | C B
+What has to be planned for when an RPBA goes inside a building?
+= A drain that can carry the full relief valve discharge ~ If a check fouls while the relief is open, a large assembly can flood a room quickly.
+- A second meter on the relief port ~ The relief discharge isn't metered.
+- A heater that keeps the water in it above 60°F all winter ~ It must be protected from freezing, which is far below 60°F.
+- A tight cap on the relief port ~ Plugging the relief port defeats the protection.
+
+? Reduced pressure | WAC036 | C B
+How may the relief valve of an RPBA be connected to a drain?
+= With an approved air gap above the drain ~ A solid connection could let sewage reach the relief valve.
+- With a solid, glued pipe to the sewer ~ That makes a new and worse cross-connection.
+- With a hose that reaches into the drain ~ A hose end below the rim is a cross-connection.
+- With a check valve in the drain line ~ A check valve doesn't replace the air gap.
+
+? Choosing protection | CCR 9 | C WA
+Which preventers does Washington accept for premises isolation at a high health hazard?
+= An air gap, RPBA or RPDA ~ These are the only ones in the rule's table for high hazards.
+- A DCVA or DCDA ~ Double checks are only for low hazards.
+- Any assembly on the USC list ~ The list includes double checks and vacuum breakers, which don't suit a high hazard here.
+- A PVBA or SVBA ~ Vacuum breakers can't stop backpressure and aren't used for premises isolation.
+
+? Choosing protection | CCR 9 | C WA
+What is the least protection that Washington accepts for premises isolation at a low hazard?
+= A double check valve assembly ~ For low hazards the table also allows a double check detector assembly, an RPBA, an RPDA or an air gap.
+- An atmospheric vacuum breaker ~ It can't stop backpressure and can't be tested.
+- A residential dual check in the meter box ~ It isn't a testable, approved assembly.
+- A single swing check valve ~ One plain check isn't accepted for any hazard.
+
+? Choosing protection | CCR 10 | C WA
+What does Washington require at the service connection of a wastewater treatment plant?
+= An air gap, or an RPBA together with an air gap inside the plant ~ An RPBA alone isn't enough for a severe hazard.
+- An RPBA alone, as long as it is tested twice a year by a certified BAT ~ More testing doesn't replace the air gap.
+- Two RPBAs side by side ~ A second assembly in parallel is for keeping water on during tests.
+- A double check valve assembly ~ That is only for low hazards.
+
+? Choosing protection | CCR 12 | C B
+What is the least protection for an office building's fire sprinkler system without chemicals or other water sources?
+= A DCVA or DCDA ~ Stagnant sprinkler water is a low hazard, as long as there are no additives.
+- No protection ~ Only residential flow-through or combination systems of potable pipe are exempt.
+- An RPBA ~ An RPBA is for systems with chemicals or an unapproved supply.
+- An atmospheric vacuum breaker ~ A sprinkler system is always under pressure, which an AVB can't take.
+
+? Choosing protection | CCR 12 | C B
+What does a fire sprinkler system with antifreeze need?
+= An RPBA or RPDA ~ Chemicals make it a high health hazard.
+- A DCVA ~ It would do without the antifreeze.
+- A PVBA ~ It can't stop backpressure from the sprinkler system.
+- A single check at the riser ~ It can't be tested and isn't an approved assembly.
+
+? Choosing protection | CCR 12 | C WA
+Which fire sprinkler system needs no backflow protection in Washington?
+= A home system of potable pipe that also feeds a toilet ~ A residential flow-through system keeps its water moving, so it doesn't turn stagnant.
+- A warehouse system with a fire department connection ~ Trucks could pump anything into it.
+- A school system that is drained each winter ~ It still holds stagnant water in season.
+- A store system filled with antifreeze ~ That is a high hazard and needs an RPBA.
+
+? Choosing protection | CCR 12 | C WA
+What may a Washington purveyor accept on an ordinary house's lawn sprinklers?
+= An approved AVB installed the way the plumbing code says ~ The rule gives this as its example for single-family homes.
+- Only an RPBA at the meter ~ A purveyor may ask for more, but it isn't required for an ordinary lawn system.
+- Nothing, because lawns aren't a health hazard ~ Sprinkler heads sit in soil, fertilizer and animal waste.
+- A ball valve that is closed each winter ~ A manual valve isn't a backflow preventer.
+
+? Installation | CCR 15 | C B
+A plant adds a bypass pipe around its RPBA so it can stay open during tests. What does the bypass need?
+= An approved preventer that protects at least as well ~ A bare bypass defeats the protection whenever its valve is open or leaks.
+- A locked gate valve ~ A lock isn't backflow protection, and the valve could leak.
+- A double check valve assembly with a detector meter on it ~ It gives less protection than the RPBA that it goes around.
+- A pressure gauge on each side ~ Gauges show pressures, but stop nothing.
+
+? Installation | CCR 14 | C
+Where does a premises isolation assembly normally belong?
+= Next to the meter or the property line ~ Another spot is only allowed if the purveyor accepts it and nothing connects ahead of it.
+- At the plumbing fixture that is the hazard ~ That is in-premises protection.
+- At the highest point of the building ~ Height matters for vacuum breakers, not for premises isolation.
+- At the nearest fire hydrant ~ The hydrant belongs to the distribution system.
+
+? Installation | CCR 14 | C B
+An approved RPBA meant for horizontal pipe has been installed standing upright. What is wrong?
+= It is only approved in the position that it was tested in ~ Springs and checks can act differently in another position, so it counts as not properly installed.
+- Nothing, if it passes its first test and the relief valve stays dry ~ A passed test doesn't make a wrong orientation approved.
+- Nothing, if the flow arrow points up ~ The arrow shows direction, but the approval covers the position as well.
+- It will use more water ~ Water use isn't the concern.
+
+? Installation | CCG 96 | C B WA
+Which pair of things does every outdoor assembly need in Washington's climate?
+= Protection from freezing and room to test it ~ Freezing cracks bodies and checks, and a tester has to reach the valves and test cocks.
+- Shade and a concrete roof ~ Sun isn't the main threat.
+- A chlorine feeder and a drain field for its discharge ~ An assembly needs neither.
+- An alarm and a phone line ~ Alarms are useful at some sites, but aren't a basic need.
+
+? Installation | CCR 13 | C WA
+An old assembly is no longer on the approved list. When must it be replaced in Washington?
+= When it is moved, or original parts are gone ~ It may stay if it was listed when installed, has been kept up, suits the hazard and passes each year.
+- As soon as the maker takes it off the approved list ~ The rule lets well-kept older assemblies stay in service.
+- Ten years after it was installed ~ The rule has no fixed age.
+- Whenever the property is sold ~ A sale alone doesn't matter, though a change of use means a new look at the hazard.
+
+? Installation | GENERAL | C B
+A hospital can't be without water during the yearly test. What is the usual answer?
+= Two assemblies side by side ~ Each can be shut for testing while the other carries the flow, and no unprotected bypass is needed.
+- A test every third year ~ The test is at least yearly for everybody.
+- A bypass with a hand valve ~ An unprotected bypass isn't allowed.
+- Testing with both shutoff valves open ~ The assembly has to be isolated to be tested.
+
+? Devices | CCG 20 | C B
+What is the difference between a backflow prevention assembly and a device?
+= An assembly can be tested and repaired in line ~ It has shutoff valves and test cocks. A device, such as a dual check or AVB, hasn't.
+- A device is always larger ~ Devices are mostly small.
+- An assembly has no moving parts ~ That describes an air gap.
+- A device is for high hazards only, and an assembly for any ~ Devices are for lower hazards, as nobody can test them.

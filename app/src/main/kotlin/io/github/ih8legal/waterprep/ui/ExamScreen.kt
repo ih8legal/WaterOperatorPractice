@@ -21,7 +21,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import io.github.ih8legal.waterprep.StudyModel
-import io.github.ih8legal.waterprep.study.Area
 import io.github.ih8legal.waterprep.study.Choice
 
 private const val USUAL_PASS = 70
@@ -89,7 +88,7 @@ fun ExamResultScreen(model: StudyModel) {
             Text("$USUAL_PASS% is the usual passing score.", color = color)
         }
         Panel {
-            Area.entries.sortedBy { area -> share(exam.questions.filter { it.area == area }.map { it.right }) }.forEach { area ->
+            exam.questions.map { it.area }.distinct().sortedBy { area -> share(exam.questions.filter { it.area == area }.map { it.right }) }.forEach { area ->
                 val all = exam.questions.filter { it.area == area }
                 Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text(area.title)
