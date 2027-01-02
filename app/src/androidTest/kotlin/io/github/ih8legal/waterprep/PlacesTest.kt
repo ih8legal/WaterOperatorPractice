@@ -46,7 +46,12 @@ class PlacesTest {
         app.runOnUiThread { model.back() }
 
         app.onNodeWithText("Details").performClick()
-        app.onNodeWithText("Choose another state").performClick()
+        app.onNodeWithText("Choose another place").performClick()
+        app.onNodeWithText("Search").performTextInput("colum")
+        app.shoot("s-search-canada")
+        app.onNodeWithText("British Columbia").performClick()
+        app.shoot("s-british-columbia")
+        app.onNodeWithText("Choose another place").performClick()
         app.onNodeWithText("Search").performTextInput("washington")
         app.onNodeWithText("Washington").performClick()
         app.onNodeWithText("Done").performClick()

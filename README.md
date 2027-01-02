@@ -27,7 +27,8 @@ and they are not copied from other practice sites. No certified operator has rev
 - **Mock exam** split like the real one where that is published (`Cert.kt`). Class I of distribution follows the edition
   that the state uses (2025 or 2017).
 - **Higher levels** also ask what the lower ones do, and start with what's new at that level.
-- **State setting**, asked for at the start and changeable later (`Place.kt`). A state's own rules are only asked there.
+- **State or province**, asked for at the start and changeable later (`Place.kt`). It has every US state and the five Canadian
+  provinces whose own pages say they use WPI's exams. A state's own rules are only asked there.
 - **Daily reminder** at a time you pick. It stays quiet on days when you're already done.
 
 ## Changing the questions

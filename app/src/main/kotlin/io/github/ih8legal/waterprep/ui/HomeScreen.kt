@@ -130,10 +130,10 @@ private fun TestPlace(model: StudyModel) {
     val place = model.place
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
-            Text(place?.name ?: "No state chosen", style = MaterialTheme.typography.titleMedium)
+            Text(place?.name ?: "No place chosen", style = MaterialTheme.typography.titleMedium)
             Text(place?.summary ?: "Using the national exam's outline", color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        TextButton({ model.open(Screen.Places) }) { Text(if (place == null) "Set state" else "Details") }
+        TextButton({ model.open(Screen.Places) }) { Text(if (place == null) "Set place" else "Details") }
     }
 }
 

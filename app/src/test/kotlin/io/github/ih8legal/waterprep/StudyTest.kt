@@ -13,6 +13,7 @@ import io.github.ih8legal.waterprep.study.MathProblems
 import io.github.ih8legal.waterprep.study.Memory
 import io.github.ih8legal.waterprep.study.Outline
 import io.github.ih8legal.waterprep.study.Place
+import io.github.ih8legal.waterprep.study.Uses
 import io.github.ih8legal.waterprep.study.Plan
 import io.github.ih8legal.waterprep.study.Problem
 import io.github.ih8legal.waterprep.study.Question
@@ -320,8 +321,12 @@ class StudyTest {
     }
 
     @Test fun `there is an entry for every state`() {
-        assertEquals(51, Place.all.map { it.code }.toSet().size)
-        assertEquals(Place.all.map { it.name }.sorted(), Place.all.map { it.name })
+        assertEquals(51, Place.states.size)
+        assertEquals(56, Place.all.map { it.code }.toSet().size)
+        for (places in listOf(Place.states, Place.provinces)) assertEquals(places.map { it.name }.sorted(), places.map { it.name })
+        assertEquals(mapOf(Uses.Yes to 25, Uses.Own to 22, Uses.Unsure to 4), Place.states.groupingBy { it.uses }.eachCount())
+        assertTrue(Place.provinces.all { it.canadian && it.uses == Uses.Yes && "metric" in it.explanation })
+        assertTrue(Place.states.none { it.canadian || "metric" in it.explanation })
         assertTrue(Place.all.all { it.url.startsWith("https://") })
         assertEquals(Outline.Edition2017, Place.of("OR")!!.outline)
         assertNull(Place.of(""))
